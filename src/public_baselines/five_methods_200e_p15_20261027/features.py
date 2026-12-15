@@ -1,4 +1,4 @@
-import sys,hashlib,json
+import sys, hashlib
 from pathlib import Path
 import numpy as np
 import joblib
@@ -8,9 +8,10 @@ def hydramr_features(d,seed,out,small=False):
     import torch
     from numba import njit,set_num_threads
     from sklearn.preprocessing import StandardScaler
-    sys.path.insert(0,str(ROOT/'repos/angus924__hydra/code'))
+    upstream=Path(__import__('os').environ.get('SPFNO_UPSTREAM_DIR',str(ROOT/'repos')))
+    sys.path.insert(0,str(upstream/'angus924__hydra/code'))
     from hydra import Hydra,SparseScaler
-    sys.path.insert(0,str(ROOT/'repos/ChangWeiTan__MultiRocket'))
+    sys.path.insert(0,str(upstream/'ChangWeiTan__MultiRocket'))
     from multirocket.multirocket import fit,transform
     set_num_threads(int(__import__('os').environ.get('NUMBA_NUM_THREADS','3')))
     @njit
@@ -60,7 +61,7 @@ def run_features(task,out,d,small=False):
     from sklearn.preprocessing import StandardScaler
     from sklearn.feature_selection import SelectKBest,f_classif
     from sklearn.ensemble import RandomForestClassifier
-    method=task['method'];seed=task['seed'];classes=np.arange(task['classes'])
+    method=task['method'];seed=task['seed']
     if method=='HydraMR':
         f=hydramr_features(d,seed,out,small)
         return ridge_fixed_validation(task,out,d,f)

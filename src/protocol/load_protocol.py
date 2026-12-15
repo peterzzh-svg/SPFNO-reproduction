@@ -3,13 +3,12 @@ from pathlib import Path
 import io,json,zipfile
 from functools import lru_cache
 import numpy as np
-import pandas as pd
 from data_guard import verify_protocol,verify_sources
 ROOT=Path(__file__).resolve().parent
 
 def read(p):return json.loads(Path(p).read_text(encoding='utf-8'))
 def load_split(dataset,protocol,seed,root=ROOT):
-    if dataset not in ['ESPset','ZeMA','Cranfield','SKAB'] or protocol not in ['mixed','strict'] or seed not in [11,22,33]:
+    if dataset not in ['ESPset','ZeMA','Cranfield'] or protocol not in ['mixed','strict'] or seed not in [11,22,33]:
         raise ValueError('Choose a declared dataset, mixed/strict, and seed 11/22/33')
     verify_protocol(root,dataset)
     p=Path(root)/'splits'/dataset;stem=f'{protocol}_seed{seed}'
@@ -51,35 +50,4 @@ def load_partition(dataset,protocol,seed,partition='train',normalize=True,channe
         y=np.load(p/'y.npy')[ids];groups=ids.copy()
         if cycles:X=X.reshape(-1,400,X.shape[-1]);y=np.repeat(y,5);groups=np.repeat(groups,5)
         return {'X':X,'y':y,'parent_record':groups,'indices':ids}
-    X=np.r_[np.load(clean/'skab/normal_X.npy'),np.load(clean/'skab/test_X.npy')][ids]
-    if normalize:X=(X-np.array(sc['per_channel']['mean']))/np.array(sc['per_channel']['std'])
-    meta=pd.read_csv(p/'rows.csv',low_memory=False).iloc[ids].reset_index(drop=True)
-    return {'X':X,'y':np.load(p/'y.npy')[ids],'indices':ids,'metadata':meta,
-       'evaluation_mask':np.load(p/'evaluation_mask.npy')[ids]}
-
-def iter_skab_windows(protocol,seed,partition='test',length=60,stride=1,max_delta_seconds=5,root=ROOT,time_view=None,**kwargs):
-    """Causal windows; never cross partition, source file, source-row gap, or time gap.
-
-    Explicit time_view required: observation_index, irregular, or strict_1hz.
-    60 observations are not 60 seconds. Strict 1Hz 60-point windows do not exist in this data.
-    observation_index uses acquisition order; irregular models must consume returned delta_t.
-    """
-    if min(length,stride,max_delta_seconds)<1:raise ValueError('Positive window/stride/gap required')
-    if time_view not in ['observation_index','irregular','strict_1hz']:
-        raise ValueError('Specify time_view="observation_index" or "irregular" explicitly; 60 points != 60 seconds. strict_1hz has no 60-point windows.')
-    if time_view=='strict_1hz':max_delta_seconds=1
-    d=load_partition('SKAB',protocol,seed,partition,root=root,**kwargs);m=d['metadata']
-    breaks=np.r_[True,(m.source_file.to_numpy()[1:]!=m.source_file.to_numpy()[:-1])|
-        (np.diff(m.source_row.to_numpy())!=1)|(np.diff(m.timestamp_unix_s.to_numpy())>max_delta_seconds)]
-    groups=np.cumsum(breaks)-1
-    emitted=0
-    for g in np.unique(groups):
-        idx=np.flatnonzero(groups==g)
-        for e in range(length,len(idx)+1,stride):
-            w=idx[e-length:e];last=w[-1]
-            emitted+=1
-            yield {'X':d['X'][w],'delta_t_s':np.r_[0,np.diff(m.timestamp_unix_s.to_numpy()[w])],
-               'label':int(d['y'][last]),'score_eligible':bool(d['evaluation_mask'][last]),
-               'global_row':int(d['indices'][last]),'source_file':str(m.source_file.iloc[last]),
-               'time_view':time_view,'window_elapsed_s':int(m.timestamp_unix_s.iloc[last]-m.timestamp_unix_s.iloc[w[0]])}
-    if emitted==0:raise ValueError(f'No windows for {partition}, length={length}, time_view={time_view}; do not silently train/evaluate an empty dataset.')
+    raise ValueError('Unsupported paper dataset: '+dataset)

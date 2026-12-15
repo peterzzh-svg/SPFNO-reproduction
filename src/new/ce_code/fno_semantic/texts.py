@@ -13,13 +13,6 @@ def class_names(dataset,target):
     if dataset=='ZeMA' and target in ZEMA:return [f'{target} state {x}' for x in ZEMA[target]]
     raise ValueError(f'unknown dataset target: {dataset}/{target}')
 
-def new_template(dataset,target):
-    return {'dataset':dataset,'target':target,
-        'policy':'class_name + authoritative definition (K-LITE style)',
-        'classes':[{'class_id':i,'name':name,'definitions':[
-             {'text':'','source_title':'','source_url':'','verified':False,
-              'evidence_note':'Supply an actual accessible authoritative definition or an explicitly attributable paraphrase.'}]}
-             for i,name in enumerate(class_names(dataset,target))]}
 
 def load_descriptions(file,mode='definitions'):
     data=json.loads(Path(file).read_text(encoding='utf8'))

@@ -32,20 +32,19 @@ def main():
   method=task['method']
   if method in ['RF','PEECOM','CatBoost','RAVEN','HydraMR']:
    from features import run_features;run_features(task,out,d,args.smoke)
-  elif method in ['HC2','MVHFC']:
-   from classical_new import run_hc2,run_mvhfc
-   (run_hc2 if method=='HC2' else run_mvhfc)(task,out,d,args.smoke)
-  elif method=='InceptionTime':
-   from tsai_training import train_tsai;train_tsai(task,out,d,args.smoke)
+  elif method=='HC2':
+   from classical_new import run_hc2
+   run_hc2(task,out,d,args.smoke)
   elif method=='GCAEC':
    from baseline_models import GCAEC
    from training import fit_supervised
    import torch
-   model=GCAEC(task['classes']).cuda();opt=torch.optim.Adam(model.parameters(),lr=.001,betas=(.9,.98),eps=1e-9)
+   model=GCAEC(task['classes']).to(os.environ.get('SPFNO_DEVICE','cuda'));opt=torch.optim.Adam(model.parameters(),lr=.001,betas=(.9,.98),eps=1e-9)
    fit_supervised(task,out,d,model,args.smoke,batch=8,aux=True,opt=opt)
-  else:
-   from training import run_mantis,run_siamese,run_hamcp
-   (run_siamese if method=='SiameseKNN' else run_hamcp if method=='HAMCP' else run_mantis)(task,out,d,args.smoke)
+  elif method=='MantisHead':
+   from training import run_mantis
+   run_mantis(task,out,d,args.smoke)
+  else:raise ValueError('Method is not a reported comparison: '+method)
   dump(out/'status.json',{'status':'complete','task':task,'smoke':args.smoke,'elapsed_seconds':time.time()-start,'source_digest':source_digest()})
   print('COMPLETE',task['id'],flush=True)
  except Exception as e:

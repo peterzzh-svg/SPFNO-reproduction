@@ -1,0 +1,4 @@
+# Use a separate Python 3.11 environment with PyTorch >=1.10,<2.8.
+-r requirements-models.txt
+tsai==0.4.1
+fastai==2.8.4

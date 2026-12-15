@@ -5,13 +5,12 @@
 - Validation only for best selection; test exactly once after restored best;
 - Cranfield: aggregate probabilities for all five cycles per parent before F1.
 """
-import os,sys,json,math,time,random,argparse,hashlib
+import os, json, time, random, argparse, hashlib
 # cuBLAS workspace must be configured before CUDA/PyTorch initialization.
 os.environ.setdefault('CUBLAS_WORKSPACE_CONFIG', ':4096:8')
 from pathlib import Path
 import numpy as np
 import torch
-from torch import nn
 from torch.nn import functional as F
 from sklearn.metrics import f1_score,accuracy_score,confusion_matrix
 from fno_semantic.original_fno import MainFNO

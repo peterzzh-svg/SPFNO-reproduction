@@ -29,8 +29,8 @@ def verify_sources(root,dataset,clean_root,espset_zip):
 
 def verify_data_binding(root,clean_root=None,espset_zip=None):
     root=Path(root);cfg=json.loads((root/'splits/sources.json').read_text(encoding='utf-8'))
-    for ds in ['ESPset','ZeMA','Cranfield','SKAB']:
+    for ds in ['ESPset','ZeMA','Cranfield']:
         verify_protocol(root,ds)
         verify_sources(root,ds,clean_root or cfg['three_dataset_clean_root'],espset_zip or cfg['espset_zip'])
-    return {'status':'PASS','datasets':4,'source_versions':'ESPset reviewed-v2; three datasets conservative_clean_v1',
+    return {'status':'PASS','datasets':3,'source_versions':'ESPset reviewed-v2; three datasets conservative_clean_v1',
             'split_seeds':[11,22,33],'old_split_or_scaler_fallback':False}

@@ -1,6 +1,6 @@
 """Rebuild numerical figures and deployment summaries from documented assets."""
 from pathlib import Path
-import json,time,collections
+import json, time
 import numpy as np
 TASKS=[('Cranfield','main'),('ESPset','main')]+[('ZeMA',t) for t in ['cooler','valve','pump','accumulator']]
 MAIN='CLIP_L1_domain_symmetric';MIXED='CLIP_L1_domain_mixed'
@@ -21,7 +21,12 @@ def deployment_archive(assets,out):
                          latency_P95_ms=float(np.percentile(calls,95)),
                          throughput_records_s=float(32000/batch_ms.mean()),
                          peak_allocated_MB=float(batch['peak_allocated_MiB']*1024**2/1e6)))
-    write(out/'deployment_summary_from_recorded_timings.json',{'source':'Original recorded timings; this is not a new hardware measurement','rows':rows})
+    reference=read(assets/'reports/deployment_summary_from_recorded_timings.json')['rows']
+    for row in rows:
+        expected=next(x for x in reference if x['dataset']==row['dataset'])
+        for key in ['latency_mean_ms','latency_sample_sd_ms']:
+            if not np.isclose(row[key],expected[key],atol=1e-10,rtol=0):raise ValueError('Recorded deployment statistic mismatch')
+    write(out/'deployment_summary_from_recorded_timings.json',{'source':'Original recorded timings; this is not a new hardware measurement','rows':rows,'validation':{'status':'PASS','mean_sd_values_checked':len(rows)*2}})
     return rows
 
 def figures(assets,out):
@@ -156,5 +161,6 @@ def latency(runs,assets,out,a):
                            'latency_P95_ms':float(np.percentile(timings,95)),'throughput_records_s':float(batch_size*1000/np.mean(timings)),
                            'peak_allocated_MB':torch.cuda.max_memory_allocated()/1e6,'GPU':torch.cuda.get_device_name(0),'individual_call_ms':timings})
             print(ds,batch_size,rounds.mean(),flush=True)
-        del models,host;torch.cuda.empty_cache()
+        models.clear();del host;torch.cuda.empty_cache()
+    if not report:raise ValueError('Latency mode requires main-method strict seed11 runs.')
     write(out/'new_latency_measurements.json',report)

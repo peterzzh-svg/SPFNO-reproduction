@@ -1,46 +1,53 @@
 # SP-FNO 复现说明
 
-仓库只保存论文相关的实验代码、配置和说明。权重、预处理输入、固定划分、预测与实验数值结果位于单独的 `SPFNO_assets` 资产目录。
+本仓库对应论文《SP-FNO：结合傅里叶神经算子编码器与语义原型对齐的电机驱动工业设备跨域故障诊断方法》。SP-FNO指完整框架，FNO指信号编码器。仓库保存代码和配置；数据、权重和数值结果在单独的资产包。
 
-## 网盘链接
+## 一条命令复现数值结果
 
-作者尚未上传，`configs/assets.json` 中的链接和提取码暂为空。上传后更新该文件；不要把空链接写成已经公开。
+使用Python 3.11。将5个ZIP解压到同一父目录，合并得到完整的`SPFNO_assets`文件夹。下载地址由`configs/assets.json`提供；当前URL为空表示尚未上传，不能据此下载。
 
-下载并保留整个 `SPFNO_assets` 目录树，然后执行：
-
-```bash
-python -m pip install -r requirements.txt
-python reproduce.py --all --assets-dir "你的/SPFNO_assets路径" --out outputs/paper
+```shell
+python run_reproduction.py --assets-dir "D:/SPFNO_assets" --out outputs/paper --full-hash
 ```
 
-默认的一键命令从逐记录预测重新计算 426 次入稿实验的指标、核对分类表全部 136 个均值/标准差单元格，并从原始测速样本重算部署统计、重绘原型和表征分析数值图。它不是重新训练。
+该入口自动建立`.venv-reproduce`、安装锁定版本的报告依赖并运行复现；后续复用环境。首次安装需要连接PyPI；环境和资产齐备后，默认复现可离线运行，不需要GPU、PyTorch或嵌入API密钥。
 
-## 真正执行模型推理
+默认命令会检查文件哈希，从426组原始预测重新计算指标，核对136个分类均值/标准差单元格，从原始测速样本重算3个延迟单元格，并重建图5、图6的数值图。输出包括`per_run_metrics.csv`、`table_summary.json`、`paper_table_validation.json`、`deployment_summary_from_recorded_timings.json`和`figures/`。这是对存档实验的数值复算，不等于重新训练全部模型或重新测量论文中的延迟。
 
-安装与你硬件匹配的 PyTorch 后：
+如果当前Python已经安装`requirements.txt`：
 
-```bash
-python reproduce.py --mode inference --all --method CLIP_L1_domain_symmetric --device cuda --assets-dir "资产路径" --out outputs/inference
+```shell
+python reproduce.py --all --assets-dir "D:/SPFNO_assets" --out outputs/paper --full-hash
 ```
 
-这会加载 36 组原始主模型权重并在完整测试集上推理。已实测 19,729 条任务记录，预测变化数为 0。Cranfield 先对同一记录五个周期的 softmax 概率取平均；ZeMA 四项任务独立建模。
+## 实际执行权重及新训练
 
-## 从头训练
+按PyTorch官方安装选择器安装适合硬件的PyTorch，再安装`requirements-models.txt`。已验证的CUDA运行环境为PyTorch 2.11.0+cu128。默认报告环境与模型环境分开，避免默认命令安装GPU依赖。
 
-```bash
-python reproduce.py --mode train --dataset Cranfield --method CLIP_L1_domain_symmetric --protocol mixed --seed 11 --device cuda --assets-dir "资产路径" --out outputs/new_runs
+```shell
+python -m pip install -r requirements-models.txt
+python reproduce.py --mode inference --all --method CLIP_L1_domain_symmetric --device cuda --assets-dir "D:/SPFNO_assets" --out outputs/inference
+python reproduce.py --mode train --dataset Cranfield --method CLIP_L1_domain_symmetric --protocol mixed --seed 11 --device cuda --assets-dir "D:/SPFNO_assets" --out outputs/new_runs
 ```
 
-默认最多 200 轮、早停 15 轮、batch 32、学习率 0.001。快速检查可加 `--epochs 1 --patience 1`。只使用验证集选轮次，训练不会回写原始权重或归档结果。
+`inference`逐一执行36个主模型检查点，核对原始记录级预测；Cranfield先对5个周期的概率求平均。可改为`--device cpu`，运行会更慢。`--limit 8`仅验证有限记录，输出会明确标注，不能作为完整测试成绩。
 
-`FNO`、`CE_L1_domain`、`CLIP_L1_domain_mixed` 分别对应分类器、语义辅助和仅混合候选目标消融。Names/L2/L3 的原训练代码也保留，但原数值文本缓存缺失，需用 `--cache` 明确提供经过核验的缓存。
+`train`按固定准备数据和其记录的随机种子启动新训练，默认batch32、lr0.001、最多200轮、早停15轮；添加`--epochs 1 --patience 1`可做训练试运行。FNO、CE_L1_domain及CLIP_L1_domain_mixed分别对应论文中的分类器、语义辅助和mixed目标消融。
 
-## 必须区分的复现层次
+## 基线、表征分析与新测速
 
-- 归档结果复核：读取原始预测，重新计算指标和统计量。
-- 权重推理复核：真正执行已有模型，再与原预测逐条比较。
-- 从头训练：重新优化参数，结果写入新目录；不承诺逐位恢复历史训练轨迹。
-- 原型来源：L1 数值为基于验证分数方程取证恢复的归一化方向，不是原始 API 响应。完整主模型推理一致，并不能证明缺失 API 数组已恢复。
-- Mantis 共享冻结骨干未包含在原存档；分类头和原结果保留，重新运行前须补齐上游骨干。
+先阅读`docs/BASELINES.md`并准备可选依赖。基线按方法调用原有工作器；`--smoke`为缩小规模的路径检查，移除此参数才使用完整配置。
 
-基线和表征分析命令、依赖与限制详见英文 README 及 docs。未在这次整理中重新运行全部 200 轮训练。
+```shell
+python reproduce.py --mode baseline --dataset ESPset --method RF --protocol mixed --seed 11 --smoke --assets-dir "D:/SPFNO_assets" --out outputs/rf_check
+python reproduce.py --mode analyses --method CLIP_L1_domain_symmetric --device cuda --assets-dir "D:/SPFNO_assets" --out outputs/analyses
+python reproduce.py --mode latency --method CLIP_L1_domain_symmetric --protocol strict --seed 11 --device cuda --assets-dir "D:/SPFNO_assets" --out outputs/new_latency
+```
+
+`analyses`从冻结检查点重算表征指标；`latency`重新测量当前机器的延迟，不会拿论文的历史测速值冒充新测量。
+
+## 复现边界
+
+保留的实验仅涉及Cranfield、ESPset和ZeMA四项任务，mixed/strict协议及种子11/22/33。源码对照哈希在`configs/source_provenance.json`，验证记录在`docs/VALIDATION.md`。
+
+L1原型是取证恢复的归一化方向，原始嵌入API响应数组未恢复。36组权重能核对原始预测，不等于证明API数组逐位相同，也不保证恢复历史训练轨迹。Names/L2/L3历史数值文本缓存缺失，重新训练这些变体需提供已核验的`--cache`。Mantis共享预训练骨干未在原存档保留，分类头及原预测已提供；新训练需取得记录的上游版本。缺少条件时程序报错，不用已有分数替代训练。

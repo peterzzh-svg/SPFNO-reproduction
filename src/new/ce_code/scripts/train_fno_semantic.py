@@ -5,13 +5,12 @@
 - Validation only for best selection; test exactly once after restored best;
 - Cranfield: aggregate probabilities for all five cycles per parent before F1.
 """
-import os,sys,json,math,time,random,argparse,hashlib
+import os, json, time, random, argparse, hashlib
 # cuBLAS workspace must be configured before CUDA/PyTorch initialization.
 os.environ.setdefault('CUBLAS_WORKSPACE_CONFIG', ':4096:8')
 from pathlib import Path
 import numpy as np
 import torch
-from torch import nn
 from torch.nn import functional as F
 from sklearn.metrics import f1_score,accuracy_score,confusion_matrix
 from fno_semantic.original_fno import MainFNO
@@ -109,7 +108,7 @@ def run(args):
     seed_all(seed)
     if args.semantic_weight>0:
         if not args.cache:raise ValueError('semantic-weight>0 requires --cache')
-        vec,ids,cache_meta,cache_sha=read_cache(args.cache,dataset,target,classes,allow_mock=args.qa_synthetic)
+        vec,ids,cache_meta,cache_sha=read_cache(args.cache,dataset,target,classes,allow_mock=False)
         texts=torch.from_numpy(vec).to(device)
         class_ids=torch.from_numpy(ids).to(device)
         if args.contrast_loss=='multipos_icon':
@@ -124,7 +123,7 @@ def run(args):
     knowledge_tier=cache_meta.get('knowledge_tier') if texts is not None else None
     spec=make_signature(args,args.prepared,args.cache if args.semantic_weight>0 else None,meta,knowledge_tier)
     out=Path(args.out)
-    if args.qa_synthetic:out=out/'_QA_NEVER_REPORT'
+
     out.mkdir(parents=True,exist_ok=True)
     conf=out/'signature.json'
     if conf.exists():
@@ -162,7 +161,7 @@ def run(args):
         model.train()
         if aux:aux.train()
         order=rng.permutation(len(d['train']['y']))
-        if args.qa_synthetic:order=order[:min(32,len(order))]
+
         total_ce=total_sem=0.
         contrast_anchors=contrast_with_peer_positive=0
         text_positive_mass_sum=negative_target_mass_sum=0.
@@ -258,7 +257,7 @@ def run(args):
             'knowledge_tier':knowledge_tier,
             'train_class_counts':np.bincount(d['train']['y'],minlength=classes).tolist(),
             'class_weights':weights.cpu().numpy().tolist(),
-            'test_used_for_selection':False,'qa_synthetic':args.qa_synthetic,
+            'test_used_for_selection':False,'qa_synthetic':False,
             'elapsed_seconds':time.perf_counter()-tic}
     write_json(out/'result.json',result)
     print('FINAL test_macro_f1',test['macro_f1'],'saved',out)
@@ -280,6 +279,5 @@ def parser():
     p.add_argument('--device',choices=['cuda','cpu'],default='cuda')
     p.add_argument('--init-checkpoint',help='Optional exact original FNO best.pt (not needed to train from scratch)')
     p.add_argument('--resume',action='store_true')
-    p.add_argument('--qa-synthetic',action='store_true',help='unit/integration tests only; never report scores')
     return p
 if __name__=='__main__':run(parser().parse_args())

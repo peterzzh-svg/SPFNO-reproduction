@@ -1,11 +1,11 @@
 """Explicit input views; no train/test splitting, sensor imputation, or model training."""
 from pathlib import Path
-import hashlib,io,json,zipfile,sys
+import io, json, zipfile, sys
 import numpy as np
 import pandas as pd
 
 _HERE=Path(__file__).resolve().parent
-DEFAULT_PROTOCOL_ROOT=_HERE/'audited_protocol' if (_HERE/'audited_protocol').is_dir() else _HERE.parent/'four_dataset_splits_s11_s22_s33_20261026'
+DEFAULT_PROTOCOL_ROOT=_HERE.parent/'protocol'
 
 def locked_api(protocol_root=DEFAULT_PROTOCOL_ROOT):
     root=Path(protocol_root).resolve()
@@ -63,15 +63,6 @@ class TrainChannelScale:
         return (x-self.shift)/self.scale
     def state(self):return {'kind':self.kind,'fit_partition':'train','shift':self.shift.tolist(),'scale':self.scale.tolist()}
 
-def moment_left_pad(x,target_length=512,patch_length=8):
-    """No resampling. Use64 observations so valid patches never contain partial padding."""
-    x=np.asarray(x)
-    if x.ndim!=3:raise ValueError('Expected N,time,channel')
-    n,t,c=x.shape
-    if t>target_length or t%patch_length:raise ValueError('Context must fit and contain whole patches: use64, not60')
-    out=np.zeros((n,c,target_length),dtype=x.dtype);mask=np.zeros((n,target_length),dtype=np.int64)
-    out[:,:,-t:]=x.transpose(0,2,1);mask[:,-t:]=1
-    return out,mask
 
 def load_expert_variant(api,variant='recomputed_rss_float64',espset_zip=None):
     cfg=json.loads((api.ROOT/'splits/sources.json').read_text(encoding='utf-8'))
@@ -85,10 +76,9 @@ def load_expert_variant(api,variant='recomputed_rss_float64',espset_zip=None):
 def load_recipe_view(dataset,method,mode,seed,partition,protocol_root=DEFAULT_PROTOCOL_ROOT,channel_set='physical14',expert_variant='recomputed_rss_float64',**source_paths):
     """Returns deterministic pre-fit views; learned scaling/feature selection remains TRAIN ONLY.
 
-    Tree features are computed from raw physical units. SKAB windows use iter_recipe_windows.
+    Tree features are computed from raw physical units.
     """
     api=locked_api(protocol_root)
-    if dataset=='SKAB':raise ValueError('Use iter_recipe_windows for boundary-safe SKAB inputs')
     d=api.load_partition(dataset,mode,seed,partition,normalize=False,cycles=(dataset=='Cranfield'),sensor_only=False,channel_set=channel_set,**source_paths)
     d.update(dataset=dataset,method=method,partition=partition,protocol=mode,seed=seed)
     if dataset=='ESPset':
@@ -96,7 +86,7 @@ def load_recipe_view(dataset,method,mode,seed,partition,protocol_root=DEFAULT_PR
             d['X']=load_expert_variant(api,expert_variant,source_paths.get('espset_zip'))[d['indices']];d['expert_variant']=expert_variant
             d['required_fit_transform']='training-only feature StandardScaler'
         elif method=='InceptionTime':d['X']=sample_zscore(d['X'][:,:,None])
-        elif method in ['MetricEnsemble','HydraMR']:
+        elif method in ['HydraMR']:
             scale=api.load_split(dataset,mode,seed)['normalizer']['spectrum_train_q99_scale']
             d['X']=np.log1p(d['X']/scale)[:,:,None]
             d['adaptation']='audited train-q99 log1p, not opaque author D.normalize(constant)'
@@ -106,12 +96,12 @@ def load_recipe_view(dataset,method,mode,seed,partition,protocol_root=DEFAULT_PR
         d['X']=author_ma15(d['X'][:,:,2:3]);d['channels']=['current']
         if method=='RAVEN':d['X']=sample_minmax(d['X'])
         elif method=='HydraMR':d['required_fit_transform']='training-only channel StandardScaler; then author feature transforms/scalers'
-        elif method not in ['InceptionTime','LSTMFCN','HydraMR']:raise ValueError(method)
+        elif method not in ['InceptionTime','HydraMR']:raise ValueError(method)
     else:
-        if method in ['CNNKH','GCAEC']:
+        if method in ['GCAEC']:
             original_order=['EPS1','PS1','PS2','PS3','PS4','PS5','PS6','FS1','FS2','TS1','TS2','TS3','TS4','VS1','SE','CE','CP']
             order=[n for n in original_order if n in d['X']];d['X']=zema_author_1000(d['X'],order);d['channels']=order
-            d['required_fit_transform']='channel_max_train_only' if method=='CNNKH' else 'none; internal InstanceNormalization'
+            d['required_fit_transform']='none; internal InstanceNormalization'
         elif method in ['PEECOM','CatBoost']:
             from published_peecom_features import published_feature_matrix
             d['X'],d['feature_names'],d['feature_quality']=published_feature_matrix(d['X'])
@@ -119,13 +109,3 @@ def load_recipe_view(dataset,method,mode,seed,partition,protocol_root=DEFAULT_PR
         else:raise ValueError(method)
     return d
 
-def iter_recipe_windows(method,mode,seed,partition='train',protocol_root=DEFAULT_PROTOCOL_ROOT,shared_context=64,**source_paths):
-    """Shared64 is our adaptation; official ConvAE used60. Only observed data, no gap filling."""
-    if method not in ['ConvAE','MOMENTLP','TS2Vec','TRep']:raise ValueError(method)
-    api=locked_api(protocol_root)
-    for w in api.iter_skab_windows(mode,seed,partition,length=shared_context,stride=1,time_view='observation_index',normalize=True,**source_paths):
-        if method=='MOMENTLP':
-            xx,mask=moment_left_pad(w['X'][None]);w['model_X']=xx[0];w['input_mask']=mask[0]
-        else:w['model_X']=w['X']
-        w['context_length']=shared_context
-        yield w

@@ -14,24 +14,42 @@ def dump(p,obj):
 
 def fingerprint(a):return hashlib.sha256(np.ascontiguousarray(a).tobytes()).hexdigest()
 
+
+
 def full_coverage(y,parts,scored=None):
+
     y=np.asarray(y);y=y[:,None] if y.ndim==1 else y
+
     for ids in parts:
+
         ids=np.asarray(ids,int)
+
         if scored is not None:ids=ids[scored[ids]]
+
         if len(ids)==0:return False
+
         if any(set(y[ids,j])!=set(y[:,j]) for j in range(y.shape[1])):return False
+
     return True
 
 def partition_score(y,parts,fractions):
+
     y=np.asarray(y);y=y[:,None] if y.ndim==1 else y
+
     score=0.
+
     for ids,frac in zip(parts,fractions):
+
         score+=5*(len(ids)/len(y)-frac)**2
+
         for j in range(y.shape[1]):
+
             for c in np.unique(y[:,j]):
+
                 n=(y[:,j]==c).sum();k=(y[ids,j]==c).sum()
+
                 score+=(k/n-frac)**2/y.shape[1]
+
     return float(score)
 
 def choose_groups(y,groups,fractions,seed,scored=None):
@@ -68,10 +86,7 @@ def emit(out,dataset,protocol,seed,parts,y,target_names,meta,groups=None,scored=
     all_idx=np.concatenate(list(parts.values()))
     assert len(np.unique(all_idx))==len(all_idx)==len(y)
     assert np.array_equal(np.sort(all_idx),np.arange(len(y)))
-    if dataset!='SKAB':assert full_coverage(y,[parts[k] for k in ['train','val','test']])
-    else:
-        assert np.all(np.asarray(y)[parts['train']]==0)
-        assert full_coverage(y,[parts['val'],parts['test']],scored)
+    assert full_coverage(y,[parts[k] for k in ['train','val','test']])
     if groups is not None:
         gs=[set(np.asarray(groups)[parts[k]]) for k in ['train','val','test']]
         assert not(gs[0]&gs[1] or gs[0]&gs[2] or gs[1]&gs[2])
@@ -163,71 +178,7 @@ def cranfield(src,out):
        'selected_strict_policy':'40kgf fixed heldout; -40 and 20kgf source grouped validation',
        'all_13_states_present_on_every_load':True,'independent_sample_unit':'80-second recording, not its five cycles'}
 
-class DSU:
-    def __init__(self,n):self.p=list(range(n))
-    def find(self,a):
-        while self.p[a]!=a:self.p[a]=self.p[self.p[a]];a=self.p[a]
-        return a
-    def union(self,a,b):self.p[self.find(b)]=self.find(a)
 
-def skab(src,out):
-    p=src/'skab';d=out/'SKAB';d.mkdir(exist_ok=True)
-    normal=pd.read_csv(p/'normal_clean.csv');test=pd.read_csv(p/'test_metadata.csv')
-    normal['source_kind']='clean_normal';test['source_kind']='test_experiment'
-    full=pd.concat([normal,test],ignore_index=True);y=full.anomaly.to_numpy(np.int64);n0=len(normal);n=len(full)
-    full['global_index']=np.arange(n)
-    full['family']=full.source_file.str.split('/').str[0]
-    # Metadata CSV has explicit booleans and no duplicated sensor arrays.
-    for k,default in [('label_conflict',False),('matches_original_normal_file',False),('eval_official',True),('eval_unique_unambiguous',True)]:
-        full[k]=[default if pd.isna(x) else bool(x) for x in full[k]]
-    full['partition']=full['partition'].fillna('experiment_context')
-    sensors=json.loads((p/'schema.json').read_text(encoding='utf-8'))['sensors']
-    full=full.drop(columns=sensors,errors='ignore')
-    # Globally valid strict pointwise evaluation: originals retained for context.
-    score=np.r_[np.ones(n0,bool),test.eval_unique_unambiguous.to_numpy(bool)]
-    np.save(d/'y.npy',y,allow_pickle=False);np.save(d/'evaluation_mask.npy',score,allow_pickle=False)
-    normal_split=json.loads((p/'normal_split.json').read_text(encoding='utf-8'))
-    train=np.array(normal_split['train'],int);cal=np.array(normal_split['calibration'],int);embargo=np.array(normal_split['embargo'],int)
-    pool=np.arange(n0,n);assert not(set(full.loc[np.r_[train,cal],'observation_id'])&set(full.loc[pool,'observation_id']))
-    obs=test.observation_id.to_numpy();obs_seen={}
-    # Mixed atomic units are non-overlapping 300-second blocks inside long-gap segments.
-    block_keys=[]
-    for _,part in test.groupby(['source_file','segment_id'],sort=False):
-        t=part.timestamp_unix_s.to_numpy();blocks=(t-t[0])//300
-        block_keys.extend((int(i),f'{part.source_file.iloc[0]}::{int(part.segment_id.iloc[0])}::{int(b)}') for i,b in zip(part.index,blocks))
-    block_keys=dict(block_keys);_,block_ids=np.unique([block_keys[i] for i in range(len(test))],return_inverse=True)
-    dsu=DSU(int(block_ids.max())+1)
-    for i,oid in enumerate(obs):
-        if oid in obs_seen:dsu.union(int(block_ids[obs_seen[oid]]),int(block_ids[i]))
-        else:obs_seen[oid]=i
-    mixed_g=np.array([dsu.find(int(b)) for b in block_ids])
-    connected=pd.read_csv(p/'test_connected_groups.csv').set_index('source_file').overlap_connected_group.to_dict()
-    strict_g=test.source_file.map(connected).to_numpy(int)
-    full['mixed_eval_group']=np.r_[np.full(n0,-1),mixed_g]
-    full['strict_eval_group']=np.r_[np.full(n0,-1),strict_g]
-    full.to_csv(d/'rows.csv',index=False)
-    families=pd.Categorical(test.family if 'family' in test else test.source_file.str.split('/').str[0],categories=['other','valve1','valve2']).codes
-    balance_y=np.c_[y[pool],families];rows=[]
-    for seed in SEEDS:
-        for mode,g in [('mixed',mixed_g),('strict',strict_g)]:
-            parts,search=choose_groups(balance_y,g,[1/3,2/3],seed,score[pool])
-            val,te=pool[parts[0]],pool[parts[1]]
-            assert not(set(full.loc[val,'observation_id'])&set(full.loc[te,'observation_id']))
-            if mode=='strict':assert not(set(full.loc[val,'source_file'])&set(full.loc[te,'source_file']))
-            rows.append(emit(out,'SKAB',mode,seed,{'train':train,'val':val,'test':te,'calibration':cal,'embargo':embargo},y,['anomaly'],
-              {'index_unit':'combined_row_normal_first_then_test_metadata_order','task':'normal_only_training_anomaly_detection',
-               'class_coverage_exception':'train and calibration intentionally contain only normal; val/test contain both classes',
-               'strict_type':'whole_overlap_connected_experiment_groups' if mode=='strict' else 'mixed_experiment_300s_blocks',
-               'real_cross_device':False,'normal_training_fixed_across_modes_and_seeds':True,
-               'source_clean_normal_rows':n0,'evaluation_mask_file':'SKAB/evaluation_mask.npy',
-               'threshold_policy':'fit normal calibration only; val anomaly labels may select models but never fit threshold to test labels',
-               'window_policy':'causal windows cannot cross partition, source file, long-gap segment; scores at eligible endpoint',
-               'file_families_covered_in_val_and_test':['other','valve1','valve2'],'search':search},scored=score))
-    return rows,{'real_device_id_available':False,'test_experiments':34,'overlap_connected_experiment_groups':int(len(np.unique(strict_g))),
-       'mixed_connected_timeblock_groups':int(len(np.unique(mixed_g))),
-       'selected_task':'normal-only training anomaly detection, confirmed by user',
-       'normal_train_rows':len(train),'normal_calibration_rows':len(cal),'embargo_rows':len(embargo),
-       'full_class_rule':'both labels required in scored val and test; normal-only train is deliberate'}
 
 def main():
     ap=argparse.ArgumentParser();ap.add_argument('--clean-root',type=Path,default=ROOT.parent/'three_dataset_clean_v1_20261026'/'data')
@@ -235,20 +186,20 @@ def main():
     ap.add_argument('--output',type=Path,default=ROOT/'splits');a=ap.parse_args()
     if a.output.exists() and any(a.output.iterdir()):raise SystemExit('Output exists; choose a new --output')
     a.output.mkdir(parents=True,exist_ok=True);catalog=[];feasibility={}
-    for name,fn,arg in [('ESPset',espset,a.espset_zip),('ZeMA',zema,a.clean_root),('Cranfield',cranfield,a.clean_root),('SKAB',skab,a.clean_root)]:
+    for name,fn,arg in [('ESPset',espset,a.espset_zip),('ZeMA',zema,a.clean_root),('Cranfield',cranfield,a.clean_root)]:
         rr,ff=fn(arg,a.output);catalog+=rr;feasibility[name]=ff
         print(name,'created',len(rr),'full-coverage protocol files',flush=True)
-    assert len(catalog)==24
+    assert len(catalog)==18
     dump(a.output/'catalog.json',catalog);dump(a.output/'feasibility.json',feasibility)
     dump(a.output/'sources.json',{'espset_zip':str(a.espset_zip.resolve()),'three_dataset_clean_root':str(a.clean_root.resolve()),
         'seeds':SEEDS,'classification_target_ratio':[.7,.1,.2],'candidate_count_per_seed_protocol':N_CANDIDATES,
-        'strict_holdouts_fixed':'ESPset devices1/9; Cranfield load40; ZeMA combination-disjoint; SKAB experiment-disjoint val/test',
+        'strict_holdouts_fixed':'ESPset devices1/9; Cranfield load40; ZeMA combination-disjoint',
         'no_model_training':True,'no_label_or_sensor_modifications':True})
     flat=[]
     for c in catalog:
         for part,s in c['coverage'].items():flat.append({'dataset':c['dataset'],'protocol':c['protocol'],'seed':c['seed'],
             'partition':part,'rows':s['rows'],'scored_rows':s['scored_rows'],'class_counts':json.dumps(s['class_counts'],ensure_ascii=False)})
     pd.DataFrame(flat).to_csv(a.output/'counts.csv',index=False,encoding='utf-8-sig')
-    print('ALL24 CREATED',flush=True)
+    print('ALL18 CREATED',flush=True)
 
 if __name__=='__main__':main()

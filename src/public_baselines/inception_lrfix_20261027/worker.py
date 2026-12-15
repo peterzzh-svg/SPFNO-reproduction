@@ -1,7 +1,7 @@
-"""User-authorized scheduler repair; original tsai backbone/data/fastai optimizer retained."""
+"""Cranfield InceptionTime with source-validation plateau learning-rate scheduling."""
 import os,sys,json,time,argparse,traceback,hashlib
 from pathlib import Path
-BASE=Path('/SPFNO_ASSETS/five_methods_200e_p15_20261027')
+BASE=Path(__file__).resolve().parent.parent/'five_methods_200e_p15_20261027'
 sys.path.append(str(BASE))
 import numpy as np
 import torch
@@ -12,7 +12,7 @@ from tsai_training import predict_model,log_epoch
 
 def digest():
     h=hashlib.sha256()
-    for p in sorted(ROOT.glob('*.py')):h.update(p.name.encode());h.update(p.read_bytes())
+    for p in sorted(Path(__file__).resolve().parent.glob('*.py')):h.update(p.name.encode());h.update(p.read_bytes())
     return h.hexdigest()
 
 class PlateauPolicy:
@@ -30,7 +30,8 @@ def run(task,out,smoke=False):
     from fastai.learner import Learner
     from fastai.losses import CrossEntropyLossFlat
     from fastai.callback.core import Callback,CancelFitException
-    import fastai.callback.progress
+    import importlib
+    importlib.import_module('fastai.callback.progress')
     from torch.utils.data import TensorDataset
     seed_all(task['seed']);d=load_views(task)
     assert task['implementation_source_digest']==digest()
@@ -41,7 +42,7 @@ def run(task,out,smoke=False):
             for k in ['X','y','parent_record']:v[k]=v[k][ix]
     model=make_model('Cranfield','InceptionTime',13)
     datasets=[TensorDataset(torch.tensor(d[p]['X']).transpose(1,2),torch.tensor(d[p]['y'])) for p in ['train','val']]
-    dls=DataLoaders.from_dsets(*datasets,bs=64,num_workers=0,device=torch.device('cuda'))
+    dls=DataLoaders.from_dsets(*datasets,bs=64,num_workers=0,device=torch.device(os.environ.get('SPFNO_DEVICE','cuda')))
     policy=PlateauPolicy();selected=[0];maxep=2 if smoke else 200
     class RecordSelection(Callback):
         def before_epoch(self):self.started=time.time();self.epoch_lr=float(self.learn.opt.hypers[0]['lr'])
@@ -61,7 +62,7 @@ def run(task,out,smoke=False):
     learn=Learner(dls,model,loss_func=CrossEntropyLossFlat(),lr=.001,cbs=[RecordSelection()])
     dump(out/'repair_config.json',{'changed':'replace fit_one_cycle200 pct_start.25 with validation-plateau LR policy','lr_initial':.001,'factor':.5,'lr_patience':5,'lr_min':1e-6,'max_epochs':maxep,'early_stop_patience':15,'unchanged':['native tsai InceptionTime architecture','fastai default optimizer and weight decay','batch64','current-only MA15 inputs','locked partitions','parent-record mean-probability evaluation'],'test_used_for_scheduler':False,'author_recipe_exact':False,'reason':'one-cycle warmup to epoch50 conflicted with P15; avoid stopping before LR decay'})
     with learn.no_bar(),learn.no_logging():learn.fit(maxep,lr=.001)
-    model.load_state_dict(torch.load(out/'best.pt',weights_only=True,map_location='cuda'))
+    model.load_state_dict(torch.load(out/'best.pt',weights_only=True,map_location=os.environ.get('SPFNO_DEVICE','cuda')))
     tr,_=classification_metric(d['train'],predict_model(model,task,d['train']['X']),np.arange(13))
     complete_classification(task,out,d,{p:predict_model(model,task,d[p]['X']) for p in ['val','test']},np.arange(13),extra={'backend':'tsai0.4.1 + fastai native fit; repaired validation plateau scheduler','max_epochs':maxep,'patience':15,'best_epoch':selected[0],'epochs_run':int(learn.epoch)+1,'restore_best':True,'train_at_selected_checkpoint':tr,'implementation_source_digest':digest(),'supersedes_task_id':task['supersedes_task_id'],'author_recipe_exact':False})
 

@@ -4,7 +4,7 @@ Metrics are recomputed from predictions. Inference actually executes the model.
 Training starts a new run and never substitutes archived scores for training.
 """
 from pathlib import Path
-import argparse,csv,hashlib,json,os,subprocess,sys,time,collections,shutil,runpy
+import argparse, csv, hashlib, json, os, subprocess, sys, time, collections, shutil
 import numpy as np
 
 ROOT=Path(__file__).resolve().parent
@@ -161,6 +161,7 @@ def recovered_cache(r,assets,out):
     return target
 
 def train(runs,assets,out,a):
+    trained=0
     for r in runs:
         if r['family']=='public_baseline':continue
         root=ROOT/'src/new/clip_code'
@@ -181,6 +182,8 @@ def train(runs,assets,out,a):
         env=dict(os.environ,PYTHONPATH=str(root),CUBLAS_WORKSPACE_CONFIG=':4096:8')
         print('Starting NEW training:',r['id'],flush=True)
         subprocess.run(cmd,cwd=root,env=env,check=True)
+        trained+=1
+    if not trained:raise ValueError('No trainable SP-FNO/ablation selected. Use --mode baseline for public comparisons.')
 
 def link_file(source,target):
     target.parent.mkdir(parents=True,exist_ok=True)
@@ -212,18 +215,32 @@ def prepare_baselines(assets,out):
 
 def baseline(runs,assets,out,a):
     runtime,esp=prepare_baselines(assets,out)
+    completed=0
     for r in runs:
         if r['family']!='public_baseline':continue
+        if r['method']=='MantisHead':
+            location=Path(a.mantis_checkpoint).resolve() if a.mantis_checkpoint else runtime/'checkpoints/MantisV2'
+            if not all((location/name).is_file() for name in ['config.json','model.safetensors','WEIGHT_LOCK.json']):
+                raise FileNotFoundError('The shared MantisV2 backbone is not in the retained asset package. See docs/BASELINES.md, retrieve the recorded revision, and pass --mantis-checkpoint PATH.')
         folder={'DeepFusion':'deepfusion_extension_20261027','LightGBM':'lightgbm_extension_20261027','InceptionTime':'inception_lrfix_20261027'}.get(r['method'],'five_methods_200e_p15_20261027')
         source=ROOT/'src/public_baselines'/folder
         record=read(assets/r['result']);task=dict(record['task']);task['project_root']=str(source)
         task['worker_script']=str(source/'worker.py');task['max_epochs']=a.epochs;task['patience']=a.patience
+        task['historical_implementation_source_digest']=task.get('implementation_source_digest')
+        h=hashlib.sha256()
+        for p in sorted(source.glob('*.py')):h.update(p.name.encode());h.update(p.read_bytes())
+        task['implementation_source_digest']=h.hexdigest()
         if a.device=='cpu':task['resource']='cpu'
         # Run each baseline in a clean process because archived modules share
         # names (common, worker, model). Preserve the original model code.
         cmd=[sys.executable,str(ROOT/'baseline_worker.py'),'--source',str(source),'--runtime',str(runtime),'--esp',str(esp),'--task',json.dumps(task)]
         if a.smoke:cmd+=['--smoke']
-        subprocess.run(cmd,check=True)
+        env=dict(os.environ,SPFNO_DEVICE=a.device)
+        if a.upstream_dir:env['SPFNO_UPSTREAM_DIR']=str(Path(a.upstream_dir).resolve())
+        if a.mantis_checkpoint:env['SPFNO_MANTIS_CHECKPOINT']=str(Path(a.mantis_checkpoint).resolve())
+        subprocess.run(cmd,env=env,check=True)
+        completed+=1
+    if not completed:raise ValueError('No public baseline selected. Choose a baseline --method listed in docs/BASELINES.md.')
 
 def verify_assets(assets,a):
     manifest=read(assets/'manifest.json')['assets'];missing=[];bad=[]
@@ -246,11 +263,18 @@ def main():
     p.add_argument('--batch',type=int,default=8);p.add_argument('--threads',type=int,default=2);p.add_argument('--limit',type=int,default=0)
     p.add_argument('--full-hash',action='store_true');p.add_argument('--epochs',type=int,default=200);p.add_argument('--patience',type=int,default=15)
     p.add_argument('--cache');p.add_argument('--smoke',action='store_true')
+    p.add_argument('--upstream-dir',help='External author repositories for Hydra/MultiRocket and optional Mantis source')
+    p.add_argument('--mantis-checkpoint',help='External MantisV2 directory containing config, model and WEIGHT_LOCK.json')
     a=p.parse_args();assets=Path(a.assets_dir).resolve();out=Path(a.out).resolve()
+    if a.batch<1 or a.threads<1 or a.epochs<1 or a.patience<1 or a.limit<0:p.error('Batch, threads, epochs and patience must be positive; limit must be nonnegative.')
+    if out.is_relative_to(assets):p.error('Choose --out outside the read-only asset directory.')
     if not (assets/'manifest.json').is_file():p.error('Download the Baidu asset folder listed in configs/assets.json, then pass --assets-dir PATH. The author upload link may still be pending.')
     config=read(ROOT/'configs/experiments.json');runs=selected(config,a)
+    manifest=read(assets/'manifest.json')
+    if manifest['runs']!=config['runs']:raise ValueError('The asset package and code experiment manifests do not match.')
     if a.mode=='doctor':verify_assets(assets,a)
     elif a.mode=='paper':
+        verify_assets(assets,a)
         table_metrics(runs,assets,out)
         from paper_support import deployment_archive,figures
         deployment_archive(assets,out);figures(assets,out/'figures')

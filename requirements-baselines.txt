@@ -1,12 +1,9 @@
--r requirements.txt
-scikit-learn>=1.4,<2
+-r requirements-models.txt
 numba
 joblib
+PyWavelets
 catboost
 lightgbm==4.6.0
-sktime
 aeon
-tsai
-fastai
 safetensors
 huggingface-hub

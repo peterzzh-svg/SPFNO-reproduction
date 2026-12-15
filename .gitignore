@@ -11,3 +11,4 @@ work/
 *.joblib
 *.zip
 .env
+.venv-reproduce/

@@ -6,7 +6,7 @@ Validate and select on train-known candidate bank; test once after best restore.
 """
 import os
 os.environ.setdefault('CUBLAS_WORKSPACE_CONFIG', ':4096:8')
-import argparse,hashlib,json,random,time
+import argparse, hashlib, json, time
 from pathlib import Path
 import numpy as np
 import torch
@@ -66,7 +66,7 @@ def run(args):
     seed_all(int(meta['seed']))
     classes=int(meta['classes'])
     vec,ids,cache_meta,_=read_cache(args.cache,meta['dataset'],meta['target'],classes,
-                                   allow_mock=args.qa_synthetic)
+                                   allow_mock=False)
     # I-Con uniformly weights EACH text candidate; use equal K per class.
     counts=np.bincount(ids,minlength=classes)
     if np.any(counts<=0) or len(set(counts.tolist()))!=1:
@@ -77,7 +77,7 @@ def run(args):
     spec=signature(args,meta)
     spec['knowledge_tier']=tier
     out=Path(args.out)
-    if args.qa_synthetic:out=out/'_QA_NEVER_REPORT'
+
     out.mkdir(parents=True,exist_ok=True)
     signature_path=out/'signature.json'
     if signature_path.exists():
@@ -115,7 +115,7 @@ def run(args):
         if bad>=args.patience:break
         fno.train();icon.train()
         order=rng.permutation(len(d['train']['y']))
-        if args.qa_synthetic:order=order[:min(args.batch,len(order))]
+
         total=0.;n_anchor=0;peer_anchor=0
         for st in range(0,len(order),args.batch):
             ix=order[st:st+args.batch]
@@ -175,7 +175,7 @@ def run(args):
         'text_mode':cache_meta['mode'],'knowledge_tier':tier,'embedding_dim':vectors.shape[1],
         'validation':validation,'test':testing,'best_epoch':best_epoch,
         'alpha':args.icon_alpha,'temperature':args.temperature,'batch':args.batch,
-        'qa_synthetic':args.qa_synthetic,'elapsed_seconds':time.perf_counter()-tic})
+        'qa_synthetic':False,'elapsed_seconds':time.perf_counter()-tic})
     print('TEST',testing['macro_f1'],'saved',out)
 
 
@@ -195,7 +195,6 @@ def parser():
     p.add_argument('--eval-batch',type=int,default=8)
     p.add_argument('--device',choices=['cpu','cuda'],default='cuda')
     p.add_argument('--init-checkpoint',default=None)
-    p.add_argument('--qa-synthetic',action='store_true')
     p.add_argument('--resume',action='store_true')
     return p
 

@@ -1,19 +1,19 @@
-import json,time,hashlib,requests
+"""Download the recorded MantisV2 revision from Hugging Face into an external directory."""
 from pathlib import Path
-R=Path(__file__).resolve().parent
-meta=json.loads((R/'MANTIS_HF_METADATA.json').read_text());rev=meta['sha']
-root=R/'checkpoints/MantisV2';root.mkdir(parents=True,exist_ok=True)
-api=f'https://hf-mirror.com/api/models/paris-noah/MantisV2/tree/{rev}?recursive=true&expand=true'
-resp=requests.get(api,timeout=45);resp.raise_for_status();tree=resp.json()
-(root/'UPSTREAM_FILES.json').write_text(json.dumps(tree,indent=2),encoding='utf-8')
-files={x['path']:x for x in tree};lock={'repo':'paris-noah/MantisV2','revision':rev,'files':{}}
-for name in ['config.json','model.safetensors']:
- p=root/name;entry=files[name];expected=entry.get('lfs',{}).get('oid')
- if not p.exists():
-  url=f'https://hf-mirror.com/paris-noah/MantisV2/resolve/{rev}/{name}?download=true&fresh={int(time.time())}'
-  response=requests.get(url,timeout=120);response.raise_for_status();p.write_bytes(response.content)
- actual=hashlib.sha256(p.read_bytes()).hexdigest()
- if expected and actual!=expected:raise ValueError('LFS SHA256 mismatch '+name)
- lock['files'][name]={'sha256':actual,'expected_lfs_sha256':expected,'bytes':p.stat().st_size}
- print(name,p.stat().st_size,actual,flush=True)
-(root/'WEIGHT_LOCK.json').write_text(json.dumps(lock,indent=2),encoding='utf-8')
+import argparse,hashlib,json
+
+def main():
+    p=argparse.ArgumentParser();p.add_argument('--destination',required=True,type=Path)
+    args=p.parse_args()
+    from huggingface_hub import hf_hub_download
+    source=json.loads((Path(__file__).parent/'MANTIS_UPSTREAM.json').read_text(encoding='utf-8'))
+    dest=args.destination.resolve();dest.mkdir(parents=True,exist_ok=True)
+    lock={'repo':source['model_repo'],'revision':source['model_revision'],'files':{}}
+    for name in ['config.json','model.safetensors']:
+        path=Path(hf_hub_download(repo_id=source['model_repo'],revision=source['model_revision'],filename=name,local_dir=dest))
+        with path.open('rb') as stream:digest=hashlib.file_digest(stream,'sha256').hexdigest()
+        lock['files'][name]={'sha256':digest,'bytes':path.stat().st_size}
+    (dest/'WEIGHT_LOCK.json').write_text(json.dumps(lock,indent=2),encoding='utf-8')
+    print(dest)
+
+if __name__=='__main__':main()

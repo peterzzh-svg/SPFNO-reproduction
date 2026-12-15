@@ -2,7 +2,7 @@
 import sys,os,json,time,argparse,hashlib,importlib.util,traceback
 from pathlib import Path
 sys.path.insert(0,str(Path(__file__).resolve().parent/'vendor'))
-sys.path.append('/SPFNO_ASSETS/five_methods_200e_p15_20261027')
+sys.path.append(str(Path(__file__).resolve().parent.parent/'five_methods_200e_p15_20261027'))
 from common import ROOT,dump,seed_all,source_digest,classification_views,complete_classification
 import numpy as np
 import pandas as pd
@@ -10,7 +10,8 @@ import joblib
 import lightgbm
 
 def load_author():
-    lock=json.load(open(ROOT/'AUTHOR_LOCK.json'));path=ROOT/'author/compare_lightgbm_baseline.py'
+    source=Path(__file__).resolve().parent
+    lock=json.loads((source/'AUTHOR_LOCK.json').read_text(encoding='utf-8'));path=source/'author/compare_lightgbm_baseline.py'
     assert hashlib.sha256(path.read_bytes()).hexdigest()==lock['script_sha256']
     assert lightgbm.__version__==lock['lightgbm_version']
     spec=importlib.util.spec_from_file_location('published_lightgbm',path);module=importlib.util.module_from_spec(spec);spec.loader.exec_module(module)
