@@ -57,7 +57,7 @@
   {
     "file": "src/new/clip_code/fno_semantic/clip_similarity.py",
     "archived_sha256": "fce1a92fb4b42b4d5adc033f2bec799f0b3ae5290bab70ae2d6d16616231ff5a",
-    "portable_sha256": "fce1a92fb4b42b4d5adc033f2bec799f0b3ae5290bab70ae2d6d16616231ff5a"
+    "portable_sha256": "e8399ee0520a1fb2c119d916b5c482b3c89a1886cdef4532c25c42f9c6e5c637"
   },
   {
     "file": "src/new/clip_code/fno_semantic/cache_io.py",
@@ -192,7 +192,7 @@
   {
     "file": "src/public_baselines/deepfusion_extension_20261027/worker.py",
     "archived_sha256": "d3343ab6d1915f1c092ebbf3df26b7b83d5da53316cde89fdbd490189133a2c3",
-    "portable_sha256": "d76e9a33af7ec6e96f43744549e1c33d6d65884f9902b75ddd72c85f828e46be"
+    "portable_sha256": "6774ba05688c57059b11942f6fc7364840b00dc7d2fb2a76aba09d1a8ac8cb37"
   },
   {
     "file": "src/public_baselines/five_methods_200e_p15_20261027/views.py",
@@ -222,7 +222,7 @@
   {
     "file": "src/public_baselines/five_methods_200e_p15_20261027/paper_models.py",
     "archived_sha256": "f0695a89d0b8ebade028cd771114bca823bb1fc6c7198fc5ecf77f54345ccefc",
-    "portable_sha256": "cfccbb314a6ba53328d0d8cc7c9ca66d9b29e57263cc021781de14585787ad72"
+    "portable_sha256": "a26b47b34320a5d60c13689f97af671def40f4b926ac898820a9bbe4dd1cfcdb"
   },
   {
     "file": "src/public_baselines/five_methods_200e_p15_20261027/features.py",

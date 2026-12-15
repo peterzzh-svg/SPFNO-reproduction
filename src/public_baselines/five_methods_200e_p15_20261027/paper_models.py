@@ -1,4 +1,4 @@
-"""Independent paper-based models. Implementation assumptions: REPRODUCTION_NOTES.md."""
+"""MantisV2 signal-encoder adapter with a batch-normalized linear classification head."""
 import torch
 from torch import nn
 from torch.nn import functional as F

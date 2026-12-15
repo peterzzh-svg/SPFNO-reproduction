@@ -8,7 +8,7 @@ The reporting environment was created independently with Python 3.11 and the exa
 - Completed one-epoch training checks for SP-FNO, the mixed-candidate objective, the FNO classifier and the semantic-auxiliary classifier. These are new smoke checks, not the paper's full training results.
 - Executed RF, RAVEN, CatBoost, LightGBM, GCAEC and DeepFusion baseline checks. LightGBM used the unmodified author's 300-tree factory. Other smoke runs used their explicitly reduced settings.
 - Rebuilt all 18 classification split protocols from the supplied source views; every index array matched the retained partitions exactly.
-- The FNO encoder and semantic-loss modules have unchanged Python syntax trees. All 54 retained definition files preserve the source bytes used by tier-hash checks. The author LightGBM source matches its locked SHA-256.
+- The FNO encoder and semantic-loss modules have unchanged computational syntax trees, excluding comments and docstrings. All 54 retained definition files preserve the source bytes used by tier-hash checks. The author LightGBM source matches its locked SHA-256.
 - Static undefined-name/import checks passed. The reporting command and one training check were also tested from the Git-exported source ZIP.
 
 The preserved numerical core was previously checked by reconstructing all three representation metrics for the 72 full/mixed L1 frozen models; every value matched its retained analysis.

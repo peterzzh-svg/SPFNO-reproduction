@@ -2,7 +2,7 @@
 
 FNO pooled h -> projected normalized z; Qwen static text embeddings -> normalized
 class prototypes. Inference uses cos(z, prototype), never gold test labels.
-The original user's only positive rule applies to each distinct batch position:
+Positive pairs are defined by class equality at distinct batch positions:
   y_i == y_j and i != j -> positive, otherwise negative.
 """
 import torch
