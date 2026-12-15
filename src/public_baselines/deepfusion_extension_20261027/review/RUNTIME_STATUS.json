@@ -1,0 +1,16 @@
+{
+  "python": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+  "packages": {
+    "torch": "2.13.0",
+    "tensorflow": "2.15.1",
+    "scikit-learn": "1.5.2",
+    "numba": "0.66.0",
+    "catboost": null,
+    "tsai": null,
+    "momentfm": null,
+    "pytorch-metric-learning": null,
+    "skorch": null
+  },
+  "ridge_normalize_argument_supported": false,
+  "complete_trainers_verified": false
+}

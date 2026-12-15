@@ -1,0 +1,46 @@
+{
+  "_id": "6928882f3a0cd2e446f73441",
+  "id": "paris-noah/MantisV2",
+  "private": false,
+  "tags": [
+    "safetensors",
+    "license:apache-2.0",
+    "region:us"
+  ],
+  "downloads": 27787,
+  "likes": 2,
+  "modelId": "paris-noah/MantisV2",
+  "author": "paris-noah",
+  "sha": "8f6ca35cb54ab14b120618943c6fca5ddf5a76a6",
+  "lastModified": "2026-08-21T09:56:46.000Z",
+  "gated": false,
+  "disabled": false,
+  "model-index": null,
+  "config": {},
+  "cardData": {
+    "license": "apache-2.0"
+  },
+  "siblings": [
+    {
+      "rfilename": ".gitattributes"
+    },
+    {
+      "rfilename": "README.md"
+    },
+    {
+      "rfilename": "config.json"
+    },
+    {
+      "rfilename": "model.safetensors"
+    }
+  ],
+  "spaces": [],
+  "createdAt": "2025-11-27T17:19:43.000Z",
+  "safetensors": {
+    "parameters": {
+      "F32": 4188690
+    },
+    "total": 4188690
+  },
+  "usedStorage": 16771648
+}

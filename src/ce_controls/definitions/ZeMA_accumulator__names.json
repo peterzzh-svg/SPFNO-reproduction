@@ -1,0 +1,27 @@
+{
+  "dataset": "ZeMA",
+  "target": "accumulator",
+  "knowledge_tier": "names",
+  "classes": [
+    {
+      "class_id": 0,
+      "name": "accumulator state 90",
+      "definitions": []
+    },
+    {
+      "class_id": 1,
+      "name": "accumulator state 100",
+      "definitions": []
+    },
+    {
+      "class_id": 2,
+      "name": "accumulator state 115",
+      "definitions": []
+    },
+    {
+      "class_id": 3,
+      "name": "accumulator state 130",
+      "definitions": []
+    }
+  ]
+}

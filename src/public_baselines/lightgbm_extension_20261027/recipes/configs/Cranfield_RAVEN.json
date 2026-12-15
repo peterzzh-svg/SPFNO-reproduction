@@ -1,0 +1,73 @@
+{
+  "common": {
+    "version": "method_reuse_v1_20261026",
+    "datasets": [
+      "ESPset",
+      "ZeMA",
+      "Cranfield",
+      "SKAB"
+    ],
+    "seeds": [
+      11,
+      22,
+      33
+    ],
+    "protocols": [
+      "mixed",
+      "strict"
+    ],
+    "data_protocol": "audited v2 data_lock required; do not run original dataset splitters",
+    "no_sensor_array_or_index_changes": true,
+    "fit_scope": "training only; do not refit feature scaling/selectors on validation, calibration or test",
+    "same_sensor_budget_within_dataset": true,
+    "no_synthetic_fault_examples_in_main": true,
+    "all_models_share_indices_but_not_forced_to_share_author_specific_normalization": true,
+    "no_training_launched": true,
+    "runtime_status": "input arithmetic checked;16 end-to-end model trainers NOT verified",
+    "source_priority": "dataset-specific runnable path for input arithmetic; explicit paper-over-code selection only where recorded; unresolved settings never called exact reproduction"
+  },
+  "dataset": "Cranfield",
+  "model_id": "RAVEN",
+  "original": {
+    "input": "RAVEN comparison: current only;400 samples/cycle, MA15;13 severity states",
+    "split": "cycles randomly held out; paper30%,code20%"
+  },
+  "adopt": {
+    "input": "400-point current-only cycles; all5 inherit clean parent record",
+    "preprocessing": "author MA15, then sample minmax[-1,1]",
+    "aggregation": "mean class probabilities over5 cycles per record; primary metrics at record level",
+    "class_count": 13
+  },
+  "augmentation": {
+    "explicit_input_augmentation": "none found in the selected training path; not a proof about every repository file",
+    "reuse": "none",
+    "not_augmentation": [
+      "Dropout",
+      "BatchNorm/InstanceNorm",
+      "random initialization",
+      "random-kernel features"
+    ]
+  },
+  "source_evidence": [
+    "CranfieldBaselines",
+    "CranfieldConfig",
+    "RAVEN"
+  ],
+  "adaptations_and_conflicts": [
+    "do not mix standalone UCR defaults with dataset-specific RAVEN/tsai settings",
+    "current-only primary is an explicit sensor-budget choice; error+current only as separately named equal-budget comparison",
+    "no original cycle-level random split"
+  ],
+  "model_parameters": {
+    "random_scales": 300,
+    "scale_distribution": "uniform(.1,500)",
+    "wavelet": "morl",
+    "pooling": "integral via np.trapz",
+    "classifier": "LDA"
+  },
+  "required_before_training": [
+    "connect trainer to audited indices; verify actual model output/labels"
+  ],
+  "source_training_code_runtime_verified": false,
+  "input_helpers": "preprocessing.load_recipe_view or iter_recipe_windows"
+}

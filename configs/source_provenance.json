@@ -1,0 +1,1512 @@
+[
+  {
+    "file": "src/new/ce_code/scripts/train_fno_semantic.py",
+    "archived_sha256": "8433b2b9cc204366c3341834009db6cdd879d2c18dbd5fcd4a862b6f84b71b3e",
+    "portable_sha256": "033222332bdf93be0b827d6d9e5603db448ae27dd0152ece072b38d7b2a48e3c"
+  },
+  {
+    "file": "src/new/ce_code/scripts/export_original_data.py",
+    "archived_sha256": "71aa5e91002f00db940e970e535841ff738a3efc005c19b261b04d03c2935a24",
+    "portable_sha256": "fd3127426c1e883ee3db78280fb388bd678d711ce098ec8d411e1d5e045e71af"
+  },
+  {
+    "file": "src/new/ce_code/scripts/summarize.py",
+    "archived_sha256": "7e1b6965927601c45bb9770f24af7a3622b6ce18b1af3c931b88fe9d033dbd39",
+    "portable_sha256": "f2121d6e07ddaa7e1f8d6e8c4be81e965095173b0d8634b76f448d0d18655fc6"
+  },
+  {
+    "file": "src/new/ce_code/scripts/__init__.py",
+    "archived_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "portable_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "file": "src/new/ce_code/scripts/check_original_equivalence.py",
+    "archived_sha256": "d2d3d390f2a436c035a5e858fe1eb20e936d69231de214b7b74bf53c2d7d1fbb",
+    "portable_sha256": "46123c772edc416af4c9690449966292dee847cd975123fab09a448889ce47a9"
+  },
+  {
+    "file": "src/new/ce_code/fno_semantic/cache_io.py",
+    "archived_sha256": "f6a6c56fbeaf3fd1f370cdb37674b7de46c8e5de33642721b670b4a211a30e7f",
+    "portable_sha256": "6d1fe2bc27bec32ba3a0bcc746777ea81cddbceadad492f8718f36e5cf2e3438"
+  },
+  {
+    "file": "src/new/ce_code/fno_semantic/original_fno.py",
+    "archived_sha256": "d5859bbdc40a1a81ea50c5227870c0a3b01f9e84c6ffa8cf1a25d63b4a4f485b",
+    "portable_sha256": "f41746be12205177c1f1c1a989c5a60d041daa433b0d873ec8efb15153cc1ee7"
+  },
+  {
+    "file": "src/new/ce_code/fno_semantic/texts.py",
+    "archived_sha256": "988fbeb28c3b6483aa3ef115ba89186a4d08b9976cb1de5c9590550aad44297d",
+    "portable_sha256": "9dd38ebdee3fb573e9ba7a8b59cda79cc6f794e963b87782b28f57d301c44de4"
+  },
+  {
+    "file": "src/new/ce_code/fno_semantic/semantic.py",
+    "archived_sha256": "e9e9ae6531ab55721e0b164a5f0d5291e1fe5fa5997f4017124363b74d637e38",
+    "portable_sha256": "5167cffb48c01bd87429d56249e03b510bcff9e6f506a659da2948bb7cd8a6e2"
+  },
+  {
+    "file": "src/new/ce_code/fno_semantic/data_io.py",
+    "archived_sha256": "03dbdf9d148bbe8001a87c3ec61e3651f1d27d49395a4a90b20a87368b55957a",
+    "portable_sha256": "d1a7bccc2a5c6b6364f0552f85e459d29e8611ef755cea18410d51ce48642643"
+  },
+  {
+    "file": "src/new/ce_code/fno_semantic/__init__.py",
+    "archived_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "portable_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "file": "src/new/clip_code/scripts/train_fno_semantic.py",
+    "archived_sha256": "665c52a013cae1d0e1b9148ec880e0448b5fcb2e30a6ea72f5b06098ecb5864f",
+    "portable_sha256": "739d75c0fa84193098da20986ffc9a98ea8c56b599e4fa5465d0822579a18265"
+  },
+  {
+    "file": "src/new/clip_code/scripts/export_original_data.py",
+    "archived_sha256": "71aa5e91002f00db940e970e535841ff738a3efc005c19b261b04d03c2935a24",
+    "portable_sha256": "fd3127426c1e883ee3db78280fb388bd678d711ce098ec8d411e1d5e045e71af"
+  },
+  {
+    "file": "src/new/clip_code/scripts/summarize_clip.py",
+    "archived_sha256": "f3cff36a6c374c431901d5e698b7449b80e9df6a594ed2895835e083ef6de87d",
+    "portable_sha256": "bd96a65261ba6cd8cf2cfe74b18aeebbfbbe2f94beafa88832fa7ec807615c14"
+  },
+  {
+    "file": "src/new/clip_code/scripts/summarize.py",
+    "archived_sha256": "3f1eb991a071e8f558ca6087d21fe709dbcf68589af4394aed2316c33ffb2dd6",
+    "portable_sha256": "f138e630e07699d20303ce6107b70ae949580cc9d3b76db4006a3438b6b9cd60"
+  },
+  {
+    "file": "src/new/clip_code/scripts/__init__.py",
+    "archived_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "portable_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "file": "src/new/clip_code/scripts/train_fno_clip.py",
+    "archived_sha256": "a40c97ae0691a73ea1c3529fc673b5cb1f459208c23c5156209e02f10b50bada",
+    "portable_sha256": "0b0982b3ffa50f92655e9ec4594faf8f3a61ac6d78d66fb2f9506c1f9207b1d5"
+  },
+  {
+    "file": "src/new/clip_code/scripts/check_original_equivalence.py",
+    "archived_sha256": "d2d3d390f2a436c035a5e858fe1eb20e936d69231de214b7b74bf53c2d7d1fbb",
+    "portable_sha256": "46123c772edc416af4c9690449966292dee847cd975123fab09a448889ce47a9"
+  },
+  {
+    "file": "src/new/clip_code/fno_semantic/clip_similarity.py",
+    "archived_sha256": "fce1a92fb4b42b4d5adc033f2bec799f0b3ae5290bab70ae2d6d16616231ff5a",
+    "portable_sha256": "a6472e76e9879c49d8e67b8521e0260f05758152806d24e248b6f66f806a9af1"
+  },
+  {
+    "file": "src/new/clip_code/fno_semantic/cache_io.py",
+    "archived_sha256": "46b3b932fec81ecc478b6c91b00e63582eaab61d5355fe2462a13d93cd2995f2",
+    "portable_sha256": "4bd7db79145d18d3683fd9864e41066145b0438d71ec588036c46aad28cd1357"
+  },
+  {
+    "file": "src/new/clip_code/fno_semantic/original_fno.py",
+    "archived_sha256": "d5859bbdc40a1a81ea50c5227870c0a3b01f9e84c6ffa8cf1a25d63b4a4f485b",
+    "portable_sha256": "f41746be12205177c1f1c1a989c5a60d041daa433b0d873ec8efb15153cc1ee7"
+  },
+  {
+    "file": "src/new/clip_code/fno_semantic/texts.py",
+    "archived_sha256": "988fbeb28c3b6483aa3ef115ba89186a4d08b9976cb1de5c9590550aad44297d",
+    "portable_sha256": "9dd38ebdee3fb573e9ba7a8b59cda79cc6f794e963b87782b28f57d301c44de4"
+  },
+  {
+    "file": "src/new/clip_code/fno_semantic/semantic.py",
+    "archived_sha256": "e9e9ae6531ab55721e0b164a5f0d5291e1fe5fa5997f4017124363b74d637e38",
+    "portable_sha256": "5167cffb48c01bd87429d56249e03b510bcff9e6f506a659da2948bb7cd8a6e2"
+  },
+  {
+    "file": "src/new/clip_code/fno_semantic/data_io.py",
+    "archived_sha256": "03dbdf9d148bbe8001a87c3ec61e3651f1d27d49395a4a90b20a87368b55957a",
+    "portable_sha256": "d1a7bccc2a5c6b6364f0552f85e459d29e8611ef755cea18410d51ce48642643"
+  },
+  {
+    "file": "src/new/clip_code/fno_semantic/__init__.py",
+    "archived_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "portable_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "file": "src/new/definitions/ZeMA_pump__L2_equipment.json",
+    "archived_sha256": "805a71632fed2d64dc8fc654c0bd4d27418521e132e9c57cb1439a388b48fe49",
+    "portable_sha256": "ac74de5143be917fe58b82812e7ca1cccb5dbb48b04fb9fe57ef25fd019bbdff"
+  },
+  {
+    "file": "src/new/definitions/Cranfield_main__L3_experiment.json",
+    "archived_sha256": "4e2f0d7f7c15fbb903b61e15f7b475a356e4a5b637f24c44f9f941ff1c29a191",
+    "portable_sha256": "7f68da6a43bc3deb87b3045be8f1fdc85ad00bb54385c94fea3ae8d20280cb7f"
+  },
+  {
+    "file": "src/new/definitions/ESPset_main__L2_equipment.json",
+    "archived_sha256": "654fe7f403c27360f7d9a0584ebde4508d5da4ee26bfcbc734a333772dd496ae",
+    "portable_sha256": "23ed884f988459ee564da17218b0ea54f2046418bc6b37fed35974a0131fd6c1"
+  },
+  {
+    "file": "src/new/definitions/ZeMA_accumulator__L1_domain.json",
+    "archived_sha256": "1cce688176d01650193f71d1efb5509010e751e390b10011f83e39002987daa7",
+    "portable_sha256": "bcdc8ddf42720eeafdb5cc44314252b0985db8ac85f2213b28022e146c364010"
+  },
+  {
+    "file": "src/new/definitions/ZeMA_valve__L1_domain.json",
+    "archived_sha256": "40d2e8f6a9d528d9305650cc03087b5ec78f446f7f578c07804d2be6889891fc",
+    "portable_sha256": "35d900ed75f47b33ed60f297c9adcb7937289df6c3b659c5849866f0e31cd782"
+  },
+  {
+    "file": "src/new/definitions/ZeMA_accumulator__L2_equipment.json",
+    "archived_sha256": "c9dad8c70ff7f3a772609ea7054fb73c02cff2d38a1c43517652d1bd1ca0cd4a",
+    "portable_sha256": "1c5f8d46b71efcd2b94f93b24dd79f08377a9e7530dd2863cc4a6f94baa74638"
+  },
+  {
+    "file": "src/new/definitions/ESPset_main__L1_domain.json",
+    "archived_sha256": "460078f68e1711f6c1f70dd6213d91b17c187f8d6af2827aeb7d2e8395aff26d",
+    "portable_sha256": "d6be1d2d4284913b8c977bdd8d72f2fa59fc6747e4090cf993ce0aa743f3f0fd"
+  },
+  {
+    "file": "src/new/definitions/ESPset_main__L3_experiment.json",
+    "archived_sha256": "b15a918a625f5b51b7a66fe356c8ec99d9384f3c85c991ea4d5ceebb1fd72ca3",
+    "portable_sha256": "5b31e95d84268a89d36996ab7713a5812f1da8c3c310c9d49568f581be598397"
+  },
+  {
+    "file": "src/new/definitions/ZeMA_valve__L3_experiment.json",
+    "archived_sha256": "5f1ab081608755c90ac3ba063975b44bb49631862565e989bd918108f4d162f1",
+    "portable_sha256": "7cbd7c68f45e49e93f5d60f2802e13d6630d374fbabf47a4247a130dd7795cf1"
+  },
+  {
+    "file": "src/new/definitions/ZeMA_pump__L3_experiment.json",
+    "archived_sha256": "ef3baf281bf7e93243fb03bacdd767330473310185a5ccf5ec7ed71cb5020711",
+    "portable_sha256": "c9d572baa81b7cac64d241d1997d27ab10c08f6cb49eb8b03362d1a792e37fcb"
+  },
+  {
+    "file": "src/new/definitions/Cranfield_main__L1_domain.json",
+    "archived_sha256": "874bdb1dfc5bd913bfd8bd0a173696212a6f9f130cdceba88d1921d9c4fe72de",
+    "portable_sha256": "751755f2ed2f892b2d72905ee8b83d22d9499e1f0cfc660d01a1f3a8e6c796db"
+  },
+  {
+    "file": "src/new/definitions/ZeMA_cooler__L1_domain.json",
+    "archived_sha256": "8cce6e55fc548201b7002206a8fcac2d0d9529afe86b47af1b342ea3c34aa9c5",
+    "portable_sha256": "a8736c683981ba8e369ec699433e1cba5894cf9219acc62101a275f86652d8df"
+  },
+  {
+    "file": "src/new/definitions/ZeMA_valve__L2_equipment.json",
+    "archived_sha256": "82bf1f1082971d2de01fe991876380eabc9f92ab776efe4f805c7d6041346376",
+    "portable_sha256": "0ab86a94c9a791501c1264a31b2f11597fd22e147c4058c4d659fdc8b5bf6e55"
+  },
+  {
+    "file": "src/new/definitions/ZeMA_accumulator__L3_experiment.json",
+    "archived_sha256": "e3d72aaee4beff41452c89736e0aec3327b55864cda49eb52ac54bdea4a86362",
+    "portable_sha256": "eb0eb6ce97a69bca703c59c1b4beaa6f128e72fa38519f75ac36be0f9f315804"
+  },
+  {
+    "file": "src/new/definitions/ZeMA_pump__L1_domain.json",
+    "archived_sha256": "c40f674929d48735e267a936b54cf2121d9d47ca93e22698917da06258e1b255",
+    "portable_sha256": "1dbf373b238e3340c05a4b6afdbc2305410f8f0dba5733fa724536a08dcad277"
+  },
+  {
+    "file": "src/new/definitions/ZeMA_cooler__L2_equipment.json",
+    "archived_sha256": "6c4e05081a4a11346abb65e99aaf4aa3af0564e122c9bf9bc8fd3b832b7df694",
+    "portable_sha256": "206f871f45d1eaa3f6b9788d36837e03156bf1d2096435c357ddfcfbb5638ab8"
+  },
+  {
+    "file": "src/new/definitions/Cranfield_main__L2_equipment.json",
+    "archived_sha256": "5fe596e0cea6840cd70ace0fa9a2fbe3675c54ad8031da5247b6d2393cfac24a",
+    "portable_sha256": "21428b50cb7badc0c545e6c0eae5b6197624dbd9862d96abaca4dac4230c4d87"
+  },
+  {
+    "file": "src/new/definitions/ZeMA_cooler__L3_experiment.json",
+    "archived_sha256": "4b5504379b882cd58f77a004423019cae78295c2c81f30faeaa1c11243d32d5d",
+    "portable_sha256": "fef952e254172646d82c4a06c7872de779cee197388b7d8c45d6424b56ba9aab"
+  },
+  {
+    "file": "src/ce_controls/scripts/train_fno_semantic.py",
+    "archived_sha256": "8433b2b9cc204366c3341834009db6cdd879d2c18dbd5fcd4a862b6f84b71b3e",
+    "portable_sha256": "033222332bdf93be0b827d6d9e5603db448ae27dd0152ece072b38d7b2a48e3c"
+  },
+  {
+    "file": "src/ce_controls/scripts/__init__.py",
+    "archived_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "portable_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "file": "src/ce_controls/scripts/summarize.py",
+    "archived_sha256": "7e1b6965927601c45bb9770f24af7a3622b6ce18b1af3c931b88fe9d033dbd39",
+    "portable_sha256": "f2121d6e07ddaa7e1f8d6e8c4be81e965095173b0d8634b76f448d0d18655fc6"
+  },
+  {
+    "file": "src/ce_controls/scripts/check_original_equivalence.py",
+    "archived_sha256": "d2d3d390f2a436c035a5e858fe1eb20e936d69231de214b7b74bf53c2d7d1fbb",
+    "portable_sha256": "46123c772edc416af4c9690449966292dee847cd975123fab09a448889ce47a9"
+  },
+  {
+    "file": "src/ce_controls/scripts/export_original_data.py",
+    "archived_sha256": "71aa5e91002f00db940e970e535841ff738a3efc005c19b261b04d03c2935a24",
+    "portable_sha256": "fd3127426c1e883ee3db78280fb388bd678d711ce098ec8d411e1d5e045e71af"
+  },
+  {
+    "file": "src/ce_controls/fno_semantic/__init__.py",
+    "archived_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "portable_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "file": "src/ce_controls/fno_semantic/texts.py",
+    "archived_sha256": "988fbeb28c3b6483aa3ef115ba89186a4d08b9976cb1de5c9590550aad44297d",
+    "portable_sha256": "9dd38ebdee3fb573e9ba7a8b59cda79cc6f794e963b87782b28f57d301c44de4"
+  },
+  {
+    "file": "src/ce_controls/fno_semantic/original_fno.py",
+    "archived_sha256": "d5859bbdc40a1a81ea50c5227870c0a3b01f9e84c6ffa8cf1a25d63b4a4f485b",
+    "portable_sha256": "f41746be12205177c1f1c1a989c5a60d041daa433b0d873ec8efb15153cc1ee7"
+  },
+  {
+    "file": "src/ce_controls/fno_semantic/data_io.py",
+    "archived_sha256": "03dbdf9d148bbe8001a87c3ec61e3651f1d27d49395a4a90b20a87368b55957a",
+    "portable_sha256": "d1a7bccc2a5c6b6364f0552f85e459d29e8611ef755cea18410d51ce48642643"
+  },
+  {
+    "file": "src/ce_controls/fno_semantic/cache_io.py",
+    "archived_sha256": "f6a6c56fbeaf3fd1f370cdb37674b7de46c8e5de33642721b670b4a211a30e7f",
+    "portable_sha256": "6d1fe2bc27bec32ba3a0bcc746777ea81cddbceadad492f8718f36e5cf2e3438"
+  },
+  {
+    "file": "src/ce_controls/fno_semantic/semantic.py",
+    "archived_sha256": "e9e9ae6531ab55721e0b164a5f0d5291e1fe5fa5997f4017124363b74d637e38",
+    "portable_sha256": "5167cffb48c01bd87429d56249e03b510bcff9e6f506a659da2948bb7cd8a6e2"
+  },
+  {
+    "file": "src/ce_controls/definitions/ZeMA_valve__names.json",
+    "archived_sha256": "9aec01ee75b387f9752020df1d638ec0aa0d9fe696da14f95624b3dec738ff9a",
+    "portable_sha256": "3275a03c44469101aa6861bff6d87729b64aec502a16ae6c0e5ac20349cb244a"
+  },
+  {
+    "file": "src/ce_controls/definitions/ZeMA_cooler__names.json",
+    "archived_sha256": "b7b06d32f0f0fac6d5c1a992859bdd96c93f5568d6eecc66c83aa2bc38b74d49",
+    "portable_sha256": "6f9573dae62dc06d0830e6ece64b80cbbd2a967b28d034415c9fcbdf21127ba4"
+  },
+  {
+    "file": "src/ce_controls/definitions/ZeMA_accumulator__names.json",
+    "archived_sha256": "345aac46ab8b94bde6890fd8e82007d4a59384d20fe56eebc4cc4b49f38459f1",
+    "portable_sha256": "e8bfb26a943dcbe02aef6cdf27de95a79fa662973f25805a755202ee87abbe33"
+  },
+  {
+    "file": "src/ce_controls/definitions/ESPset_main__names.json",
+    "archived_sha256": "fc5179eae05c84df097b36f27cb00b34e6d77ac308b58146f96481b409bcc891",
+    "portable_sha256": "4f7b6018c1c2262e1b29b29c484d892146cb18a4e5a1721b0e580aa65ae5d8a3"
+  },
+  {
+    "file": "src/ce_controls/definitions/Cranfield_main__names.json",
+    "archived_sha256": "6e4d1b1710af8daa3ed90f3e83b3a978b5ef783e9e54f903aa9450e8663daf44",
+    "portable_sha256": "dd10cd650794ce093f9ea6ae5e5563467de4c702ca72be88ca2356d674fad562"
+  },
+  {
+    "file": "src/ce_controls/definitions/ZeMA_pump__names.json",
+    "archived_sha256": "a1941b92bcf19fa3c505b23a1938acaa42b6e0a20bd0daa7f68a71c4f22999b5",
+    "portable_sha256": "502a618188252ff23a790c4a102512b7c7d16df5527fc7c5919cc63359a04900"
+  },
+  {
+    "file": "src/clip_names_controls/scripts/train_fno_semantic.py",
+    "archived_sha256": "665c52a013cae1d0e1b9148ec880e0448b5fcb2e30a6ea72f5b06098ecb5864f",
+    "portable_sha256": "739d75c0fa84193098da20986ffc9a98ea8c56b599e4fa5465d0822579a18265"
+  },
+  {
+    "file": "src/clip_names_controls/scripts/export_original_data.py",
+    "archived_sha256": "71aa5e91002f00db940e970e535841ff738a3efc005c19b261b04d03c2935a24",
+    "portable_sha256": "fd3127426c1e883ee3db78280fb388bd678d711ce098ec8d411e1d5e045e71af"
+  },
+  {
+    "file": "src/clip_names_controls/scripts/summarize_clip.py",
+    "archived_sha256": "f3cff36a6c374c431901d5e698b7449b80e9df6a594ed2895835e083ef6de87d",
+    "portable_sha256": "bd96a65261ba6cd8cf2cfe74b18aeebbfbbe2f94beafa88832fa7ec807615c14"
+  },
+  {
+    "file": "src/clip_names_controls/scripts/summarize.py",
+    "archived_sha256": "3f1eb991a071e8f558ca6087d21fe709dbcf68589af4394aed2316c33ffb2dd6",
+    "portable_sha256": "f138e630e07699d20303ce6107b70ae949580cc9d3b76db4006a3438b6b9cd60"
+  },
+  {
+    "file": "src/clip_names_controls/scripts/__init__.py",
+    "archived_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "portable_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "file": "src/clip_names_controls/scripts/train_fno_clip.py",
+    "archived_sha256": "a40c97ae0691a73ea1c3529fc673b5cb1f459208c23c5156209e02f10b50bada",
+    "portable_sha256": "0b0982b3ffa50f92655e9ec4594faf8f3a61ac6d78d66fb2f9506c1f9207b1d5"
+  },
+  {
+    "file": "src/clip_names_controls/scripts/check_original_equivalence.py",
+    "archived_sha256": "d2d3d390f2a436c035a5e858fe1eb20e936d69231de214b7b74bf53c2d7d1fbb",
+    "portable_sha256": "46123c772edc416af4c9690449966292dee847cd975123fab09a448889ce47a9"
+  },
+  {
+    "file": "src/clip_names_controls/fno_semantic/clip_similarity.py",
+    "archived_sha256": "fce1a92fb4b42b4d5adc033f2bec799f0b3ae5290bab70ae2d6d16616231ff5a",
+    "portable_sha256": "a6472e76e9879c49d8e67b8521e0260f05758152806d24e248b6f66f806a9af1"
+  },
+  {
+    "file": "src/clip_names_controls/fno_semantic/cache_io.py",
+    "archived_sha256": "46b3b932fec81ecc478b6c91b00e63582eaab61d5355fe2462a13d93cd2995f2",
+    "portable_sha256": "4bd7db79145d18d3683fd9864e41066145b0438d71ec588036c46aad28cd1357"
+  },
+  {
+    "file": "src/clip_names_controls/fno_semantic/original_fno.py",
+    "archived_sha256": "d5859bbdc40a1a81ea50c5227870c0a3b01f9e84c6ffa8cf1a25d63b4a4f485b",
+    "portable_sha256": "f41746be12205177c1f1c1a989c5a60d041daa433b0d873ec8efb15153cc1ee7"
+  },
+  {
+    "file": "src/clip_names_controls/fno_semantic/texts.py",
+    "archived_sha256": "988fbeb28c3b6483aa3ef115ba89186a4d08b9976cb1de5c9590550aad44297d",
+    "portable_sha256": "9dd38ebdee3fb573e9ba7a8b59cda79cc6f794e963b87782b28f57d301c44de4"
+  },
+  {
+    "file": "src/clip_names_controls/fno_semantic/semantic.py",
+    "archived_sha256": "e9e9ae6531ab55721e0b164a5f0d5291e1fe5fa5997f4017124363b74d637e38",
+    "portable_sha256": "5167cffb48c01bd87429d56249e03b510bcff9e6f506a659da2948bb7cd8a6e2"
+  },
+  {
+    "file": "src/clip_names_controls/fno_semantic/data_io.py",
+    "archived_sha256": "03dbdf9d148bbe8001a87c3ec61e3651f1d27d49395a4a90b20a87368b55957a",
+    "portable_sha256": "d1a7bccc2a5c6b6364f0552f85e459d29e8611ef755cea18410d51ce48642643"
+  },
+  {
+    "file": "src/clip_names_controls/fno_semantic/__init__.py",
+    "archived_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "portable_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "file": "src/clip_names_controls/definitions/ZeMA_pump__names.json",
+    "archived_sha256": "a1941b92bcf19fa3c505b23a1938acaa42b6e0a20bd0daa7f68a71c4f22999b5",
+    "portable_sha256": "502a618188252ff23a790c4a102512b7c7d16df5527fc7c5919cc63359a04900"
+  },
+  {
+    "file": "src/clip_names_controls/definitions/ZeMA_valve__names.json",
+    "archived_sha256": "9aec01ee75b387f9752020df1d638ec0aa0d9fe696da14f95624b3dec738ff9a",
+    "portable_sha256": "3275a03c44469101aa6861bff6d87729b64aec502a16ae6c0e5ac20349cb244a"
+  },
+  {
+    "file": "src/clip_names_controls/definitions/ZeMA_cooler__names.json",
+    "archived_sha256": "b7b06d32f0f0fac6d5c1a992859bdd96c93f5568d6eecc66c83aa2bc38b74d49",
+    "portable_sha256": "6f9573dae62dc06d0830e6ece64b80cbbd2a967b28d034415c9fcbdf21127ba4"
+  },
+  {
+    "file": "src/clip_names_controls/definitions/ZeMA_accumulator__names.json",
+    "archived_sha256": "345aac46ab8b94bde6890fd8e82007d4a59384d20fe56eebc4cc4b49f38459f1",
+    "portable_sha256": "e8bfb26a943dcbe02aef6cdf27de95a79fa662973f25805a755202ee87abbe33"
+  },
+  {
+    "file": "src/clip_names_controls/definitions/Cranfield_main__names.json",
+    "archived_sha256": "6e4d1b1710af8daa3ed90f3e83b3a978b5ef783e9e54f903aa9450e8663daf44",
+    "portable_sha256": "dd10cd650794ce093f9ea6ae5e5563467de4c702ca72be88ca2356d674fad562"
+  },
+  {
+    "file": "src/clip_names_controls/definitions/ESPset_main__names.json",
+    "archived_sha256": "fc5179eae05c84df097b36f27cb00b34e6d77ac308b58146f96481b409bcc891",
+    "portable_sha256": "4f7b6018c1c2262e1b29b29c484d892146cb18a4e5a1721b0e580aa65ae5d8a3"
+  },
+  {
+    "file": "src/public_baselines/deepfusion_extension_20261027/model.py",
+    "archived_sha256": "7efb4069eb2478a109445146eb029ed2ec1b3ab0fcf0a05a0df5b67d400fad8d",
+    "portable_sha256": "7e3e603f37a35723855700b0709dd4985309ab69ad24e2b3092b9560cc885171"
+  },
+  {
+    "file": "src/public_baselines/deepfusion_extension_20261027/DATA_VALIDATION.json",
+    "archived_sha256": "9245731236e6c020343791efcf5d55566cc4f8f855575e6f8ae59aca0ab4e1b4",
+    "portable_sha256": "e6d9a4741b0b15f3d35d1cf4f9818ef751db8b63a4187b6808f07ec5226b8367"
+  },
+  {
+    "file": "src/public_baselines/deepfusion_extension_20261027/common.py",
+    "archived_sha256": "b5c820651984c598b07993324458445010a9444246774181050ec824d185971c",
+    "portable_sha256": "54a4d467ce3519f5bead6a130c749b92573f3ca54d8dee926c18e2f830cbbaf9"
+  },
+  {
+    "file": "src/public_baselines/deepfusion_extension_20261027/FULL_BATCH_QA.json",
+    "archived_sha256": "1fbe0e4974a5e1c2738f283c9be2ac41ed482f25cd1f99343ca9f4918354f8ab",
+    "portable_sha256": "cc037592a51b7804bf32a286d781188875cd5bd59d6d046a859add9b2ed573c8"
+  },
+  {
+    "file": "src/public_baselines/deepfusion_extension_20261027/deep_features.py",
+    "archived_sha256": "f68c2add6f8fc1bed1093b9e5300bcdbfd27591a34646ba0e4e0a1df9c48f5fd",
+    "portable_sha256": "0c58bbae79996c5ab6524fa0b7b606c14f5f10997c09761c486ff82663934723"
+  },
+  {
+    "file": "src/public_baselines/deepfusion_extension_20261027/worker.py",
+    "archived_sha256": "d3343ab6d1915f1c092ebbf3df26b7b83d5da53316cde89fdbd490189133a2c3",
+    "portable_sha256": "0f7b5525f2b3c00df7a730c4286cd884362bd6962f94b3c63a8f0276f1a65c95"
+  },
+  {
+    "file": "src/public_baselines/deepfusion_extension_20261027/REGISTRATION.json",
+    "archived_sha256": "6a2e80e0a0762b6f6c9e4ab66c1c0dc57930c77cf5214906dd6765db66430fd2",
+    "portable_sha256": "4bccce7076b1e7176579855a94c2641c1983659ac31f1c3af23499b9e0c08ca5"
+  },
+  {
+    "file": "src/public_baselines/deepfusion_extension_20261027/REPRODUCTION_NOTES.md",
+    "archived_sha256": "92f0f2ca583abf3daaa59d686e4e59ef3ed4f992610d73bd2a03b986ff510aa7",
+    "portable_sha256": "1f3c457c719ab3d4a7db26e426d27f97980478655c83a7413b414b9124e5ec3d"
+  },
+  {
+    "file": "src/public_baselines/deepfusion_extension_20261027/recipes/build_settings.py",
+    "archived_sha256": "03ccdf52e89f1bd1b4e408310b0a12bdd28837f14d49e9ed473afb4c2fde4764",
+    "portable_sha256": "c91cba1722cc31ccd5b57ea35dda1732fed147754364244b53445aa0ee7c0ce9"
+  },
+  {
+    "file": "src/public_baselines/deepfusion_extension_20261027/recipes/vendor_peecom_features.py",
+    "archived_sha256": "553004fa4d580588f354cde842a2ada9d359fb67a312d4879397a92ac65d5943",
+    "portable_sha256": "96915973d4efbf2d47f223c7e6345fd2315dbea023682ea9a0b6f56c86442774"
+  },
+  {
+    "file": "src/public_baselines/deepfusion_extension_20261027/recipes/verify_published_features.py",
+    "archived_sha256": "5abe1148f9af9a51123a3b7fe8e730bf1a26cc6266b531a83249ef313d2c0d6c",
+    "portable_sha256": "f5b3a1bb96c7bea63d28d4e959e4b70d3c50b58520b47102e5b81c430955ec93"
+  },
+  {
+    "file": "src/public_baselines/deepfusion_extension_20261027/recipes/ACTUAL_LOADER_SMOKE.json",
+    "archived_sha256": "b8f598cfab971df7e5a36a08bed5f993c5300e30ea08c2eb298e95946a784a1a",
+    "portable_sha256": "b4deeec1631c92a8e6301f58e08f0e9d9ea87c246b96fa021a0c66f8f78c5727"
+  },
+  {
+    "file": "src/public_baselines/deepfusion_extension_20261027/recipes/published_peecom_features.py",
+    "archived_sha256": "d7f964b048b3964ace76931949a33d7850a818195f0f9f991ba9fd718d800bca",
+    "portable_sha256": "d9a7967d592583ec5b091159ce848a6bc083e79c1a44008a2efa3fc352c7edb6"
+  },
+  {
+    "file": "src/public_baselines/deepfusion_extension_20261027/recipes/verify_preprocessing.py",
+    "archived_sha256": "a072d3290836a29eabc4a9f33a007a8466801f1c76c1dbb46c2af509fe0b4071",
+    "portable_sha256": "e8112501afb553612e390cad95ba5f773dc3a6b6f6ea03d21b346d7b2aecfbac"
+  },
+  {
+    "file": "src/public_baselines/deepfusion_extension_20261027/recipes/SOURCE_EVIDENCE.json",
+    "archived_sha256": "1887c6d5c0a7c5d509678b4c506b9a405ed8d4f0baf56abd8806ddaf49bc20b4",
+    "portable_sha256": "18ce589af73bce5f9cfad2217bdfa8989551fc9f11c9d581fac5d17326b91079"
+  },
+  {
+    "file": "src/public_baselines/deepfusion_extension_20261027/recipes/README_CN.md",
+    "archived_sha256": "b34341da1af4d5fe48299fd2667ca3c07bbf4e1e12998a574015e5c4bae15ad9",
+    "portable_sha256": "fcc846ff7873a445bd423ed98db6ebffc9209a56e0f9e8e1f8416af4eef03417"
+  },
+  {
+    "file": "src/public_baselines/deepfusion_extension_20261027/recipes/DELIVERY.json",
+    "archived_sha256": "1f033fe3a27b42d9dee221b7f4ae58fc2aa1da5ec6443bfa04507b401ddea2f1",
+    "portable_sha256": "9a7c1b56781962a8b079f4ccacf6be660b26642c363380f20eabdb7021a00ca9"
+  },
+  {
+    "file": "src/public_baselines/deepfusion_extension_20261027/recipes/SHA256SUMS.txt",
+    "archived_sha256": "2ed9dbe2cabbace066875714600ee94ac528ca18bdec0a1ef8e922f07dd0784e",
+    "portable_sha256": "579e1b28d4d04c651e011efcade572dff0dc0fe1f34f8a1dd40e58153e39a236"
+  },
+  {
+    "file": "src/public_baselines/deepfusion_extension_20261027/recipes/PUBLISHED_FEATURE_TABLE_VALIDATION.json",
+    "archived_sha256": "5948733e4024a23772a35f3c521f62697b7cf55b81a9986e52395bccd26c3bed",
+    "portable_sha256": "1300dd8f6c3185f0e8007341fe07d4691d55cdb03513e1195d68f0b3a62ca891"
+  },
+  {
+    "file": "src/public_baselines/deepfusion_extension_20261027/recipes/PREPROCESSING_VALIDATION.json",
+    "archived_sha256": "e64c46379a73aaa8f9c043c7722b4eee1b3b66217159143929cd72e53ee5e061",
+    "portable_sha256": "6350e1323e1a2cb0aa18f407f6a328b4890a4c054afc06de74a0dfe385d079f5"
+  },
+  {
+    "file": "src/public_baselines/deepfusion_extension_20261027/recipes/PROJECT_HANDOFF_CN.txt",
+    "archived_sha256": "4fef929587b312dc398fdc6be867753989e8c36f65c103555a8b471eb5e850cc",
+    "portable_sha256": "018937df9376c49b144e8f548f3205d61a6d85f49a7b1b59d0c210e8c21da127"
+  },
+  {
+    "file": "src/public_baselines/deepfusion_extension_20261027/recipes/PEECOM_FEATURE_PROVENANCE.json",
+    "archived_sha256": "c0f230c8ef31e6eca177906dfde7932082d5c36fb90603786d9e9bf31a3267a2",
+    "portable_sha256": "d22ded2c6a11a355d9f6e0c1275954111a982c7464a0346962c83545c6ea50bb"
+  },
+  {
+    "file": "src/public_baselines/deepfusion_extension_20261027/recipes/preprocessing.py",
+    "archived_sha256": "1925e323710dfd9fb7cef88f821f70e84a5d7fd9154a1953bf5c4bf00997ab0c",
+    "portable_sha256": "602f2f01054c09cef3b4d5fc15d9d5297c8c1fbd5efc99bcf92b23c0de3941b7"
+  },
+  {
+    "file": "src/public_baselines/deepfusion_extension_20261027/recipes/SETTINGS_CATALOG.json",
+    "archived_sha256": "ee3d01d1d9428d5ca239294057675eeabc1bdfcf2d6542d6432fd637fca80c89",
+    "portable_sha256": "c70a40f44b1a378845bfc18e4aca7afa80e8ec92526414b7311e6f5856d7abb2"
+  },
+  {
+    "file": "src/public_baselines/deepfusion_extension_20261027/recipes/configs/ESPset_InceptionTime.json",
+    "archived_sha256": "6c2da508cbcae3e1d42a64c8579f3995bb9c848579fa0306fc9c2e5e1590c86a",
+    "portable_sha256": "c9bc8b555f0194fbd1109866a0c0882bc9df4d1765f48f79b569b4f2feb56e4f"
+  },
+  {
+    "file": "src/public_baselines/deepfusion_extension_20261027/recipes/configs/Cranfield_RAVEN.json",
+    "archived_sha256": "6f55943d84b953e85a7f48919db6e2e0a0c53e4abb411f828e2baee46ab52b64",
+    "portable_sha256": "6ce4fb0ea3a52638f3032130e448aa3e900d9ef75c0b775c851e8e0ef7ff92be"
+  },
+  {
+    "file": "src/public_baselines/deepfusion_extension_20261027/recipes/configs/ESPset_MetricEnsemble.json",
+    "archived_sha256": "50a0f0fa4edd446b718689b66c336123593e5eebadff6c7afb6eb51dcf00b4fe",
+    "portable_sha256": "f944c6923e872fd7ee0e6625eed5ca3b3d65f27226a42436f1db7ddb196095d6"
+  },
+  {
+    "file": "src/public_baselines/deepfusion_extension_20261027/recipes/configs/Cranfield_InceptionTime.json",
+    "archived_sha256": "39551facb5593c81ae9eddb2e7f82bc6b7efce588c3c23c7c2b07881dff10595",
+    "portable_sha256": "25bcd3d265ef3717e3549555171bdc11f50264194676c44378af63c53ddebd0c"
+  },
+  {
+    "file": "src/public_baselines/deepfusion_extension_20261027/recipes/configs/ESPset_HydraMR.json",
+    "archived_sha256": "1831306187c8cc9c06705eab3db02e2081bc904fa5b29809d09e90045d760b69",
+    "portable_sha256": "9bc6b208885b4cdd7d5d9cc1943ef9780a9b19a159a2c9fbcac2da4b4b235e1f"
+  },
+  {
+    "file": "src/public_baselines/deepfusion_extension_20261027/recipes/configs/Cranfield_HydraMR.json",
+    "archived_sha256": "fcf25881a9af502575054aebe3064f21f3f6b3812bc19cf2dd3c881ab30a06f3",
+    "portable_sha256": "396a3d41c2efd69e864a93f587d47b9523eb67174f7675236407c71cf321f679"
+  },
+  {
+    "file": "src/public_baselines/deepfusion_extension_20261027/recipes/configs/ZeMA_PEECOM.json",
+    "archived_sha256": "659bdf6053a7c7fca909b0d89409806ac2f198aa26b000acc6484081612587cc",
+    "portable_sha256": "92f58bcda6bb7826e851b114f9b5dd8ff56a274542d88c34e44b0ed4c0b002ee"
+  },
+  {
+    "file": "src/public_baselines/deepfusion_extension_20261027/recipes/configs/SKAB_TS2Vec.json",
+    "archived_sha256": "fd244589412612342817d166e8c16f63afecec27bc113174c331ef56699edf1f",
+    "portable_sha256": "3e68c72ff1aaac5ab8669c4d1bb63bd609695a4ca9d7e7421d14043c11060812"
+  },
+  {
+    "file": "src/public_baselines/deepfusion_extension_20261027/recipes/configs/Cranfield_LSTMFCN.json",
+    "archived_sha256": "977a80e7e22110fc84b9f73fc7538a94cbff054e35e2f355cd30efd33cc50aa6",
+    "portable_sha256": "0d0fdc3f3e99d29415e45641bc57b548d1157a0814021f9cef6f3cc6ba86e2c7"
+  },
+  {
+    "file": "src/public_baselines/deepfusion_extension_20261027/recipes/configs/SKAB_ConvAE.json",
+    "archived_sha256": "3547b93e20d00bab8a395f6409b2cd6e8af6f5ddf4594583dfe2e546718835f4",
+    "portable_sha256": "12f53041f60157fc328abc3f610c460244bfbdcaaae02e2a58d45d45e3e57c28"
+  },
+  {
+    "file": "src/public_baselines/deepfusion_extension_20261027/recipes/configs/ZeMA_CNNKH.json",
+    "archived_sha256": "67fc7fb6655b76ab74ef1cf9d3839dd97b8766d3fedd2fdd169cb3ab21200a6f",
+    "portable_sha256": "f85eb8cb3696a723a903ff66bb19fa562e1db7d188409098a0e88520025b716f"
+  },
+  {
+    "file": "src/public_baselines/deepfusion_extension_20261027/recipes/configs/ESPset_RF.json",
+    "archived_sha256": "27687479ac99bbcacc276bd5de6e83fa3135d1672a6b6d00cafddf6d4ef305e4",
+    "portable_sha256": "a8c027c61381aeeb43bb6a19a20d97b434b06970f9ecd42f0383496d9c9e6012"
+  },
+  {
+    "file": "src/public_baselines/deepfusion_extension_20261027/recipes/configs/SKAB_MOMENTLP.json",
+    "archived_sha256": "0c7b6ad29cb2b97e422707218a9e6f4ffe000845721dc26ae347c8ad3a2859ad",
+    "portable_sha256": "25008f87ef02490e141df039556562eefe8524d42a1a0a86ba2a040cb8ac30d0"
+  },
+  {
+    "file": "src/public_baselines/deepfusion_extension_20261027/recipes/configs/SKAB_TRep.json",
+    "archived_sha256": "62bb1a096d890b9591875ecde5d58f314e3a8aaabc079b73d2b261550634c88e",
+    "portable_sha256": "b7aa5044e3779cf0c1bd3896bfb1055396a8dc10e70503f78a5f727fb448e710"
+  },
+  {
+    "file": "src/public_baselines/deepfusion_extension_20261027/recipes/configs/ZeMA_CatBoost.json",
+    "archived_sha256": "c570454ea8db675f3f6563cdc7af5198faf2e70e194fcda919584bbd483e159a",
+    "portable_sha256": "bcce41ad5445fee6b868a3ba5e761a98cfad58ff72c204450d52a8f9df312e78"
+  },
+  {
+    "file": "src/public_baselines/deepfusion_extension_20261027/recipes/configs/ZeMA_GCAEC.json",
+    "archived_sha256": "009ec7239c4eb7b3a0955e60a05df517a4057e260da2f4d976253a53bbef82ba",
+    "portable_sha256": "c57f2bcf85517f938fa7701a4ac9693febc880feecb87ea966141830e58fde86"
+  },
+  {
+    "file": "src/public_baselines/deepfusion_extension_20261027/recipes/notebook_sources/Conv_AE.py.txt",
+    "archived_sha256": "115a7dc6f612b4a730ebc6b69bf5a8786472f17127d2de55a79d95736e255d37",
+    "portable_sha256": "cf6162bab2a7c8125eb65fad1acf8c281c3761c0d0c4d9201d3678ad273a37cf"
+  },
+  {
+    "file": "src/public_baselines/deepfusion_extension_20261027/recipes/notebook_sources/GCAEC_zema_pump_class.py.txt",
+    "archived_sha256": "d1a90e992fa1f915fab628fb845b000985380d65b7bd27dc90068f481273e3f1",
+    "portable_sha256": "2397ac0e24207067a8c5eb9e386aa8456bf55be36ea9be143a1e544411e2045d"
+  },
+  {
+    "file": "src/public_baselines/deepfusion_extension_20261027/recipes/notebook_sources/CNN_zema_pump_class.py.txt",
+    "archived_sha256": "4cde1c875961035587c3a9990d9535cd563b4c198c18ab86585fa9f976395573",
+    "portable_sha256": "c992641f6665c27e796d2510ad49bab551dcc5adee630c09530cf89fcca6abd3"
+  },
+  {
+    "file": "src/public_baselines/deepfusion_extension_20261027/recipes/notebook_sources/anomaly_detection.py.txt",
+    "archived_sha256": "c61c25a1ce43d03ede5c14f25bf40a0993a5e488966c67e88ed33d0cdb68f137",
+    "portable_sha256": "19d611e0033affbab4fd34df52f65f8efbb62da11ddf7c74ac186f4b18093c00"
+  },
+  {
+    "file": "src/public_baselines/deepfusion_extension_20261027/recipes/notebook_sources/ZEMA_ETL.py.txt",
+    "archived_sha256": "2de5548bf611cf6ddc07c8a3a21f44f280bcd9081ca9fddbb01fd07fd657c040",
+    "portable_sha256": "7146fa156223e4191ffe8ce0dbf408c34de7499b665e3f49d95dbb109dad8534"
+  },
+  {
+    "file": "src/public_baselines/deepfusion_extension_20261027/recipes/reference/peecom_generic142_reference.py",
+    "archived_sha256": "bbd0f2e82dec2c985b7913dcc8414033e8158ec2608b900762fcaba28ef3e402",
+    "portable_sha256": "60ed25d2434afceabf3312f611d6cd9753e52182de62aa49cf51bb92d40f26bf"
+  },
+  {
+    "file": "src/public_baselines/deepfusion_extension_20261027/review/moment_adapter.py",
+    "archived_sha256": "f3acf4eb6711faba1149243a036ee8b29b42d0f3159b9723a5307edc2cb8d5a2",
+    "portable_sha256": "55d4b3506724b225a710323d32dfc2fc6060707883b08e506bc8b12be96106a0"
+  },
+  {
+    "file": "src/public_baselines/deepfusion_extension_20261027/review/SOURCE_CHECKS.json",
+    "archived_sha256": "46e1914ea933f9d07006004679e451c005a408fcc2ad42aa6c7658867d92a445",
+    "portable_sha256": "e75bc19f5409d31aa9c8d18ab5602830ce4fdda9ac8080d3517bc146b1cb3e67"
+  },
+  {
+    "file": "src/public_baselines/deepfusion_extension_20261027/review/RUNTIME_STATUS.json",
+    "archived_sha256": "59f2b9be79a6b0ab078a3cb8020b45c7ff9b009e309c427a6a6949902f1e08c2",
+    "portable_sha256": "64ceb2e200809f28bad5af1cb3cd7e307c5c8a5e67de7522d418b85ac064f39d"
+  },
+  {
+    "file": "src/public_baselines/deepfusion_extension_20261027/review/ADAPTER_VALIDATION.json",
+    "archived_sha256": "ad8234440a905f94e79355a0e357607bf6fa44c60f9c1f6aeaff6852cad17ae2",
+    "portable_sha256": "69500195f4d2a0a064789d8a3eb41b7e14730c59bd9864e6efd970d0c1c20cdb"
+  },
+  {
+    "file": "src/public_baselines/deepfusion_extension_20261027/review/verify_adapters.py",
+    "archived_sha256": "5c858a2b53986e1c66c18c79ee73c88b22a282353befd9180def66f370b12a5b",
+    "portable_sha256": "47fa01b07e55386984ab1f232f27d733bd1f51a6bb717c14d764ed5b349e1913"
+  },
+  {
+    "file": "src/public_baselines/deepfusion_extension_20261027/review/adapters.py",
+    "archived_sha256": "a93c618ec190c0163d4587b4b1dbacea2636e40c5eeac92b06d6843af0ec7143",
+    "portable_sha256": "21c319e1f5873a2efa92ce9cd87db756365c8d18bf8546fbb81e6682184ed737"
+  },
+  {
+    "file": "src/public_baselines/deepfusion_extension_20261027/review/README_CN.md",
+    "archived_sha256": "01247d2b490a01a19e34b5b6c80af0724377ac24bd18a04ccc522dd49d1d9dba",
+    "portable_sha256": "d130389bfe9ccc3d73c67dddab6d05f5a65eb197d636596c8a97e4005ea3bd5b"
+  },
+  {
+    "file": "src/public_baselines/deepfusion_extension_20261027/review/SHA256SUMS.txt",
+    "archived_sha256": "108b1705b43c3b3eacb8d7f7143b24f4eb9b8512dcc4968ba3cbdd8a621e3cc8",
+    "portable_sha256": "8edbc389ea08c80bd022885e43ee8a2f7390d8e2897376659e56051f3306a0f1"
+  },
+  {
+    "file": "src/public_baselines/deepfusion_extension_20261027/review/PROJECT_HANDOFF_CN.txt",
+    "archived_sha256": "d7339519adeeb6cfe4d62c1c33059cdf52ac09847c857bff697e9543e8309507",
+    "portable_sha256": "3c60ae9f20e41b52ce43c37fe8d551536e11b77497389324387bb0b6e0de3a41"
+  },
+  {
+    "file": "src/public_baselines/five_methods_200e_p15_20261027/views.py",
+    "archived_sha256": "0e067ddc9ea9a948b097d31bf2d8327c441f9bfffa421dc923bc8d7f74509726",
+    "portable_sha256": "2cfea35f6e01c37a0b0b2727cc99917cc164845a0ba682bab8c2032ea1c3c785"
+  },
+  {
+    "file": "src/public_baselines/five_methods_200e_p15_20261027/MANTIS_HF_METADATA.json",
+    "archived_sha256": "b4e7af284e260e9a5f11356b2b3742fd805e8a8196e397cdf641690842746ed3",
+    "portable_sha256": "4ee023b77592ff345c7d86e75fd00d41e9304f673408997f72757c69ca5a1eb9"
+  },
+  {
+    "file": "src/public_baselines/five_methods_200e_p15_20261027/DATA_VALIDATION.json",
+    "archived_sha256": "f0d0aaf90ef6f238634357ffb6f558d2d8e576708d59d72de5378e9225513162",
+    "portable_sha256": "b23843eb9ea72a9e50c70f3d70138774aeda5a58bc36ed2d32e3238576ee725d"
+  },
+  {
+    "file": "src/public_baselines/five_methods_200e_p15_20261027/training.py",
+    "archived_sha256": "7918e5430874c652e5fffbfd2e13e9be3d739e169189ca64acd2884de61f21e8",
+    "portable_sha256": "f7057291a28b5fbcc11680a12011350f68cf464580b1a153c255c24927ce3b51"
+  },
+  {
+    "file": "src/public_baselines/five_methods_200e_p15_20261027/tsai_training.py",
+    "archived_sha256": "9c2aeb29db383a97182ca8b1b1e9aeeca677c7c7f8c5d937f75f746b8539c263",
+    "portable_sha256": "2d993010cc8b9968a4c20197575367738554f426a47529c8be293ce5b4191c2f"
+  },
+  {
+    "file": "src/public_baselines/five_methods_200e_p15_20261027/common.py",
+    "archived_sha256": "b5c820651984c598b07993324458445010a9444246774181050ec824d185971c",
+    "portable_sha256": "54a4d467ce3519f5bead6a130c749b92573f3ca54d8dee926c18e2f830cbbaf9"
+  },
+  {
+    "file": "src/public_baselines/five_methods_200e_p15_20261027/MANTIS_COMMIT.json",
+    "archived_sha256": "2f4ec582f95fa0383cb1993d0fdb847134d8653d3a1dc17bb0f7203c7b3c2ac2",
+    "portable_sha256": "2db8306b282ff70e85ac8a2ec1471bf36ad8718803433403501ac777a35b97ac"
+  },
+  {
+    "file": "src/public_baselines/five_methods_200e_p15_20261027/fetch_weights.py",
+    "archived_sha256": "5a2285fc23c6a372f894d2ee7ff32a4655487233623c24bbe1bad93b8b4c43d9",
+    "portable_sha256": "6c3ccf5015091a05138790d079b7faf2391b00118849ef45466a87d3e8dab0e5"
+  },
+  {
+    "file": "src/public_baselines/five_methods_200e_p15_20261027/paper_models.py",
+    "archived_sha256": "f0695a89d0b8ebade028cd771114bca823bb1fc6c7198fc5ecf77f54345ccefc",
+    "portable_sha256": "ad2d43e7435d1eba2eb1c74f6bffa2e51b1eb558429ddc5de7eb3c51914fda8c"
+  },
+  {
+    "file": "src/public_baselines/five_methods_200e_p15_20261027/features.py",
+    "archived_sha256": "00df9b7ff925ba8a2ce2d3695db58a0d216f02c9a0c0e9596272016fb37ca727",
+    "portable_sha256": "38909209cf83dc69006dc3784aa820cf98b6e6080314c02ef98b33c761d9b96e"
+  },
+  {
+    "file": "src/public_baselines/five_methods_200e_p15_20261027/classical_new.py",
+    "archived_sha256": "68cece59e02ad00819da3e4cfde9621eb95c132a27e18714f9c2dab5816a3ffe",
+    "portable_sha256": "136cc401542237a23cc244efa95b256466c3f1bdb6c6270f7d5a62c6407b703e"
+  },
+  {
+    "file": "src/public_baselines/five_methods_200e_p15_20261027/worker.py",
+    "archived_sha256": "32ed95af486de46512895451941eda12398c90787c2f124e9e4b50592d006fc8",
+    "portable_sha256": "5573bc413a1db2d959ca53afb077c6526cb7230fc39d953e389ee81b805016c9"
+  },
+  {
+    "file": "src/public_baselines/five_methods_200e_p15_20261027/baseline_models.py",
+    "archived_sha256": "fe99435f1d981591421855b1bf6e13ca435a43236f9d108cb1951b766e621c30",
+    "portable_sha256": "b9b8d4a858710d664b279673184960bfa70f53255775221989998cf7ea6da4bf"
+  },
+  {
+    "file": "src/public_baselines/five_methods_200e_p15_20261027/REPRODUCTION_NOTES.md",
+    "archived_sha256": "d515ae96feb11cc358b281113739d3ff66954af69ca6f21883d1523acd454465",
+    "portable_sha256": "13bc9070336845d3d223b563f7ac01bbba868438f3bd762b3c894625c5706ee5"
+  },
+  {
+    "file": "src/public_baselines/five_methods_200e_p15_20261027/recipes/build_settings.py",
+    "archived_sha256": "03ccdf52e89f1bd1b4e408310b0a12bdd28837f14d49e9ed473afb4c2fde4764",
+    "portable_sha256": "c91cba1722cc31ccd5b57ea35dda1732fed147754364244b53445aa0ee7c0ce9"
+  },
+  {
+    "file": "src/public_baselines/five_methods_200e_p15_20261027/recipes/vendor_peecom_features.py",
+    "archived_sha256": "553004fa4d580588f354cde842a2ada9d359fb67a312d4879397a92ac65d5943",
+    "portable_sha256": "96915973d4efbf2d47f223c7e6345fd2315dbea023682ea9a0b6f56c86442774"
+  },
+  {
+    "file": "src/public_baselines/five_methods_200e_p15_20261027/recipes/verify_published_features.py",
+    "archived_sha256": "5abe1148f9af9a51123a3b7fe8e730bf1a26cc6266b531a83249ef313d2c0d6c",
+    "portable_sha256": "f5b3a1bb96c7bea63d28d4e959e4b70d3c50b58520b47102e5b81c430955ec93"
+  },
+  {
+    "file": "src/public_baselines/five_methods_200e_p15_20261027/recipes/ACTUAL_LOADER_SMOKE.json",
+    "archived_sha256": "b8f598cfab971df7e5a36a08bed5f993c5300e30ea08c2eb298e95946a784a1a",
+    "portable_sha256": "b4deeec1631c92a8e6301f58e08f0e9d9ea87c246b96fa021a0c66f8f78c5727"
+  },
+  {
+    "file": "src/public_baselines/five_methods_200e_p15_20261027/recipes/published_peecom_features.py",
+    "archived_sha256": "d7f964b048b3964ace76931949a33d7850a818195f0f9f991ba9fd718d800bca",
+    "portable_sha256": "d9a7967d592583ec5b091159ce848a6bc083e79c1a44008a2efa3fc352c7edb6"
+  },
+  {
+    "file": "src/public_baselines/five_methods_200e_p15_20261027/recipes/verify_preprocessing.py",
+    "archived_sha256": "a072d3290836a29eabc4a9f33a007a8466801f1c76c1dbb46c2af509fe0b4071",
+    "portable_sha256": "e8112501afb553612e390cad95ba5f773dc3a6b6f6ea03d21b346d7b2aecfbac"
+  },
+  {
+    "file": "src/public_baselines/five_methods_200e_p15_20261027/recipes/SOURCE_EVIDENCE.json",
+    "archived_sha256": "1887c6d5c0a7c5d509678b4c506b9a405ed8d4f0baf56abd8806ddaf49bc20b4",
+    "portable_sha256": "18ce589af73bce5f9cfad2217bdfa8989551fc9f11c9d581fac5d17326b91079"
+  },
+  {
+    "file": "src/public_baselines/five_methods_200e_p15_20261027/recipes/README_CN.md",
+    "archived_sha256": "b34341da1af4d5fe48299fd2667ca3c07bbf4e1e12998a574015e5c4bae15ad9",
+    "portable_sha256": "fcc846ff7873a445bd423ed98db6ebffc9209a56e0f9e8e1f8416af4eef03417"
+  },
+  {
+    "file": "src/public_baselines/five_methods_200e_p15_20261027/recipes/DELIVERY.json",
+    "archived_sha256": "1f033fe3a27b42d9dee221b7f4ae58fc2aa1da5ec6443bfa04507b401ddea2f1",
+    "portable_sha256": "9a7c1b56781962a8b079f4ccacf6be660b26642c363380f20eabdb7021a00ca9"
+  },
+  {
+    "file": "src/public_baselines/five_methods_200e_p15_20261027/recipes/SHA256SUMS.txt",
+    "archived_sha256": "2ed9dbe2cabbace066875714600ee94ac528ca18bdec0a1ef8e922f07dd0784e",
+    "portable_sha256": "579e1b28d4d04c651e011efcade572dff0dc0fe1f34f8a1dd40e58153e39a236"
+  },
+  {
+    "file": "src/public_baselines/five_methods_200e_p15_20261027/recipes/PUBLISHED_FEATURE_TABLE_VALIDATION.json",
+    "archived_sha256": "5948733e4024a23772a35f3c521f62697b7cf55b81a9986e52395bccd26c3bed",
+    "portable_sha256": "1300dd8f6c3185f0e8007341fe07d4691d55cdb03513e1195d68f0b3a62ca891"
+  },
+  {
+    "file": "src/public_baselines/five_methods_200e_p15_20261027/recipes/PREPROCESSING_VALIDATION.json",
+    "archived_sha256": "e64c46379a73aaa8f9c043c7722b4eee1b3b66217159143929cd72e53ee5e061",
+    "portable_sha256": "6350e1323e1a2cb0aa18f407f6a328b4890a4c054afc06de74a0dfe385d079f5"
+  },
+  {
+    "file": "src/public_baselines/five_methods_200e_p15_20261027/recipes/PROJECT_HANDOFF_CN.txt",
+    "archived_sha256": "4fef929587b312dc398fdc6be867753989e8c36f65c103555a8b471eb5e850cc",
+    "portable_sha256": "018937df9376c49b144e8f548f3205d61a6d85f49a7b1b59d0c210e8c21da127"
+  },
+  {
+    "file": "src/public_baselines/five_methods_200e_p15_20261027/recipes/PEECOM_FEATURE_PROVENANCE.json",
+    "archived_sha256": "c0f230c8ef31e6eca177906dfde7932082d5c36fb90603786d9e9bf31a3267a2",
+    "portable_sha256": "d22ded2c6a11a355d9f6e0c1275954111a982c7464a0346962c83545c6ea50bb"
+  },
+  {
+    "file": "src/public_baselines/five_methods_200e_p15_20261027/recipes/preprocessing.py",
+    "archived_sha256": "1925e323710dfd9fb7cef88f821f70e84a5d7fd9154a1953bf5c4bf00997ab0c",
+    "portable_sha256": "602f2f01054c09cef3b4d5fc15d9d5297c8c1fbd5efc99bcf92b23c0de3941b7"
+  },
+  {
+    "file": "src/public_baselines/five_methods_200e_p15_20261027/recipes/SETTINGS_CATALOG.json",
+    "archived_sha256": "ee3d01d1d9428d5ca239294057675eeabc1bdfcf2d6542d6432fd637fca80c89",
+    "portable_sha256": "c70a40f44b1a378845bfc18e4aca7afa80e8ec92526414b7311e6f5856d7abb2"
+  },
+  {
+    "file": "src/public_baselines/five_methods_200e_p15_20261027/recipes/configs/ESPset_InceptionTime.json",
+    "archived_sha256": "6c2da508cbcae3e1d42a64c8579f3995bb9c848579fa0306fc9c2e5e1590c86a",
+    "portable_sha256": "c9bc8b555f0194fbd1109866a0c0882bc9df4d1765f48f79b569b4f2feb56e4f"
+  },
+  {
+    "file": "src/public_baselines/five_methods_200e_p15_20261027/recipes/configs/Cranfield_RAVEN.json",
+    "archived_sha256": "6f55943d84b953e85a7f48919db6e2e0a0c53e4abb411f828e2baee46ab52b64",
+    "portable_sha256": "6ce4fb0ea3a52638f3032130e448aa3e900d9ef75c0b775c851e8e0ef7ff92be"
+  },
+  {
+    "file": "src/public_baselines/five_methods_200e_p15_20261027/recipes/configs/ESPset_MetricEnsemble.json",
+    "archived_sha256": "50a0f0fa4edd446b718689b66c336123593e5eebadff6c7afb6eb51dcf00b4fe",
+    "portable_sha256": "f944c6923e872fd7ee0e6625eed5ca3b3d65f27226a42436f1db7ddb196095d6"
+  },
+  {
+    "file": "src/public_baselines/five_methods_200e_p15_20261027/recipes/configs/Cranfield_InceptionTime.json",
+    "archived_sha256": "39551facb5593c81ae9eddb2e7f82bc6b7efce588c3c23c7c2b07881dff10595",
+    "portable_sha256": "25bcd3d265ef3717e3549555171bdc11f50264194676c44378af63c53ddebd0c"
+  },
+  {
+    "file": "src/public_baselines/five_methods_200e_p15_20261027/recipes/configs/ESPset_HydraMR.json",
+    "archived_sha256": "1831306187c8cc9c06705eab3db02e2081bc904fa5b29809d09e90045d760b69",
+    "portable_sha256": "9bc6b208885b4cdd7d5d9cc1943ef9780a9b19a159a2c9fbcac2da4b4b235e1f"
+  },
+  {
+    "file": "src/public_baselines/five_methods_200e_p15_20261027/recipes/configs/Cranfield_HydraMR.json",
+    "archived_sha256": "fcf25881a9af502575054aebe3064f21f3f6b3812bc19cf2dd3c881ab30a06f3",
+    "portable_sha256": "396a3d41c2efd69e864a93f587d47b9523eb67174f7675236407c71cf321f679"
+  },
+  {
+    "file": "src/public_baselines/five_methods_200e_p15_20261027/recipes/configs/ZeMA_PEECOM.json",
+    "archived_sha256": "659bdf6053a7c7fca909b0d89409806ac2f198aa26b000acc6484081612587cc",
+    "portable_sha256": "92f58bcda6bb7826e851b114f9b5dd8ff56a274542d88c34e44b0ed4c0b002ee"
+  },
+  {
+    "file": "src/public_baselines/five_methods_200e_p15_20261027/recipes/configs/SKAB_TS2Vec.json",
+    "archived_sha256": "fd244589412612342817d166e8c16f63afecec27bc113174c331ef56699edf1f",
+    "portable_sha256": "3e68c72ff1aaac5ab8669c4d1bb63bd609695a4ca9d7e7421d14043c11060812"
+  },
+  {
+    "file": "src/public_baselines/five_methods_200e_p15_20261027/recipes/configs/Cranfield_LSTMFCN.json",
+    "archived_sha256": "977a80e7e22110fc84b9f73fc7538a94cbff054e35e2f355cd30efd33cc50aa6",
+    "portable_sha256": "0d0fdc3f3e99d29415e45641bc57b548d1157a0814021f9cef6f3cc6ba86e2c7"
+  },
+  {
+    "file": "src/public_baselines/five_methods_200e_p15_20261027/recipes/configs/SKAB_ConvAE.json",
+    "archived_sha256": "3547b93e20d00bab8a395f6409b2cd6e8af6f5ddf4594583dfe2e546718835f4",
+    "portable_sha256": "12f53041f60157fc328abc3f610c460244bfbdcaaae02e2a58d45d45e3e57c28"
+  },
+  {
+    "file": "src/public_baselines/five_methods_200e_p15_20261027/recipes/configs/ZeMA_CNNKH.json",
+    "archived_sha256": "67fc7fb6655b76ab74ef1cf9d3839dd97b8766d3fedd2fdd169cb3ab21200a6f",
+    "portable_sha256": "f85eb8cb3696a723a903ff66bb19fa562e1db7d188409098a0e88520025b716f"
+  },
+  {
+    "file": "src/public_baselines/five_methods_200e_p15_20261027/recipes/configs/ESPset_RF.json",
+    "archived_sha256": "27687479ac99bbcacc276bd5de6e83fa3135d1672a6b6d00cafddf6d4ef305e4",
+    "portable_sha256": "a8c027c61381aeeb43bb6a19a20d97b434b06970f9ecd42f0383496d9c9e6012"
+  },
+  {
+    "file": "src/public_baselines/five_methods_200e_p15_20261027/recipes/configs/SKAB_MOMENTLP.json",
+    "archived_sha256": "0c7b6ad29cb2b97e422707218a9e6f4ffe000845721dc26ae347c8ad3a2859ad",
+    "portable_sha256": "25008f87ef02490e141df039556562eefe8524d42a1a0a86ba2a040cb8ac30d0"
+  },
+  {
+    "file": "src/public_baselines/five_methods_200e_p15_20261027/recipes/configs/SKAB_TRep.json",
+    "archived_sha256": "62bb1a096d890b9591875ecde5d58f314e3a8aaabc079b73d2b261550634c88e",
+    "portable_sha256": "b7aa5044e3779cf0c1bd3896bfb1055396a8dc10e70503f78a5f727fb448e710"
+  },
+  {
+    "file": "src/public_baselines/five_methods_200e_p15_20261027/recipes/configs/ZeMA_CatBoost.json",
+    "archived_sha256": "c570454ea8db675f3f6563cdc7af5198faf2e70e194fcda919584bbd483e159a",
+    "portable_sha256": "bcce41ad5445fee6b868a3ba5e761a98cfad58ff72c204450d52a8f9df312e78"
+  },
+  {
+    "file": "src/public_baselines/five_methods_200e_p15_20261027/recipes/configs/ZeMA_GCAEC.json",
+    "archived_sha256": "009ec7239c4eb7b3a0955e60a05df517a4057e260da2f4d976253a53bbef82ba",
+    "portable_sha256": "c57f2bcf85517f938fa7701a4ac9693febc880feecb87ea966141830e58fde86"
+  },
+  {
+    "file": "src/public_baselines/five_methods_200e_p15_20261027/recipes/notebook_sources/Conv_AE.py.txt",
+    "archived_sha256": "115a7dc6f612b4a730ebc6b69bf5a8786472f17127d2de55a79d95736e255d37",
+    "portable_sha256": "cf6162bab2a7c8125eb65fad1acf8c281c3761c0d0c4d9201d3678ad273a37cf"
+  },
+  {
+    "file": "src/public_baselines/five_methods_200e_p15_20261027/recipes/notebook_sources/GCAEC_zema_pump_class.py.txt",
+    "archived_sha256": "d1a90e992fa1f915fab628fb845b000985380d65b7bd27dc90068f481273e3f1",
+    "portable_sha256": "2397ac0e24207067a8c5eb9e386aa8456bf55be36ea9be143a1e544411e2045d"
+  },
+  {
+    "file": "src/public_baselines/five_methods_200e_p15_20261027/recipes/notebook_sources/CNN_zema_pump_class.py.txt",
+    "archived_sha256": "4cde1c875961035587c3a9990d9535cd563b4c198c18ab86585fa9f976395573",
+    "portable_sha256": "c992641f6665c27e796d2510ad49bab551dcc5adee630c09530cf89fcca6abd3"
+  },
+  {
+    "file": "src/public_baselines/five_methods_200e_p15_20261027/recipes/notebook_sources/anomaly_detection.py.txt",
+    "archived_sha256": "c61c25a1ce43d03ede5c14f25bf40a0993a5e488966c67e88ed33d0cdb68f137",
+    "portable_sha256": "19d611e0033affbab4fd34df52f65f8efbb62da11ddf7c74ac186f4b18093c00"
+  },
+  {
+    "file": "src/public_baselines/five_methods_200e_p15_20261027/recipes/notebook_sources/ZEMA_ETL.py.txt",
+    "archived_sha256": "2de5548bf611cf6ddc07c8a3a21f44f280bcd9081ca9fddbb01fd07fd657c040",
+    "portable_sha256": "7146fa156223e4191ffe8ce0dbf408c34de7499b665e3f49d95dbb109dad8534"
+  },
+  {
+    "file": "src/public_baselines/five_methods_200e_p15_20261027/recipes/reference/peecom_generic142_reference.py",
+    "archived_sha256": "bbd0f2e82dec2c985b7913dcc8414033e8158ec2608b900762fcaba28ef3e402",
+    "portable_sha256": "60ed25d2434afceabf3312f611d6cd9753e52182de62aa49cf51bb92d40f26bf"
+  },
+  {
+    "file": "src/public_baselines/five_methods_200e_p15_20261027/review/moment_adapter.py",
+    "archived_sha256": "f3acf4eb6711faba1149243a036ee8b29b42d0f3159b9723a5307edc2cb8d5a2",
+    "portable_sha256": "55d4b3506724b225a710323d32dfc2fc6060707883b08e506bc8b12be96106a0"
+  },
+  {
+    "file": "src/public_baselines/five_methods_200e_p15_20261027/review/SOURCE_CHECKS.json",
+    "archived_sha256": "46e1914ea933f9d07006004679e451c005a408fcc2ad42aa6c7658867d92a445",
+    "portable_sha256": "e75bc19f5409d31aa9c8d18ab5602830ce4fdda9ac8080d3517bc146b1cb3e67"
+  },
+  {
+    "file": "src/public_baselines/five_methods_200e_p15_20261027/review/RUNTIME_STATUS.json",
+    "archived_sha256": "59f2b9be79a6b0ab078a3cb8020b45c7ff9b009e309c427a6a6949902f1e08c2",
+    "portable_sha256": "64ceb2e200809f28bad5af1cb3cd7e307c5c8a5e67de7522d418b85ac064f39d"
+  },
+  {
+    "file": "src/public_baselines/five_methods_200e_p15_20261027/review/ADAPTER_VALIDATION.json",
+    "archived_sha256": "ad8234440a905f94e79355a0e357607bf6fa44c60f9c1f6aeaff6852cad17ae2",
+    "portable_sha256": "69500195f4d2a0a064789d8a3eb41b7e14730c59bd9864e6efd970d0c1c20cdb"
+  },
+  {
+    "file": "src/public_baselines/five_methods_200e_p15_20261027/review/verify_adapters.py",
+    "archived_sha256": "5c858a2b53986e1c66c18c79ee73c88b22a282353befd9180def66f370b12a5b",
+    "portable_sha256": "47fa01b07e55386984ab1f232f27d733bd1f51a6bb717c14d764ed5b349e1913"
+  },
+  {
+    "file": "src/public_baselines/five_methods_200e_p15_20261027/review/adapters.py",
+    "archived_sha256": "a93c618ec190c0163d4587b4b1dbacea2636e40c5eeac92b06d6843af0ec7143",
+    "portable_sha256": "21c319e1f5873a2efa92ce9cd87db756365c8d18bf8546fbb81e6682184ed737"
+  },
+  {
+    "file": "src/public_baselines/five_methods_200e_p15_20261027/review/README_CN.md",
+    "archived_sha256": "01247d2b490a01a19e34b5b6c80af0724377ac24bd18a04ccc522dd49d1d9dba",
+    "portable_sha256": "d130389bfe9ccc3d73c67dddab6d05f5a65eb197d636596c8a97e4005ea3bd5b"
+  },
+  {
+    "file": "src/public_baselines/five_methods_200e_p15_20261027/review/SHA256SUMS.txt",
+    "archived_sha256": "108b1705b43c3b3eacb8d7f7143b24f4eb9b8512dcc4968ba3cbdd8a621e3cc8",
+    "portable_sha256": "8edbc389ea08c80bd022885e43ee8a2f7390d8e2897376659e56051f3306a0f1"
+  },
+  {
+    "file": "src/public_baselines/five_methods_200e_p15_20261027/review/PROJECT_HANDOFF_CN.txt",
+    "archived_sha256": "d7339519adeeb6cfe4d62c1c33059cdf52ac09847c857bff697e9543e8309507",
+    "portable_sha256": "3c60ae9f20e41b52ce43c37fe8d551536e11b77497389324387bb0b6e0de3a41"
+  },
+  {
+    "file": "src/public_baselines/inception_lrfix_20261027/SUPERSESSION.json",
+    "archived_sha256": "9aeb5682edb53f0462c1bb5b4cb35ea739955ccbcfeb25b84e485b432821e752",
+    "portable_sha256": "c1b55bab8ea9c6d1dcc3630ecb4882c8e8ebee1527320e0334746fb8cb3dc5cc"
+  },
+  {
+    "file": "src/public_baselines/inception_lrfix_20261027/FINAL_REPAIR_SUMMARY.json",
+    "archived_sha256": "bd0da5a2631f962eac473216af81ec88fa57d6e65dade793c66274f2c75cc505",
+    "portable_sha256": "c8e2a7cff2f1e7f712000f450967432bcaa1985de70de2d5a2a0fc431c92238b"
+  },
+  {
+    "file": "src/public_baselines/inception_lrfix_20261027/validate.py",
+    "archived_sha256": "c437d33a1aa2ab57dadcc27610b070ece618afaf10bbe68facf8d702ef409eba",
+    "portable_sha256": "cd44e28e0bb3ffebda0b8f83c61c2522909c82786e440f78fc8e5e6f39d70196"
+  },
+  {
+    "file": "src/public_baselines/inception_lrfix_20261027/worker.py",
+    "archived_sha256": "7b6059097aa933e1ccdbd8ad508ef2bb53bcd8818b34b6f669e988fdf5eafad2",
+    "portable_sha256": "d4ccea996c2a90f3ac15e0afb397477521dbc7dfa1701ff5c0c5e08ab9d8e1ee"
+  },
+  {
+    "file": "src/public_baselines/inception_lrfix_20261027/DATA_BINDINGS.json",
+    "archived_sha256": "d8546b5294a6b5968120273f5121e4220528239d2dd132644e98faa2e85684cc",
+    "portable_sha256": "a5ce85da1498481686be5947514e212e5dc2d42058eac8373a4dcc5d81cec41b"
+  },
+  {
+    "file": "src/public_baselines/inception_lrfix_20261027/recipes/build_settings.py",
+    "archived_sha256": "03ccdf52e89f1bd1b4e408310b0a12bdd28837f14d49e9ed473afb4c2fde4764",
+    "portable_sha256": "c91cba1722cc31ccd5b57ea35dda1732fed147754364244b53445aa0ee7c0ce9"
+  },
+  {
+    "file": "src/public_baselines/inception_lrfix_20261027/recipes/vendor_peecom_features.py",
+    "archived_sha256": "553004fa4d580588f354cde842a2ada9d359fb67a312d4879397a92ac65d5943",
+    "portable_sha256": "96915973d4efbf2d47f223c7e6345fd2315dbea023682ea9a0b6f56c86442774"
+  },
+  {
+    "file": "src/public_baselines/inception_lrfix_20261027/recipes/verify_published_features.py",
+    "archived_sha256": "5abe1148f9af9a51123a3b7fe8e730bf1a26cc6266b531a83249ef313d2c0d6c",
+    "portable_sha256": "f5b3a1bb96c7bea63d28d4e959e4b70d3c50b58520b47102e5b81c430955ec93"
+  },
+  {
+    "file": "src/public_baselines/inception_lrfix_20261027/recipes/ACTUAL_LOADER_SMOKE.json",
+    "archived_sha256": "b8f598cfab971df7e5a36a08bed5f993c5300e30ea08c2eb298e95946a784a1a",
+    "portable_sha256": "b4deeec1631c92a8e6301f58e08f0e9d9ea87c246b96fa021a0c66f8f78c5727"
+  },
+  {
+    "file": "src/public_baselines/inception_lrfix_20261027/recipes/published_peecom_features.py",
+    "archived_sha256": "d7f964b048b3964ace76931949a33d7850a818195f0f9f991ba9fd718d800bca",
+    "portable_sha256": "d9a7967d592583ec5b091159ce848a6bc083e79c1a44008a2efa3fc352c7edb6"
+  },
+  {
+    "file": "src/public_baselines/inception_lrfix_20261027/recipes/verify_preprocessing.py",
+    "archived_sha256": "a072d3290836a29eabc4a9f33a007a8466801f1c76c1dbb46c2af509fe0b4071",
+    "portable_sha256": "e8112501afb553612e390cad95ba5f773dc3a6b6f6ea03d21b346d7b2aecfbac"
+  },
+  {
+    "file": "src/public_baselines/inception_lrfix_20261027/recipes/SOURCE_EVIDENCE.json",
+    "archived_sha256": "1887c6d5c0a7c5d509678b4c506b9a405ed8d4f0baf56abd8806ddaf49bc20b4",
+    "portable_sha256": "18ce589af73bce5f9cfad2217bdfa8989551fc9f11c9d581fac5d17326b91079"
+  },
+  {
+    "file": "src/public_baselines/inception_lrfix_20261027/recipes/README_CN.md",
+    "archived_sha256": "b34341da1af4d5fe48299fd2667ca3c07bbf4e1e12998a574015e5c4bae15ad9",
+    "portable_sha256": "fcc846ff7873a445bd423ed98db6ebffc9209a56e0f9e8e1f8416af4eef03417"
+  },
+  {
+    "file": "src/public_baselines/inception_lrfix_20261027/recipes/DELIVERY.json",
+    "archived_sha256": "1f033fe3a27b42d9dee221b7f4ae58fc2aa1da5ec6443bfa04507b401ddea2f1",
+    "portable_sha256": "9a7c1b56781962a8b079f4ccacf6be660b26642c363380f20eabdb7021a00ca9"
+  },
+  {
+    "file": "src/public_baselines/inception_lrfix_20261027/recipes/SHA256SUMS.txt",
+    "archived_sha256": "2ed9dbe2cabbace066875714600ee94ac528ca18bdec0a1ef8e922f07dd0784e",
+    "portable_sha256": "579e1b28d4d04c651e011efcade572dff0dc0fe1f34f8a1dd40e58153e39a236"
+  },
+  {
+    "file": "src/public_baselines/inception_lrfix_20261027/recipes/PUBLISHED_FEATURE_TABLE_VALIDATION.json",
+    "archived_sha256": "5948733e4024a23772a35f3c521f62697b7cf55b81a9986e52395bccd26c3bed",
+    "portable_sha256": "1300dd8f6c3185f0e8007341fe07d4691d55cdb03513e1195d68f0b3a62ca891"
+  },
+  {
+    "file": "src/public_baselines/inception_lrfix_20261027/recipes/PREPROCESSING_VALIDATION.json",
+    "archived_sha256": "e64c46379a73aaa8f9c043c7722b4eee1b3b66217159143929cd72e53ee5e061",
+    "portable_sha256": "6350e1323e1a2cb0aa18f407f6a328b4890a4c054afc06de74a0dfe385d079f5"
+  },
+  {
+    "file": "src/public_baselines/inception_lrfix_20261027/recipes/PROJECT_HANDOFF_CN.txt",
+    "archived_sha256": "4fef929587b312dc398fdc6be867753989e8c36f65c103555a8b471eb5e850cc",
+    "portable_sha256": "018937df9376c49b144e8f548f3205d61a6d85f49a7b1b59d0c210e8c21da127"
+  },
+  {
+    "file": "src/public_baselines/inception_lrfix_20261027/recipes/PEECOM_FEATURE_PROVENANCE.json",
+    "archived_sha256": "c0f230c8ef31e6eca177906dfde7932082d5c36fb90603786d9e9bf31a3267a2",
+    "portable_sha256": "d22ded2c6a11a355d9f6e0c1275954111a982c7464a0346962c83545c6ea50bb"
+  },
+  {
+    "file": "src/public_baselines/inception_lrfix_20261027/recipes/preprocessing.py",
+    "archived_sha256": "1925e323710dfd9fb7cef88f821f70e84a5d7fd9154a1953bf5c4bf00997ab0c",
+    "portable_sha256": "602f2f01054c09cef3b4d5fc15d9d5297c8c1fbd5efc99bcf92b23c0de3941b7"
+  },
+  {
+    "file": "src/public_baselines/inception_lrfix_20261027/recipes/SETTINGS_CATALOG.json",
+    "archived_sha256": "ee3d01d1d9428d5ca239294057675eeabc1bdfcf2d6542d6432fd637fca80c89",
+    "portable_sha256": "c70a40f44b1a378845bfc18e4aca7afa80e8ec92526414b7311e6f5856d7abb2"
+  },
+  {
+    "file": "src/public_baselines/inception_lrfix_20261027/recipes/configs/ESPset_InceptionTime.json",
+    "archived_sha256": "6c2da508cbcae3e1d42a64c8579f3995bb9c848579fa0306fc9c2e5e1590c86a",
+    "portable_sha256": "c9bc8b555f0194fbd1109866a0c0882bc9df4d1765f48f79b569b4f2feb56e4f"
+  },
+  {
+    "file": "src/public_baselines/inception_lrfix_20261027/recipes/configs/Cranfield_RAVEN.json",
+    "archived_sha256": "6f55943d84b953e85a7f48919db6e2e0a0c53e4abb411f828e2baee46ab52b64",
+    "portable_sha256": "6ce4fb0ea3a52638f3032130e448aa3e900d9ef75c0b775c851e8e0ef7ff92be"
+  },
+  {
+    "file": "src/public_baselines/inception_lrfix_20261027/recipes/configs/ESPset_MetricEnsemble.json",
+    "archived_sha256": "50a0f0fa4edd446b718689b66c336123593e5eebadff6c7afb6eb51dcf00b4fe",
+    "portable_sha256": "f944c6923e872fd7ee0e6625eed5ca3b3d65f27226a42436f1db7ddb196095d6"
+  },
+  {
+    "file": "src/public_baselines/inception_lrfix_20261027/recipes/configs/Cranfield_InceptionTime.json",
+    "archived_sha256": "39551facb5593c81ae9eddb2e7f82bc6b7efce588c3c23c7c2b07881dff10595",
+    "portable_sha256": "25bcd3d265ef3717e3549555171bdc11f50264194676c44378af63c53ddebd0c"
+  },
+  {
+    "file": "src/public_baselines/inception_lrfix_20261027/recipes/configs/ESPset_HydraMR.json",
+    "archived_sha256": "1831306187c8cc9c06705eab3db02e2081bc904fa5b29809d09e90045d760b69",
+    "portable_sha256": "9bc6b208885b4cdd7d5d9cc1943ef9780a9b19a159a2c9fbcac2da4b4b235e1f"
+  },
+  {
+    "file": "src/public_baselines/inception_lrfix_20261027/recipes/configs/Cranfield_HydraMR.json",
+    "archived_sha256": "fcf25881a9af502575054aebe3064f21f3f6b3812bc19cf2dd3c881ab30a06f3",
+    "portable_sha256": "396a3d41c2efd69e864a93f587d47b9523eb67174f7675236407c71cf321f679"
+  },
+  {
+    "file": "src/public_baselines/inception_lrfix_20261027/recipes/configs/ZeMA_PEECOM.json",
+    "archived_sha256": "659bdf6053a7c7fca909b0d89409806ac2f198aa26b000acc6484081612587cc",
+    "portable_sha256": "92f58bcda6bb7826e851b114f9b5dd8ff56a274542d88c34e44b0ed4c0b002ee"
+  },
+  {
+    "file": "src/public_baselines/inception_lrfix_20261027/recipes/configs/SKAB_TS2Vec.json",
+    "archived_sha256": "fd244589412612342817d166e8c16f63afecec27bc113174c331ef56699edf1f",
+    "portable_sha256": "3e68c72ff1aaac5ab8669c4d1bb63bd609695a4ca9d7e7421d14043c11060812"
+  },
+  {
+    "file": "src/public_baselines/inception_lrfix_20261027/recipes/configs/Cranfield_LSTMFCN.json",
+    "archived_sha256": "977a80e7e22110fc84b9f73fc7538a94cbff054e35e2f355cd30efd33cc50aa6",
+    "portable_sha256": "0d0fdc3f3e99d29415e45641bc57b548d1157a0814021f9cef6f3cc6ba86e2c7"
+  },
+  {
+    "file": "src/public_baselines/inception_lrfix_20261027/recipes/configs/SKAB_ConvAE.json",
+    "archived_sha256": "3547b93e20d00bab8a395f6409b2cd6e8af6f5ddf4594583dfe2e546718835f4",
+    "portable_sha256": "12f53041f60157fc328abc3f610c460244bfbdcaaae02e2a58d45d45e3e57c28"
+  },
+  {
+    "file": "src/public_baselines/inception_lrfix_20261027/recipes/configs/ZeMA_CNNKH.json",
+    "archived_sha256": "67fc7fb6655b76ab74ef1cf9d3839dd97b8766d3fedd2fdd169cb3ab21200a6f",
+    "portable_sha256": "f85eb8cb3696a723a903ff66bb19fa562e1db7d188409098a0e88520025b716f"
+  },
+  {
+    "file": "src/public_baselines/inception_lrfix_20261027/recipes/configs/ESPset_RF.json",
+    "archived_sha256": "27687479ac99bbcacc276bd5de6e83fa3135d1672a6b6d00cafddf6d4ef305e4",
+    "portable_sha256": "a8c027c61381aeeb43bb6a19a20d97b434b06970f9ecd42f0383496d9c9e6012"
+  },
+  {
+    "file": "src/public_baselines/inception_lrfix_20261027/recipes/configs/SKAB_MOMENTLP.json",
+    "archived_sha256": "0c7b6ad29cb2b97e422707218a9e6f4ffe000845721dc26ae347c8ad3a2859ad",
+    "portable_sha256": "25008f87ef02490e141df039556562eefe8524d42a1a0a86ba2a040cb8ac30d0"
+  },
+  {
+    "file": "src/public_baselines/inception_lrfix_20261027/recipes/configs/SKAB_TRep.json",
+    "archived_sha256": "62bb1a096d890b9591875ecde5d58f314e3a8aaabc079b73d2b261550634c88e",
+    "portable_sha256": "b7aa5044e3779cf0c1bd3896bfb1055396a8dc10e70503f78a5f727fb448e710"
+  },
+  {
+    "file": "src/public_baselines/inception_lrfix_20261027/recipes/configs/ZeMA_CatBoost.json",
+    "archived_sha256": "c570454ea8db675f3f6563cdc7af5198faf2e70e194fcda919584bbd483e159a",
+    "portable_sha256": "bcce41ad5445fee6b868a3ba5e761a98cfad58ff72c204450d52a8f9df312e78"
+  },
+  {
+    "file": "src/public_baselines/inception_lrfix_20261027/recipes/configs/ZeMA_GCAEC.json",
+    "archived_sha256": "009ec7239c4eb7b3a0955e60a05df517a4057e260da2f4d976253a53bbef82ba",
+    "portable_sha256": "c57f2bcf85517f938fa7701a4ac9693febc880feecb87ea966141830e58fde86"
+  },
+  {
+    "file": "src/public_baselines/inception_lrfix_20261027/recipes/notebook_sources/Conv_AE.py.txt",
+    "archived_sha256": "115a7dc6f612b4a730ebc6b69bf5a8786472f17127d2de55a79d95736e255d37",
+    "portable_sha256": "cf6162bab2a7c8125eb65fad1acf8c281c3761c0d0c4d9201d3678ad273a37cf"
+  },
+  {
+    "file": "src/public_baselines/inception_lrfix_20261027/recipes/notebook_sources/GCAEC_zema_pump_class.py.txt",
+    "archived_sha256": "d1a90e992fa1f915fab628fb845b000985380d65b7bd27dc90068f481273e3f1",
+    "portable_sha256": "2397ac0e24207067a8c5eb9e386aa8456bf55be36ea9be143a1e544411e2045d"
+  },
+  {
+    "file": "src/public_baselines/inception_lrfix_20261027/recipes/notebook_sources/CNN_zema_pump_class.py.txt",
+    "archived_sha256": "4cde1c875961035587c3a9990d9535cd563b4c198c18ab86585fa9f976395573",
+    "portable_sha256": "c992641f6665c27e796d2510ad49bab551dcc5adee630c09530cf89fcca6abd3"
+  },
+  {
+    "file": "src/public_baselines/inception_lrfix_20261027/recipes/notebook_sources/anomaly_detection.py.txt",
+    "archived_sha256": "c61c25a1ce43d03ede5c14f25bf40a0993a5e488966c67e88ed33d0cdb68f137",
+    "portable_sha256": "19d611e0033affbab4fd34df52f65f8efbb62da11ddf7c74ac186f4b18093c00"
+  },
+  {
+    "file": "src/public_baselines/inception_lrfix_20261027/recipes/notebook_sources/ZEMA_ETL.py.txt",
+    "archived_sha256": "2de5548bf611cf6ddc07c8a3a21f44f280bcd9081ca9fddbb01fd07fd657c040",
+    "portable_sha256": "7146fa156223e4191ffe8ce0dbf408c34de7499b665e3f49d95dbb109dad8534"
+  },
+  {
+    "file": "src/public_baselines/inception_lrfix_20261027/recipes/reference/peecom_generic142_reference.py",
+    "archived_sha256": "bbd0f2e82dec2c985b7913dcc8414033e8158ec2608b900762fcaba28ef3e402",
+    "portable_sha256": "60ed25d2434afceabf3312f611d6cd9753e52182de62aa49cf51bb92d40f26bf"
+  },
+  {
+    "file": "src/public_baselines/inception_lrfix_20261027/review/moment_adapter.py",
+    "archived_sha256": "f3acf4eb6711faba1149243a036ee8b29b42d0f3159b9723a5307edc2cb8d5a2",
+    "portable_sha256": "55d4b3506724b225a710323d32dfc2fc6060707883b08e506bc8b12be96106a0"
+  },
+  {
+    "file": "src/public_baselines/inception_lrfix_20261027/review/SOURCE_CHECKS.json",
+    "archived_sha256": "46e1914ea933f9d07006004679e451c005a408fcc2ad42aa6c7658867d92a445",
+    "portable_sha256": "e75bc19f5409d31aa9c8d18ab5602830ce4fdda9ac8080d3517bc146b1cb3e67"
+  },
+  {
+    "file": "src/public_baselines/inception_lrfix_20261027/review/RUNTIME_STATUS.json",
+    "archived_sha256": "59f2b9be79a6b0ab078a3cb8020b45c7ff9b009e309c427a6a6949902f1e08c2",
+    "portable_sha256": "64ceb2e200809f28bad5af1cb3cd7e307c5c8a5e67de7522d418b85ac064f39d"
+  },
+  {
+    "file": "src/public_baselines/inception_lrfix_20261027/review/ADAPTER_VALIDATION.json",
+    "archived_sha256": "ad8234440a905f94e79355a0e357607bf6fa44c60f9c1f6aeaff6852cad17ae2",
+    "portable_sha256": "69500195f4d2a0a064789d8a3eb41b7e14730c59bd9864e6efd970d0c1c20cdb"
+  },
+  {
+    "file": "src/public_baselines/inception_lrfix_20261027/review/verify_adapters.py",
+    "archived_sha256": "5c858a2b53986e1c66c18c79ee73c88b22a282353befd9180def66f370b12a5b",
+    "portable_sha256": "47fa01b07e55386984ab1f232f27d733bd1f51a6bb717c14d764ed5b349e1913"
+  },
+  {
+    "file": "src/public_baselines/inception_lrfix_20261027/review/adapters.py",
+    "archived_sha256": "a93c618ec190c0163d4587b4b1dbacea2636e40c5eeac92b06d6843af0ec7143",
+    "portable_sha256": "21c319e1f5873a2efa92ce9cd87db756365c8d18bf8546fbb81e6682184ed737"
+  },
+  {
+    "file": "src/public_baselines/inception_lrfix_20261027/review/README_CN.md",
+    "archived_sha256": "01247d2b490a01a19e34b5b6c80af0724377ac24bd18a04ccc522dd49d1d9dba",
+    "portable_sha256": "d130389bfe9ccc3d73c67dddab6d05f5a65eb197d636596c8a97e4005ea3bd5b"
+  },
+  {
+    "file": "src/public_baselines/inception_lrfix_20261027/review/SHA256SUMS.txt",
+    "archived_sha256": "108b1705b43c3b3eacb8d7f7143b24f4eb9b8512dcc4968ba3cbdd8a621e3cc8",
+    "portable_sha256": "8edbc389ea08c80bd022885e43ee8a2f7390d8e2897376659e56051f3306a0f1"
+  },
+  {
+    "file": "src/public_baselines/inception_lrfix_20261027/review/PROJECT_HANDOFF_CN.txt",
+    "archived_sha256": "d7339519adeeb6cfe4d62c1c33059cdf52ac09847c857bff697e9543e8309507",
+    "portable_sha256": "3c60ae9f20e41b52ce43c37fe8d551536e11b77497389324387bb0b6e0de3a41"
+  },
+  {
+    "file": "src/public_baselines/lightgbm_extension_20261027/AUTHOR_LOCK.json",
+    "archived_sha256": "5be62f051411f85373a26c9cf8238a03390f3eea8559be9a4039e83968048bd5",
+    "portable_sha256": "70c5979632ab9cfe2e622a17ce94b815b724bb33c76412f5e0506e1e5548a16e"
+  },
+  {
+    "file": "src/public_baselines/lightgbm_extension_20261027/DATA_VALIDATION.json",
+    "archived_sha256": "df6fe0bf1a7cdcdb0e341d0740bc1e4faa6a577f1868f065ff8784933e58e17d",
+    "portable_sha256": "00595b192d9961bac6c90fe67d7d017c4c93d7dffec6ddf995552af583a7b1cb"
+  },
+  {
+    "file": "src/public_baselines/lightgbm_extension_20261027/common.py",
+    "archived_sha256": "b5c820651984c598b07993324458445010a9444246774181050ec824d185971c",
+    "portable_sha256": "54a4d467ce3519f5bead6a130c749b92573f3ca54d8dee926c18e2f830cbbaf9"
+  },
+  {
+    "file": "src/public_baselines/lightgbm_extension_20261027/README_CN.md",
+    "archived_sha256": "1d22be1f26206bbed13acd10a167a2baaf603c569eb846ea9a64dd79ad4b04d1",
+    "portable_sha256": "97b86d9ad1d37e65c61cf9a00e8e50d25e2786f638ecd3cc188f2bd6ff0a1223"
+  },
+  {
+    "file": "src/public_baselines/lightgbm_extension_20261027/worker.py",
+    "archived_sha256": "0eb2c1d3a9603843d07d48b4b73e46978791c2fe5df173992d6f13ec7333fdd2",
+    "portable_sha256": "7d3239b5628966996382543a0bd6c3f1e35fb3ff7de59a2419703b9e83007ae6"
+  },
+  {
+    "file": "src/public_baselines/lightgbm_extension_20261027/REGISTRATION.json",
+    "archived_sha256": "36d01c5ed6075529ac81f687dff598309326d0a51482481403601dbed53ffbe8",
+    "portable_sha256": "fdfc8e8fa528931e2d15e1af81d4593f6aa432d78021bc60c1470ff684b8c3be"
+  },
+  {
+    "file": "src/public_baselines/lightgbm_extension_20261027/recipes/build_settings.py",
+    "archived_sha256": "03ccdf52e89f1bd1b4e408310b0a12bdd28837f14d49e9ed473afb4c2fde4764",
+    "portable_sha256": "c91cba1722cc31ccd5b57ea35dda1732fed147754364244b53445aa0ee7c0ce9"
+  },
+  {
+    "file": "src/public_baselines/lightgbm_extension_20261027/recipes/vendor_peecom_features.py",
+    "archived_sha256": "553004fa4d580588f354cde842a2ada9d359fb67a312d4879397a92ac65d5943",
+    "portable_sha256": "96915973d4efbf2d47f223c7e6345fd2315dbea023682ea9a0b6f56c86442774"
+  },
+  {
+    "file": "src/public_baselines/lightgbm_extension_20261027/recipes/verify_published_features.py",
+    "archived_sha256": "5abe1148f9af9a51123a3b7fe8e730bf1a26cc6266b531a83249ef313d2c0d6c",
+    "portable_sha256": "f5b3a1bb96c7bea63d28d4e959e4b70d3c50b58520b47102e5b81c430955ec93"
+  },
+  {
+    "file": "src/public_baselines/lightgbm_extension_20261027/recipes/ACTUAL_LOADER_SMOKE.json",
+    "archived_sha256": "b8f598cfab971df7e5a36a08bed5f993c5300e30ea08c2eb298e95946a784a1a",
+    "portable_sha256": "b4deeec1631c92a8e6301f58e08f0e9d9ea87c246b96fa021a0c66f8f78c5727"
+  },
+  {
+    "file": "src/public_baselines/lightgbm_extension_20261027/recipes/published_peecom_features.py",
+    "archived_sha256": "d7f964b048b3964ace76931949a33d7850a818195f0f9f991ba9fd718d800bca",
+    "portable_sha256": "d9a7967d592583ec5b091159ce848a6bc083e79c1a44008a2efa3fc352c7edb6"
+  },
+  {
+    "file": "src/public_baselines/lightgbm_extension_20261027/recipes/verify_preprocessing.py",
+    "archived_sha256": "a072d3290836a29eabc4a9f33a007a8466801f1c76c1dbb46c2af509fe0b4071",
+    "portable_sha256": "e8112501afb553612e390cad95ba5f773dc3a6b6f6ea03d21b346d7b2aecfbac"
+  },
+  {
+    "file": "src/public_baselines/lightgbm_extension_20261027/recipes/SOURCE_EVIDENCE.json",
+    "archived_sha256": "1887c6d5c0a7c5d509678b4c506b9a405ed8d4f0baf56abd8806ddaf49bc20b4",
+    "portable_sha256": "18ce589af73bce5f9cfad2217bdfa8989551fc9f11c9d581fac5d17326b91079"
+  },
+  {
+    "file": "src/public_baselines/lightgbm_extension_20261027/recipes/README_CN.md",
+    "archived_sha256": "b34341da1af4d5fe48299fd2667ca3c07bbf4e1e12998a574015e5c4bae15ad9",
+    "portable_sha256": "fcc846ff7873a445bd423ed98db6ebffc9209a56e0f9e8e1f8416af4eef03417"
+  },
+  {
+    "file": "src/public_baselines/lightgbm_extension_20261027/recipes/DELIVERY.json",
+    "archived_sha256": "1f033fe3a27b42d9dee221b7f4ae58fc2aa1da5ec6443bfa04507b401ddea2f1",
+    "portable_sha256": "9a7c1b56781962a8b079f4ccacf6be660b26642c363380f20eabdb7021a00ca9"
+  },
+  {
+    "file": "src/public_baselines/lightgbm_extension_20261027/recipes/SHA256SUMS.txt",
+    "archived_sha256": "2ed9dbe2cabbace066875714600ee94ac528ca18bdec0a1ef8e922f07dd0784e",
+    "portable_sha256": "579e1b28d4d04c651e011efcade572dff0dc0fe1f34f8a1dd40e58153e39a236"
+  },
+  {
+    "file": "src/public_baselines/lightgbm_extension_20261027/recipes/PUBLISHED_FEATURE_TABLE_VALIDATION.json",
+    "archived_sha256": "5948733e4024a23772a35f3c521f62697b7cf55b81a9986e52395bccd26c3bed",
+    "portable_sha256": "1300dd8f6c3185f0e8007341fe07d4691d55cdb03513e1195d68f0b3a62ca891"
+  },
+  {
+    "file": "src/public_baselines/lightgbm_extension_20261027/recipes/PREPROCESSING_VALIDATION.json",
+    "archived_sha256": "e64c46379a73aaa8f9c043c7722b4eee1b3b66217159143929cd72e53ee5e061",
+    "portable_sha256": "6350e1323e1a2cb0aa18f407f6a328b4890a4c054afc06de74a0dfe385d079f5"
+  },
+  {
+    "file": "src/public_baselines/lightgbm_extension_20261027/recipes/PROJECT_HANDOFF_CN.txt",
+    "archived_sha256": "4fef929587b312dc398fdc6be867753989e8c36f65c103555a8b471eb5e850cc",
+    "portable_sha256": "018937df9376c49b144e8f548f3205d61a6d85f49a7b1b59d0c210e8c21da127"
+  },
+  {
+    "file": "src/public_baselines/lightgbm_extension_20261027/recipes/PEECOM_FEATURE_PROVENANCE.json",
+    "archived_sha256": "c0f230c8ef31e6eca177906dfde7932082d5c36fb90603786d9e9bf31a3267a2",
+    "portable_sha256": "d22ded2c6a11a355d9f6e0c1275954111a982c7464a0346962c83545c6ea50bb"
+  },
+  {
+    "file": "src/public_baselines/lightgbm_extension_20261027/recipes/preprocessing.py",
+    "archived_sha256": "1925e323710dfd9fb7cef88f821f70e84a5d7fd9154a1953bf5c4bf00997ab0c",
+    "portable_sha256": "602f2f01054c09cef3b4d5fc15d9d5297c8c1fbd5efc99bcf92b23c0de3941b7"
+  },
+  {
+    "file": "src/public_baselines/lightgbm_extension_20261027/recipes/SETTINGS_CATALOG.json",
+    "archived_sha256": "ee3d01d1d9428d5ca239294057675eeabc1bdfcf2d6542d6432fd637fca80c89",
+    "portable_sha256": "c70a40f44b1a378845bfc18e4aca7afa80e8ec92526414b7311e6f5856d7abb2"
+  },
+  {
+    "file": "src/public_baselines/lightgbm_extension_20261027/recipes/configs/ESPset_InceptionTime.json",
+    "archived_sha256": "6c2da508cbcae3e1d42a64c8579f3995bb9c848579fa0306fc9c2e5e1590c86a",
+    "portable_sha256": "c9bc8b555f0194fbd1109866a0c0882bc9df4d1765f48f79b569b4f2feb56e4f"
+  },
+  {
+    "file": "src/public_baselines/lightgbm_extension_20261027/recipes/configs/Cranfield_RAVEN.json",
+    "archived_sha256": "6f55943d84b953e85a7f48919db6e2e0a0c53e4abb411f828e2baee46ab52b64",
+    "portable_sha256": "6ce4fb0ea3a52638f3032130e448aa3e900d9ef75c0b775c851e8e0ef7ff92be"
+  },
+  {
+    "file": "src/public_baselines/lightgbm_extension_20261027/recipes/configs/ESPset_MetricEnsemble.json",
+    "archived_sha256": "50a0f0fa4edd446b718689b66c336123593e5eebadff6c7afb6eb51dcf00b4fe",
+    "portable_sha256": "f944c6923e872fd7ee0e6625eed5ca3b3d65f27226a42436f1db7ddb196095d6"
+  },
+  {
+    "file": "src/public_baselines/lightgbm_extension_20261027/recipes/configs/Cranfield_InceptionTime.json",
+    "archived_sha256": "39551facb5593c81ae9eddb2e7f82bc6b7efce588c3c23c7c2b07881dff10595",
+    "portable_sha256": "25bcd3d265ef3717e3549555171bdc11f50264194676c44378af63c53ddebd0c"
+  },
+  {
+    "file": "src/public_baselines/lightgbm_extension_20261027/recipes/configs/ESPset_HydraMR.json",
+    "archived_sha256": "1831306187c8cc9c06705eab3db02e2081bc904fa5b29809d09e90045d760b69",
+    "portable_sha256": "9bc6b208885b4cdd7d5d9cc1943ef9780a9b19a159a2c9fbcac2da4b4b235e1f"
+  },
+  {
+    "file": "src/public_baselines/lightgbm_extension_20261027/recipes/configs/Cranfield_HydraMR.json",
+    "archived_sha256": "fcf25881a9af502575054aebe3064f21f3f6b3812bc19cf2dd3c881ab30a06f3",
+    "portable_sha256": "396a3d41c2efd69e864a93f587d47b9523eb67174f7675236407c71cf321f679"
+  },
+  {
+    "file": "src/public_baselines/lightgbm_extension_20261027/recipes/configs/ZeMA_PEECOM.json",
+    "archived_sha256": "659bdf6053a7c7fca909b0d89409806ac2f198aa26b000acc6484081612587cc",
+    "portable_sha256": "92f58bcda6bb7826e851b114f9b5dd8ff56a274542d88c34e44b0ed4c0b002ee"
+  },
+  {
+    "file": "src/public_baselines/lightgbm_extension_20261027/recipes/configs/SKAB_TS2Vec.json",
+    "archived_sha256": "fd244589412612342817d166e8c16f63afecec27bc113174c331ef56699edf1f",
+    "portable_sha256": "3e68c72ff1aaac5ab8669c4d1bb63bd609695a4ca9d7e7421d14043c11060812"
+  },
+  {
+    "file": "src/public_baselines/lightgbm_extension_20261027/recipes/configs/Cranfield_LSTMFCN.json",
+    "archived_sha256": "977a80e7e22110fc84b9f73fc7538a94cbff054e35e2f355cd30efd33cc50aa6",
+    "portable_sha256": "0d0fdc3f3e99d29415e45641bc57b548d1157a0814021f9cef6f3cc6ba86e2c7"
+  },
+  {
+    "file": "src/public_baselines/lightgbm_extension_20261027/recipes/configs/SKAB_ConvAE.json",
+    "archived_sha256": "3547b93e20d00bab8a395f6409b2cd6e8af6f5ddf4594583dfe2e546718835f4",
+    "portable_sha256": "12f53041f60157fc328abc3f610c460244bfbdcaaae02e2a58d45d45e3e57c28"
+  },
+  {
+    "file": "src/public_baselines/lightgbm_extension_20261027/recipes/configs/ZeMA_CNNKH.json",
+    "archived_sha256": "67fc7fb6655b76ab74ef1cf9d3839dd97b8766d3fedd2fdd169cb3ab21200a6f",
+    "portable_sha256": "f85eb8cb3696a723a903ff66bb19fa562e1db7d188409098a0e88520025b716f"
+  },
+  {
+    "file": "src/public_baselines/lightgbm_extension_20261027/recipes/configs/ESPset_RF.json",
+    "archived_sha256": "27687479ac99bbcacc276bd5de6e83fa3135d1672a6b6d00cafddf6d4ef305e4",
+    "portable_sha256": "a8c027c61381aeeb43bb6a19a20d97b434b06970f9ecd42f0383496d9c9e6012"
+  },
+  {
+    "file": "src/public_baselines/lightgbm_extension_20261027/recipes/configs/SKAB_MOMENTLP.json",
+    "archived_sha256": "0c7b6ad29cb2b97e422707218a9e6f4ffe000845721dc26ae347c8ad3a2859ad",
+    "portable_sha256": "25008f87ef02490e141df039556562eefe8524d42a1a0a86ba2a040cb8ac30d0"
+  },
+  {
+    "file": "src/public_baselines/lightgbm_extension_20261027/recipes/configs/SKAB_TRep.json",
+    "archived_sha256": "62bb1a096d890b9591875ecde5d58f314e3a8aaabc079b73d2b261550634c88e",
+    "portable_sha256": "b7aa5044e3779cf0c1bd3896bfb1055396a8dc10e70503f78a5f727fb448e710"
+  },
+  {
+    "file": "src/public_baselines/lightgbm_extension_20261027/recipes/configs/ZeMA_CatBoost.json",
+    "archived_sha256": "c570454ea8db675f3f6563cdc7af5198faf2e70e194fcda919584bbd483e159a",
+    "portable_sha256": "bcce41ad5445fee6b868a3ba5e761a98cfad58ff72c204450d52a8f9df312e78"
+  },
+  {
+    "file": "src/public_baselines/lightgbm_extension_20261027/recipes/configs/ZeMA_GCAEC.json",
+    "archived_sha256": "009ec7239c4eb7b3a0955e60a05df517a4057e260da2f4d976253a53bbef82ba",
+    "portable_sha256": "c57f2bcf85517f938fa7701a4ac9693febc880feecb87ea966141830e58fde86"
+  },
+  {
+    "file": "src/public_baselines/lightgbm_extension_20261027/recipes/notebook_sources/Conv_AE.py.txt",
+    "archived_sha256": "115a7dc6f612b4a730ebc6b69bf5a8786472f17127d2de55a79d95736e255d37",
+    "portable_sha256": "cf6162bab2a7c8125eb65fad1acf8c281c3761c0d0c4d9201d3678ad273a37cf"
+  },
+  {
+    "file": "src/public_baselines/lightgbm_extension_20261027/recipes/notebook_sources/GCAEC_zema_pump_class.py.txt",
+    "archived_sha256": "d1a90e992fa1f915fab628fb845b000985380d65b7bd27dc90068f481273e3f1",
+    "portable_sha256": "2397ac0e24207067a8c5eb9e386aa8456bf55be36ea9be143a1e544411e2045d"
+  },
+  {
+    "file": "src/public_baselines/lightgbm_extension_20261027/recipes/notebook_sources/CNN_zema_pump_class.py.txt",
+    "archived_sha256": "4cde1c875961035587c3a9990d9535cd563b4c198c18ab86585fa9f976395573",
+    "portable_sha256": "c992641f6665c27e796d2510ad49bab551dcc5adee630c09530cf89fcca6abd3"
+  },
+  {
+    "file": "src/public_baselines/lightgbm_extension_20261027/recipes/notebook_sources/anomaly_detection.py.txt",
+    "archived_sha256": "c61c25a1ce43d03ede5c14f25bf40a0993a5e488966c67e88ed33d0cdb68f137",
+    "portable_sha256": "19d611e0033affbab4fd34df52f65f8efbb62da11ddf7c74ac186f4b18093c00"
+  },
+  {
+    "file": "src/public_baselines/lightgbm_extension_20261027/recipes/notebook_sources/ZEMA_ETL.py.txt",
+    "archived_sha256": "2de5548bf611cf6ddc07c8a3a21f44f280bcd9081ca9fddbb01fd07fd657c040",
+    "portable_sha256": "7146fa156223e4191ffe8ce0dbf408c34de7499b665e3f49d95dbb109dad8534"
+  },
+  {
+    "file": "src/public_baselines/lightgbm_extension_20261027/recipes/reference/peecom_generic142_reference.py",
+    "archived_sha256": "bbd0f2e82dec2c985b7913dcc8414033e8158ec2608b900762fcaba28ef3e402",
+    "portable_sha256": "60ed25d2434afceabf3312f611d6cd9753e52182de62aa49cf51bb92d40f26bf"
+  },
+  {
+    "file": "src/public_baselines/lightgbm_extension_20261027/review/moment_adapter.py",
+    "archived_sha256": "f3acf4eb6711faba1149243a036ee8b29b42d0f3159b9723a5307edc2cb8d5a2",
+    "portable_sha256": "55d4b3506724b225a710323d32dfc2fc6060707883b08e506bc8b12be96106a0"
+  },
+  {
+    "file": "src/public_baselines/lightgbm_extension_20261027/review/SOURCE_CHECKS.json",
+    "archived_sha256": "46e1914ea933f9d07006004679e451c005a408fcc2ad42aa6c7658867d92a445",
+    "portable_sha256": "e75bc19f5409d31aa9c8d18ab5602830ce4fdda9ac8080d3517bc146b1cb3e67"
+  },
+  {
+    "file": "src/public_baselines/lightgbm_extension_20261027/review/RUNTIME_STATUS.json",
+    "archived_sha256": "59f2b9be79a6b0ab078a3cb8020b45c7ff9b009e309c427a6a6949902f1e08c2",
+    "portable_sha256": "64ceb2e200809f28bad5af1cb3cd7e307c5c8a5e67de7522d418b85ac064f39d"
+  },
+  {
+    "file": "src/public_baselines/lightgbm_extension_20261027/review/ADAPTER_VALIDATION.json",
+    "archived_sha256": "ad8234440a905f94e79355a0e357607bf6fa44c60f9c1f6aeaff6852cad17ae2",
+    "portable_sha256": "69500195f4d2a0a064789d8a3eb41b7e14730c59bd9864e6efd970d0c1c20cdb"
+  },
+  {
+    "file": "src/public_baselines/lightgbm_extension_20261027/review/verify_adapters.py",
+    "archived_sha256": "5c858a2b53986e1c66c18c79ee73c88b22a282353befd9180def66f370b12a5b",
+    "portable_sha256": "47fa01b07e55386984ab1f232f27d733bd1f51a6bb717c14d764ed5b349e1913"
+  },
+  {
+    "file": "src/public_baselines/lightgbm_extension_20261027/review/adapters.py",
+    "archived_sha256": "a93c618ec190c0163d4587b4b1dbacea2636e40c5eeac92b06d6843af0ec7143",
+    "portable_sha256": "21c319e1f5873a2efa92ce9cd87db756365c8d18bf8546fbb81e6682184ed737"
+  },
+  {
+    "file": "src/public_baselines/lightgbm_extension_20261027/review/README_CN.md",
+    "archived_sha256": "01247d2b490a01a19e34b5b6c80af0724377ac24bd18a04ccc522dd49d1d9dba",
+    "portable_sha256": "d130389bfe9ccc3d73c67dddab6d05f5a65eb197d636596c8a97e4005ea3bd5b"
+  },
+  {
+    "file": "src/public_baselines/lightgbm_extension_20261027/review/SHA256SUMS.txt",
+    "archived_sha256": "108b1705b43c3b3eacb8d7f7143b24f4eb9b8512dcc4968ba3cbdd8a621e3cc8",
+    "portable_sha256": "8edbc389ea08c80bd022885e43ee8a2f7390d8e2897376659e56051f3306a0f1"
+  },
+  {
+    "file": "src/public_baselines/lightgbm_extension_20261027/review/PROJECT_HANDOFF_CN.txt",
+    "archived_sha256": "d7339519adeeb6cfe4d62c1c33059cdf52ac09847c857bff697e9543e8309507",
+    "portable_sha256": "3c60ae9f20e41b52ce43c37fe8d551536e11b77497389324387bb0b6e0de3a41"
+  },
+  {
+    "file": "src/public_baselines/lightgbm_extension_20261027/author/compare_lightgbm_baseline.py",
+    "archived_sha256": "5dd6ecb174055eb71d8978e1cf3b99d8576bb63ba28eeedec9f7a9d60209e7de",
+    "portable_sha256": "792065515257a0a3153e5f51c47d816b4ae6041e8b7eed3370cbc672d2c8f8fc"
+  }
+]

@@ -1,0 +1,66 @@
+{
+  "dataset": "ZeMA",
+  "target": "cooler",
+  "knowledge_tier": "L3_experiment",
+  "classes": [
+    {
+      "class_id": 0,
+      "name": "cooler state 3",
+      "source_json_name": "Cooler 3",
+      "definitions": [
+        {
+          "text": "In the ZeMA hydraulic test rig dataset, Cooler 3 is the official per-cycle cooler-condition class, expressed in percent, for cooler C1 close to total failure, with the cooler condition experimentally affected by fan duty cycle.",
+          "source_title": "UCI Condition monitoring of hydraulic systems, ID 447; ZeMA authors Zenodo record 1323611; Processes 2019 volume 7 article 589",
+          "source_url": "https://archive.ics.uci.edu/dataset/447/condition+monitoring+of+hydraulic+systems",
+          "source_ids": [
+            "Z1",
+            "Z2",
+            "Z3"
+          ],
+          "verified": true,
+          "verification_scope": "Source IDs and exact user-approved text binding verified; not a claim of independently certified scientific completeness."
+        }
+      ]
+    },
+    {
+      "class_id": 1,
+      "name": "cooler state 20",
+      "source_json_name": "Cooler 20",
+      "definitions": [
+        {
+          "text": "In the ZeMA hydraulic test rig dataset, Cooler 20 is the official per-cycle cooler-condition class, expressed in percent, for reduced efficiency of cooler C1, with the cooler condition experimentally affected by fan duty cycle.",
+          "source_title": "UCI Condition monitoring of hydraulic systems, ID 447; ZeMA authors Zenodo record 1323611; Processes 2019 volume 7 article 589",
+          "source_url": "https://archive.ics.uci.edu/dataset/447/condition+monitoring+of+hydraulic+systems",
+          "source_ids": [
+            "Z1",
+            "Z2",
+            "Z3"
+          ],
+          "verified": true,
+          "verification_scope": "Source IDs and exact user-approved text binding verified; not a claim of independently certified scientific completeness."
+        }
+      ]
+    },
+    {
+      "class_id": 2,
+      "name": "cooler state 100",
+      "source_json_name": "Cooler 100",
+      "definitions": [
+        {
+          "text": "In the ZeMA hydraulic test rig dataset, Cooler 100 is the official per-cycle cooler-condition class, expressed in percent, for full efficiency of cooler C1, with the cooler condition experimentally affected by fan duty cycle.",
+          "source_title": "UCI Condition monitoring of hydraulic systems, ID 447; ZeMA authors Zenodo record 1323611; Processes 2019 volume 7 article 589",
+          "source_url": "https://archive.ics.uci.edu/dataset/447/condition+monitoring+of+hydraulic+systems",
+          "source_ids": [
+            "Z1",
+            "Z2",
+            "Z3"
+          ],
+          "verified": true,
+          "verification_scope": "Source IDs and exact user-approved text binding verified; not a claim of independently certified scientific completeness."
+        }
+      ]
+    }
+  ],
+  "source_json_sha256": "96d00be5cdf5b8164d415a39afdbcd55979c07bd7dd5bba5ca1593aa9e08994a",
+  "policy": "User-approved descriptions unchanged; canonical class-name prefix matches previous experiments."
+}

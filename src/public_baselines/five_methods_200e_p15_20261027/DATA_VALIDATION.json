@@ -1,0 +1,20 @@
+{
+  "status": "PASS",
+  "binding": {
+    "status": "PASS",
+    "datasets": 4,
+    "source_versions": "ESPset reviewed-v2; three datasets conservative_clean_v1",
+    "split_seeds": [
+      11,
+      22,
+      33
+    ],
+    "old_split_or_scaler_fallback": false
+  },
+  "all_24_protocols_recomputed": true,
+  "active_datasets": [
+    "ESPset",
+    "ZeMA",
+    "Cranfield"
+  ]
+}

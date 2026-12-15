@@ -1,0 +1,255 @@
+{
+  "dataset": "Cranfield",
+  "target": "main",
+  "knowledge_tier": "L1_domain",
+  "classes": [
+    {
+      "class_id": 0,
+      "name": "Backlash1",
+      "source_json_name": "Backlash1",
+      "definitions": [
+        {
+          "text": "Backlash is lost motion or axial clearance in a mechanical drive caused by insufficient preload or excessive internal clearance.",
+          "source_title": "Ruiz Carcel and Starr (2018), Dataset 10.17862/cranfield.rd.5097649; Data description.pdf, six pages, Cranfield; THK, Ball Screw product principles",
+          "source_url": "https://cran-test-dspace.koha-ptfs.co.uk/items/eff8a9f5-861e-49f1-9e0b-67d5c7393616",
+          "source_ids": [
+            "C1",
+            "C2",
+            "N3"
+          ],
+          "verified": true,
+          "verification_scope": "Source IDs and exact user-approved text binding verified; not a claim of independently certified scientific completeness."
+        }
+      ]
+    },
+    {
+      "class_id": 1,
+      "name": "Backlash2",
+      "source_json_name": "Backlash2",
+      "definitions": [
+        {
+          "text": "Backlash is lost motion or axial clearance in a mechanical drive caused by insufficient preload or excessive internal clearance.",
+          "source_title": "Ruiz Carcel and Starr (2018), Dataset 10.17862/cranfield.rd.5097649; Data description.pdf, six pages, Cranfield; THK, Ball Screw product principles",
+          "source_url": "https://cran-test-dspace.koha-ptfs.co.uk/items/eff8a9f5-861e-49f1-9e0b-67d5c7393616",
+          "source_ids": [
+            "C1",
+            "C2",
+            "N3"
+          ],
+          "verified": true,
+          "verification_scope": "Source IDs and exact user-approved text binding verified; not a claim of independently certified scientific completeness."
+        }
+      ]
+    },
+    {
+      "class_id": 2,
+      "name": "LackLubrication1",
+      "source_json_name": "LackLubrication1",
+      "definitions": [
+        {
+          "text": "Insufficient lubrication is a condition in which a rolling or sliding contact lacks adequate lubricant, increasing friction and wear.",
+          "source_title": "Ruiz Carcel and Starr (2018), Dataset 10.17862/cranfield.rd.5097649; Data description.pdf, six pages, Cranfield; THK, Ball Screw Handling Precautions",
+          "source_url": "https://cran-test-dspace.koha-ptfs.co.uk/items/eff8a9f5-861e-49f1-9e0b-67d5c7393616",
+          "source_ids": [
+            "C1",
+            "C2",
+            "N2"
+          ],
+          "verified": true,
+          "verification_scope": "Source IDs and exact user-approved text binding verified; not a claim of independently certified scientific completeness."
+        }
+      ]
+    },
+    {
+      "class_id": 3,
+      "name": "LackLubrication2",
+      "source_json_name": "LackLubrication2",
+      "definitions": [
+        {
+          "text": "Insufficient lubrication is a condition in which a rolling or sliding contact lacks adequate lubricant, increasing friction and wear.",
+          "source_title": "Ruiz Carcel and Starr (2018), Dataset 10.17862/cranfield.rd.5097649; Data description.pdf, six pages, Cranfield; THK, Ball Screw Handling Precautions",
+          "source_url": "https://cran-test-dspace.koha-ptfs.co.uk/items/eff8a9f5-861e-49f1-9e0b-67d5c7393616",
+          "source_ids": [
+            "C1",
+            "C2",
+            "N2"
+          ],
+          "verified": true,
+          "verification_scope": "Source IDs and exact user-approved text binding verified; not a claim of independently certified scientific completeness."
+        }
+      ]
+    },
+    {
+      "class_id": 4,
+      "name": "Normal",
+      "source_json_name": "Normal",
+      "definitions": [
+        {
+          "text": "Normal condition represents machinery operation without an identified mechanical fault.",
+          "source_title": "Ruiz Carcel and Starr (2018), Dataset 10.17862/cranfield.rd.5097649; Data description.pdf, six pages, Cranfield",
+          "source_url": "https://cran-test-dspace.koha-ptfs.co.uk/items/eff8a9f5-861e-49f1-9e0b-67d5c7393616",
+          "source_ids": [
+            "C1",
+            "C2"
+          ],
+          "verified": true,
+          "verification_scope": "Source IDs and exact user-approved text binding verified; not a claim of independently certified scientific completeness."
+        }
+      ]
+    },
+    {
+      "class_id": 5,
+      "name": "Spalling1",
+      "source_json_name": "Spalling1",
+      "definitions": [
+        {
+          "text": "Spalling is localized surface damage or material flaking on a rolling-contact surface.",
+          "source_title": "Ruiz Carcel and Starr (2018), Dataset 10.17862/cranfield.rd.5097649; Data description.pdf, six pages, Cranfield; NSK Europe, Flaking (Ball Screws)",
+          "source_url": "https://cran-test-dspace.koha-ptfs.co.uk/items/eff8a9f5-861e-49f1-9e0b-67d5c7393616",
+          "source_ids": [
+            "C1",
+            "C2",
+            "N1"
+          ],
+          "verified": true,
+          "verification_scope": "Source IDs and exact user-approved text binding verified; not a claim of independently certified scientific completeness."
+        }
+      ]
+    },
+    {
+      "class_id": 6,
+      "name": "Spalling2",
+      "source_json_name": "Spalling2",
+      "definitions": [
+        {
+          "text": "Spalling is localized surface damage or material flaking on a rolling-contact surface.",
+          "source_title": "Ruiz Carcel and Starr (2018), Dataset 10.17862/cranfield.rd.5097649; Data description.pdf, six pages, Cranfield; NSK Europe, Flaking (Ball Screws)",
+          "source_url": "https://cran-test-dspace.koha-ptfs.co.uk/items/eff8a9f5-861e-49f1-9e0b-67d5c7393616",
+          "source_ids": [
+            "C1",
+            "C2",
+            "N1"
+          ],
+          "verified": true,
+          "verification_scope": "Source IDs and exact user-approved text binding verified; not a claim of independently certified scientific completeness."
+        }
+      ]
+    },
+    {
+      "class_id": 7,
+      "name": "Spalling3",
+      "source_json_name": "Spalling3",
+      "definitions": [
+        {
+          "text": "Spalling is localized surface damage or material flaking on a rolling-contact surface.",
+          "source_title": "Ruiz Carcel and Starr (2018), Dataset 10.17862/cranfield.rd.5097649; Data description.pdf, six pages, Cranfield; NSK Europe, Flaking (Ball Screws)",
+          "source_url": "https://cran-test-dspace.koha-ptfs.co.uk/items/eff8a9f5-861e-49f1-9e0b-67d5c7393616",
+          "source_ids": [
+            "C1",
+            "C2",
+            "N1"
+          ],
+          "verified": true,
+          "verification_scope": "Source IDs and exact user-approved text binding verified; not a claim of independently certified scientific completeness."
+        }
+      ]
+    },
+    {
+      "class_id": 8,
+      "name": "Spalling4",
+      "source_json_name": "Spalling4",
+      "definitions": [
+        {
+          "text": "Spalling is localized surface damage or material flaking on a rolling-contact surface.",
+          "source_title": "Ruiz Carcel and Starr (2018), Dataset 10.17862/cranfield.rd.5097649; Data description.pdf, six pages, Cranfield; NSK Europe, Flaking (Ball Screws)",
+          "source_url": "https://cran-test-dspace.koha-ptfs.co.uk/items/eff8a9f5-861e-49f1-9e0b-67d5c7393616",
+          "source_ids": [
+            "C1",
+            "C2",
+            "N1"
+          ],
+          "verified": true,
+          "verification_scope": "Source IDs and exact user-approved text binding verified; not a claim of independently certified scientific completeness."
+        }
+      ]
+    },
+    {
+      "class_id": 9,
+      "name": "Spalling5",
+      "source_json_name": "Spalling5",
+      "definitions": [
+        {
+          "text": "Spalling is localized surface damage or material flaking on a rolling-contact surface.",
+          "source_title": "Ruiz Carcel and Starr (2018), Dataset 10.17862/cranfield.rd.5097649; Data description.pdf, six pages, Cranfield; NSK Europe, Flaking (Ball Screws)",
+          "source_url": "https://cran-test-dspace.koha-ptfs.co.uk/items/eff8a9f5-861e-49f1-9e0b-67d5c7393616",
+          "source_ids": [
+            "C1",
+            "C2",
+            "N1"
+          ],
+          "verified": true,
+          "verification_scope": "Source IDs and exact user-approved text binding verified; not a claim of independently certified scientific completeness."
+        }
+      ]
+    },
+    {
+      "class_id": 10,
+      "name": "Spalling6",
+      "source_json_name": "Spalling6",
+      "definitions": [
+        {
+          "text": "Spalling is localized surface damage or material flaking on a rolling-contact surface.",
+          "source_title": "Ruiz Carcel and Starr (2018), Dataset 10.17862/cranfield.rd.5097649; Data description.pdf, six pages, Cranfield; NSK Europe, Flaking (Ball Screws)",
+          "source_url": "https://cran-test-dspace.koha-ptfs.co.uk/items/eff8a9f5-861e-49f1-9e0b-67d5c7393616",
+          "source_ids": [
+            "C1",
+            "C2",
+            "N1"
+          ],
+          "verified": true,
+          "verification_scope": "Source IDs and exact user-approved text binding verified; not a claim of independently certified scientific completeness."
+        }
+      ]
+    },
+    {
+      "class_id": 11,
+      "name": "Spalling7",
+      "source_json_name": "Spalling7",
+      "definitions": [
+        {
+          "text": "Spalling is localized surface damage or material flaking on a rolling-contact surface.",
+          "source_title": "Ruiz Carcel and Starr (2018), Dataset 10.17862/cranfield.rd.5097649; Data description.pdf, six pages, Cranfield; NSK Europe, Flaking (Ball Screws)",
+          "source_url": "https://cran-test-dspace.koha-ptfs.co.uk/items/eff8a9f5-861e-49f1-9e0b-67d5c7393616",
+          "source_ids": [
+            "C1",
+            "C2",
+            "N1"
+          ],
+          "verified": true,
+          "verification_scope": "Source IDs and exact user-approved text binding verified; not a claim of independently certified scientific completeness."
+        }
+      ]
+    },
+    {
+      "class_id": 12,
+      "name": "Spalling8",
+      "source_json_name": "Spalling8",
+      "definitions": [
+        {
+          "text": "Spalling is localized surface damage or material flaking on a rolling-contact surface.",
+          "source_title": "Ruiz Carcel and Starr (2018), Dataset 10.17862/cranfield.rd.5097649; Data description.pdf, six pages, Cranfield; NSK Europe, Flaking (Ball Screws)",
+          "source_url": "https://cran-test-dspace.koha-ptfs.co.uk/items/eff8a9f5-861e-49f1-9e0b-67d5c7393616",
+          "source_ids": [
+            "C1",
+            "C2",
+            "N1"
+          ],
+          "verified": true,
+          "verification_scope": "Source IDs and exact user-approved text binding verified; not a claim of independently certified scientific completeness."
+        }
+      ]
+    }
+  ],
+  "source_json_sha256": "96d00be5cdf5b8164d415a39afdbcd55979c07bd7dd5bba5ca1593aa9e08994a",
+  "policy": "User-approved descriptions unchanged; canonical class-name prefix matches previous experiments."
+}

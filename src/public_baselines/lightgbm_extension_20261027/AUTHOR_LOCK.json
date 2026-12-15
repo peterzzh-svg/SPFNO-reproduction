@@ -1,0 +1,23 @@
+{
+  "archive_doi": "10.5281/zenodo.22094342",
+  "archive_url": "https://zenodo.org/records/22094342",
+  "scripts_zip_md5": "15fbe50fe34dcb88a72b08720f8eee34",
+  "zenodo_expected_scripts_zip_md5": "15fbe50fe34dcb88a72b08720f8eee34",
+  "script_sha256": "5dd6ecb174055eb71d8978e1cf3b99d8576bb63ba28eeedec9f7a9d60209e7de",
+  "lightgbm_version": "4.6.0",
+  "original_parameters": {
+    "n_estimators": 300,
+    "learning_rate": 0.05,
+    "num_leaves": 31,
+    "max_depth": -1,
+    "min_child_samples": 20,
+    "subsample": 0.9,
+    "colsample_bytree": 0.9,
+    "reg_alpha": 0.0,
+    "reg_lambda": 0.0,
+    "class_weight": "balanced",
+    "random_state": 42,
+    "n_jobs": 1,
+    "verbose": -1
+  }
+}

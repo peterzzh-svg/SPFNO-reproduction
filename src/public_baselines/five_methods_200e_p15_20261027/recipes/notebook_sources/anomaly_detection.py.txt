@@ -1,0 +1,85 @@
+# CELL 4
+!pip install numpy pandas scikit-learn matplotlib tqdm
+!pip install git+https://github.com/moment-timeseries-foundation-model/moment.git
+# CELL 5
+from momentfm import MOMENTPipeline
+
+model = MOMENTPipeline.from_pretrained(
+    "AutonLab/MOMENT-1-large", 
+    model_kwargs={"task_name": "reconstruction"},  # For anomaly detection, we will load MOMENT in `reconstruction` mode
+    # local_files_only=True,  # Whether or not to only look at local files (i.e., do not try to download the model).
+)
+# CELL 6
+model.init()
+print(model)
+# CELL 8
+from pprint import pprint
+import torch
+
+# takes in tensor of shape [batchsize, n_channels, context_length]
+x = torch.randn(16, 1, 512)
+output = model(x_enc=x)
+pprint(output)
+# CELL 10
+from momentfm.data.anomaly_detection_dataset import AnomalyDetectionDataset
+
+test_dataset = AnomalyDetectionDataset(data_split='test', random_seed=13)
+# CELL 12
+import numpy as np
+import matplotlib.pyplot as plt
+
+idx = np.random.randint(0, len(test_dataset))
+plt.plot(test_dataset[idx][0].squeeze(), c='darkblue')
+plt.show()
+# CELL 14
+from torch.utils.data import DataLoader
+
+test_dataloader = DataLoader(test_dataset, batch_size=64, shuffle=False, drop_last=False)
+# CELL 15
+import torch
+from tqdm import tqdm
+
+model = model.to("cuda").float()
+
+trues, preds, labels = [], [], []
+with torch.no_grad():
+    for batch_x, batch_masks, batch_labels in tqdm(test_dataloader, total=len(test_dataloader)):
+        batch_x = batch_x.to("cuda").float()
+        batch_masks = batch_masks.to("cuda")
+
+        output = model(x_enc=batch_x, input_mask=batch_masks) # [batch_size, n_channels, window_size]
+
+        trues.append(batch_x.detach().squeeze().cpu().numpy())
+        preds.append(output.reconstruction.detach().squeeze().cpu().numpy())
+        labels.append(batch_labels.detach().cpu().numpy())
+# CELL 17
+import numpy as np
+
+trues = np.concatenate(trues, axis=0).flatten()
+preds = np.concatenate(preds, axis=0).flatten()
+labels = np.concatenate(labels, axis=0).flatten()
+
+# The last and the second to last windows have overlapping timesteps. We will remove these overlapping predictions
+n_unique_timesteps = 512 - trues.shape[0] + test_dataset.length_timeseries
+trues = np.concatenate([trues[:512*(test_dataset.length_timeseries//512)], trues[-n_unique_timesteps:]])
+preds = np.concatenate([preds[:512*(test_dataset.length_timeseries//512)], preds[-n_unique_timesteps:]])
+labels = np.concatenate([labels[:512*(test_dataset.length_timeseries//512)], labels[-n_unique_timesteps:]])
+assert trues.shape[0] == test_dataset.length_timeseries
+
+# We will use the Mean Squared Error (MSE) between the observed values and MOMENT's predictions as the anomaly score
+anomaly_scores = (trues - preds)**2
+# CELL 18
+from momentfm.utils.anomaly_detection_metrics import adjbestf1
+
+print(f"Zero-shot Adjusted Best F1 Score: {adjbestf1(y_true=labels, y_scores=anomaly_scores)}") 
+# CELL 19
+anomaly_start = 74158
+anomaly_end = 74984
+start = anomaly_start-512
+end = anomaly_end+512
+
+plt.plot(trues[start:end], label="Observed", c='darkblue')
+plt.plot(preds[start:end], label="Predicted", c='red')
+plt.plot(anomaly_scores[start:end], label="Anomaly Score", c='black')
+plt.legend(fontsize=16)
+plt.show()

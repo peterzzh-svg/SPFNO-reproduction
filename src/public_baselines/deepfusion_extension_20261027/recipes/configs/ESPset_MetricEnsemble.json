@@ -1,0 +1,87 @@
+{
+  "common": {
+    "version": "method_reuse_v1_20261026",
+    "datasets": [
+      "ESPset",
+      "ZeMA",
+      "Cranfield",
+      "SKAB"
+    ],
+    "seeds": [
+      11,
+      22,
+      33
+    ],
+    "protocols": [
+      "mixed",
+      "strict"
+    ],
+    "data_protocol": "audited v2 data_lock required; do not run original dataset splitters",
+    "no_sensor_array_or_index_changes": true,
+    "fit_scope": "training only; do not refit feature scaling/selectors on validation, calibration or test",
+    "same_sensor_budget_within_dataset": true,
+    "no_synthetic_fault_examples_in_main": true,
+    "all_models_share_indices_but_not_forced_to_share_author_specific_normalization": true,
+    "no_training_launched": true,
+    "runtime_status": "input arithmetic checked;16 end-to-end model trainers NOT verified",
+    "source_priority": "dataset-specific runnable path for input arithmetic; explicit paper-over-code selection only where recorded; unresolved settings never called exact reproduction"
+  },
+  "dataset": "ESPset",
+  "model_id": "MetricEnsemble",
+  "original": {
+    "input": "6100 spectral bins; helper D.normalize(37.28941975) opaque in missing rpdbcs package",
+    "paper": "balanced batches125=25/class; LeakyReLU.05; RF1000; max300epochs",
+    "repository": "PReLU,RF500,batch100,max100epochs; another script60"
+  },
+  "adopt": {
+    "input": "6100 clean spectral bins, train-q99 log1p common audited view",
+    "sampling": "training-only balanced real-sample batches125; replacement when needed",
+    "embedding": 8,
+    "class_count": 5
+  },
+  "augmentation": {
+    "reuse": "balanced sampling plus metric-loss pairs/triplets; no jitter/warping/SMOTE",
+    "scope": "train only; sampling is not synthetic augmentation"
+  },
+  "source_evidence": [
+    "MetricEnsemble",
+    "MetricPaper"
+  ],
+  "adaptations_and_conflicts": [
+    "opaque normalization replaced explicitly; cannot claim exact paper preprocessing",
+    "choose paper RF/activation/batch settings rather than conflicting code defaults",
+    "old5617/9-device split not reused"
+  ],
+  "model_parameters": {
+    "ensemble_members": 15,
+    "loss_families": [
+      "ProxyAnchor",
+      "GeneralizedLiftedStructure",
+      "Contrastive"
+    ],
+    "members_per_family": 5,
+    "n_estimators": 1000,
+    "max_features_grid": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "learning_rate_grid": [
+      0.0001,
+      0.001
+    ],
+    "epochs_max": 300,
+    "batch_size": 125,
+    "embedding_dim": 8,
+    "activation": "LeakyReLU(.05)"
+  },
+  "required_before_training": [
+    "replace missing custom helper packages",
+    "implement explicit fixed validation and balanced sampler",
+    "patch activation; freeze chosen configuration before test"
+  ],
+  "source_training_code_runtime_verified": false,
+  "input_helpers": "preprocessing.load_recipe_view or iter_recipe_windows"
+}

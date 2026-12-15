@@ -1,0 +1,7 @@
+{
+  "status": "PASS",
+  "batch": 64,
+  "loss": 1.6479274034500122,
+  "peak_cuda_mb": 1852.8271484375,
+  "model_parameters": 371591
+}

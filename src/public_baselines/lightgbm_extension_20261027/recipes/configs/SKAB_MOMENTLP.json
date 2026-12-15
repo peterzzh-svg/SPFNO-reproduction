@@ -1,0 +1,78 @@
+{
+  "common": {
+    "version": "method_reuse_v1_20261026",
+    "datasets": [
+      "ESPset",
+      "ZeMA",
+      "Cranfield",
+      "SKAB"
+    ],
+    "seeds": [
+      11,
+      22,
+      33
+    ],
+    "protocols": [
+      "mixed",
+      "strict"
+    ],
+    "data_protocol": "audited v2 data_lock required; do not run original dataset splitters",
+    "no_sensor_array_or_index_changes": true,
+    "fit_scope": "training only; do not refit feature scaling/selectors on validation, calibration or test",
+    "same_sensor_budget_within_dataset": true,
+    "no_synthetic_fault_examples_in_main": true,
+    "all_models_share_indices_but_not_forced_to_share_author_specific_normalization": true,
+    "no_training_launched": true,
+    "runtime_status": "input arithmetic checked;16 end-to-end model trainers NOT verified",
+    "source_priority": "dataset-specific runnable path for input arithmetic; explicit paper-over-code selection only where recorded; unresolved settings never called exact reproduction"
+  },
+  "dataset": "SKAB",
+  "model_id": "MOMENTLP",
+  "original": {
+    "task": "CHARM comparator uses each SKAB trial, separate training and linear reconstruction probe",
+    "checkpoint_or_encoder": "AutonLab/MOMENT-1-large embedding mode; frozen"
+  },
+  "adopt": {
+    "input": "8 physical channels; shared64 observed points, no interpolation, time_view=observation_index",
+    "normalization": "audited train-only per-channel StandardScaler",
+    "training_source": "fixed7066 clean normal rows;1710 normal calibration rows; no anomaly representation pretraining",
+    "context_policy": "shared64 is OUR adaptation: MOMENT partial-patch60 avoided; other methods also64 for equal context",
+    "padding": "MOMENT left pad to512, valid64 represented by8 complete patches; mask448 padding",
+    "threshold": "primary normal-calibration quantile.999 *4/3 of same scalar endpoint anomaly score; paper alternative.99 kept separate",
+    "evaluation": "endpoint channel-mean absolute reconstruction residual; unique-unambiguous mask; no point adjustment; no official all-window-persistence smoothing"
+  },
+  "augmentation": {
+    "reuse": "none; frozen pretrained encoder and train linear reconstruction head",
+    "masking": "padding input_mask is not data augmentation"
+  },
+  "source_evidence": [
+    "MOMENT",
+    "MOMENTMask",
+    "CHARMComparison"
+  ],
+  "adaptations_and_conflicts": [
+    "global independent normal training differs from trial-prefix paper training",
+    "64-point context is a documented adaptation; supplementary common60 comparison may exclude or modify MOMENT",
+    "calibration threshold and causal endpoint score differ from official window-residual/persistence scoring",
+    "TRep author time vector uses observation indices; real wall-clock Delta-t is not used automatically"
+  ],
+  "model_parameters": {
+    "linear_head_optimizer": "AdamW",
+    "linear_head_learning_rate": 0.001,
+    "linear_head_weight_decay": 0.0,
+    "linear_head_epochs_max": 1000,
+    "context_tensor_length": 512,
+    "patch_length": 8,
+    "valid_observations": 64
+  },
+  "required_before_training": [
+    "verify trained output N,time,8 with no broadcast",
+    "fit no validation/test normalizers",
+    "model integration not yet runtime verified",
+    "download and pin checkpoint revision/hash",
+    "implement frozen embedding+new linear head; do not substitute zero-shot built-in reconstruction",
+    "verify padding mask through actual model"
+  ],
+  "source_training_code_runtime_verified": false,
+  "input_helpers": "preprocessing.load_recipe_view or iter_recipe_windows"
+}

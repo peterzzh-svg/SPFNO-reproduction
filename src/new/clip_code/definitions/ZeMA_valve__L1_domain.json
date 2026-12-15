@@ -1,0 +1,85 @@
+{
+  "dataset": "ZeMA",
+  "target": "valve",
+  "knowledge_tier": "L1_domain",
+  "classes": [
+    {
+      "class_id": 0,
+      "name": "valve state 73",
+      "source_json_name": "Valve 73",
+      "definitions": [
+        {
+          "text": "A hydraulic valve condition close to total failure.",
+          "source_title": "UCI Condition monitoring of hydraulic systems, ID 447; ZeMA authors Zenodo record 1323611; Processes 2019 volume 7 article 589",
+          "source_url": "https://archive.ics.uci.edu/dataset/447/condition+monitoring+of+hydraulic+systems",
+          "source_ids": [
+            "Z1",
+            "Z2",
+            "Z3"
+          ],
+          "verified": true,
+          "verification_scope": "Source IDs and exact user-approved text binding verified; not a claim of independently certified scientific completeness."
+        }
+      ]
+    },
+    {
+      "class_id": 1,
+      "name": "valve state 80",
+      "source_json_name": "Valve 80",
+      "definitions": [
+        {
+          "text": "A hydraulic valve condition with severe lag in switching behavior.",
+          "source_title": "UCI Condition monitoring of hydraulic systems, ID 447; ZeMA authors Zenodo record 1323611; Processes 2019 volume 7 article 589",
+          "source_url": "https://archive.ics.uci.edu/dataset/447/condition+monitoring+of+hydraulic+systems",
+          "source_ids": [
+            "Z1",
+            "Z2",
+            "Z3"
+          ],
+          "verified": true,
+          "verification_scope": "Source IDs and exact user-approved text binding verified; not a claim of independently certified scientific completeness."
+        }
+      ]
+    },
+    {
+      "class_id": 2,
+      "name": "valve state 90",
+      "source_json_name": "Valve 90",
+      "definitions": [
+        {
+          "text": "A hydraulic valve condition with a small lag in switching behavior.",
+          "source_title": "UCI Condition monitoring of hydraulic systems, ID 447; ZeMA authors Zenodo record 1323611; Processes 2019 volume 7 article 589",
+          "source_url": "https://archive.ics.uci.edu/dataset/447/condition+monitoring+of+hydraulic+systems",
+          "source_ids": [
+            "Z1",
+            "Z2",
+            "Z3"
+          ],
+          "verified": true,
+          "verification_scope": "Source IDs and exact user-approved text binding verified; not a claim of independently certified scientific completeness."
+        }
+      ]
+    },
+    {
+      "class_id": 3,
+      "name": "valve state 100",
+      "source_json_name": "Valve 100",
+      "definitions": [
+        {
+          "text": "A hydraulic valve condition with optimal switching behavior.",
+          "source_title": "UCI Condition monitoring of hydraulic systems, ID 447; ZeMA authors Zenodo record 1323611; Processes 2019 volume 7 article 589",
+          "source_url": "https://archive.ics.uci.edu/dataset/447/condition+monitoring+of+hydraulic+systems",
+          "source_ids": [
+            "Z1",
+            "Z2",
+            "Z3"
+          ],
+          "verified": true,
+          "verification_scope": "Source IDs and exact user-approved text binding verified; not a claim of independently certified scientific completeness."
+        }
+      ]
+    }
+  ],
+  "source_json_sha256": "96d00be5cdf5b8164d415a39afdbcd55979c07bd7dd5bba5ca1593aa9e08994a",
+  "policy": "User-approved descriptions unchanged; canonical class-name prefix matches previous experiments."
+}

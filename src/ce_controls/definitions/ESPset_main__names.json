@@ -1,0 +1,32 @@
+{
+  "dataset": "ESPset",
+  "target": "main",
+  "knowledge_tier": "names",
+  "classes": [
+    {
+      "class_id": 0,
+      "name": "Normal",
+      "definitions": []
+    },
+    {
+      "class_id": 1,
+      "name": "Unbalance",
+      "definitions": []
+    },
+    {
+      "class_id": 2,
+      "name": "Faulty sensor",
+      "definitions": []
+    },
+    {
+      "class_id": 3,
+      "name": "Rubbing",
+      "definitions": []
+    },
+    {
+      "class_id": 4,
+      "name": "Misalignment",
+      "definitions": []
+    }
+  ]
+}

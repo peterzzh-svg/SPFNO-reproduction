@@ -1,0 +1,27 @@
+{
+  "dataset": "ZeMA",
+  "target": "valve",
+  "knowledge_tier": "names",
+  "classes": [
+    {
+      "class_id": 0,
+      "name": "valve state 73",
+      "definitions": []
+    },
+    {
+      "class_id": 1,
+      "name": "valve state 80",
+      "definitions": []
+    },
+    {
+      "class_id": 2,
+      "name": "valve state 90",
+      "definitions": []
+    },
+    {
+      "class_id": 3,
+      "name": "valve state 100",
+      "definitions": []
+    }
+  ]
+}

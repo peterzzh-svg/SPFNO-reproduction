@@ -1,0 +1,1363 @@
+{
+
+  "status": "PASS",
+
+  "source_files": [
+
+    {
+
+      "method": "ESPset RF",
+
+      "path": "C:\\Users\\anonymous\\Desktop\\ican\\work\\four_dataset_methods_20261026\\repos\\NINFA-UFES__ESPset\\feature_extractors.py",
+
+      "sha256": "93097923e23581a1a32040c8c84e89ec3b5660ba43007bdc86f7d77bd9fec6d2",
+
+      "anchors": [
+
+        {
+
+          "line": 12,
+
+          "text": "def split_gridsearchparams(params):"
+
+        },
+
+        {
+
+          "line": 19,
+
+          "text": "def _processLossFunctionParams(loss_function):"
+
+        },
+
+        {
+
+          "line": 47,
+
+          "text": "def createConvNet(n_classes, last_layer_size, **feature_extractor_params):"
+
+        },
+
+        {
+
+          "line": 84,
+
+          "text": "def create_MetricLearningNetwork(loss_function='tripletloss', **feature_extractor_params):"
+
+        },
+
+        {
+
+          "line": 123,
+
+          "text": "def _extract_expregfeatures(X, idxbegin=100, idxend=1200):"
+
+        },
+
+        {
+
+          "line": 135,
+
+          "text": "def extract_handcrafted_features(X,"
+
+        },
+
+        {
+
+          "line": 155,
+
+          "text": "new_feats['rms(98,102)'] = (X[:, x1_idx-61:x1_idx+61]**2).sum(axis=1)**0.5"
+
+        }
+
+      ]
+
+    },
+
+    {
+
+      "method": "ESPset Metric",
+
+      "path": "C:\\Users\\anonymous\\Desktop\\ican\\work\\four_dataset_methods_20261026\\repos\\NINFA-UFES__ensemble-metric-learning\\network.py",
+
+      "sha256": "e88db2bdb6c852804680acd27612ef68e5a5f25f7a0c729f91081de7be652ab8",
+
+      "anchors": [
+
+        {
+
+          "line": 5,
+
+          "text": "def __init__(self, input_size=6100, num_outputs=8, num_inputs_channels=1, activation_function=nn.PReLU()):"
+
+        },
+
+        {
+
+          "line": 8,
+
+          "text": "nn.Conv1d(num_inputs_channels, 16, 5), activation_function,  # 6100 -> 6096"
+
+        },
+
+        {
+
+          "line": 11,
+
+          "text": "nn.Conv1d(16, 32, 5), activation_function,  # 1524 -> 1520"
+
+        },
+
+        {
+
+          "line": 14,
+
+          "text": "nn.Conv1d(32, 64, 5), activation_function,  # 380 -> 376"
+
+        },
+
+        {
+
+          "line": 20,
+
+          "text": "n = (input_size - 4)//4"
+
+        },
+
+        {
+
+          "line": 23,
+
+          "text": "self.fc = nn.Sequential(nn.Linear(64 * n, 192),"
+
+        },
+
+        {
+
+          "line": 25,
+
+          "text": "nn.Linear(192, num_outputs)"
+
+        }
+
+      ]
+
+    },
+
+    {
+
+      "method": "ESPset Metric trainer",
+
+      "path": "C:\\Users\\anonymous\\Desktop\\ican\\work\\four_dataset_methods_20261026\\repos\\NINFA-UFES__ensemble-metric-learning\\metric_loss_experiment.py",
+
+      "sha256": "ad6628ae3a520cee538ffa3f62413f01359b6fa2cc2778ce1638fdc489263db9",
+
+      "anchors": [
+
+        {
+
+          "line": 3,
+
+          "text": "from rpdbcs.model_selection.GridSearchCV_norefit import GridSearchCV_norefit"
+
+        },
+
+        {
+
+          "line": 12,
+
+          "text": "from rpdbcs.utils.experiment import do_experiment, createPipeline"
+
+        },
+
+        {
+
+          "line": 15,
+
+          "text": "# from tripletnet.datahandler import BalancedDataLoader"
+
+        },
+
+        {
+
+          "line": 23,
+
+          "text": "from rpdbcs.datahandler.dataset import readDataset"
+
+        },
+
+        {
+
+          "line": 26,
+
+          "text": "from skorch_extra.netbase import NeuralNetTransformer"
+
+        },
+
+        {
+
+          "line": 27,
+
+          "text": "from skorch_extra.callbacks import TensorBoardCallback, LoadEndState"
+
+        },
+
+        {
+
+          "line": 28,
+
+          "text": "from pytorch_balanced_sampler.sampler import BalancedDataLoader"
+
+        },
+
+        {
+
+          "line": 33,
+
+          "text": "RANDOM_STATE = 3"
+
+        },
+
+        {
+
+          "line": 34,
+
+          "text": "np.random.seed(RANDOM_STATE)"
+
+        },
+
+        {
+
+          "line": 35,
+
+          "text": "torch.cuda.manual_seed(RANDOM_STATE)"
+
+        },
+
+        {
+
+          "line": 36,
+
+          "text": "torch.manual_seed(RANDOM_STATE)"
+
+        },
+
+        {
+
+          "line": 48,
+
+          "text": "clf = RandomForestClassifier(500, n_jobs=-1, max_features=8, random_state=RANDOM_STATE)"
+
+        },
+
+        {
+
+          "line": 52,
+
+          "text": "sampler = StratifiedShuffleSplit(n_splits=1, test_size=0.2, random_state=RANDOM_STATE)"
+
+        },
+
+        {
+
+          "line": 101,
+
+          "text": "'iterator_train': BalancedDataLoader, 'iterator_train__num_workers': 0, 'iterator_train__pin_memory': False,"
+
+        },
+
+        {
+
+          "line": 168,
+
+          "text": "'iterator_train': BalancedDataLoader, 'iterator_train__num_workers': 0, 'iterator_train__pin_memory': False, 'iterator_train__random_state': RANDOM_STATE,"
+
+        }
+
+      ]
+
+    },
+
+    {
+
+      "method": "ESPset InceptionTime",
+
+      "path": "C:\\Users\\anonymous\\Desktop\\ican\\work\\four_dataset_methods_20261026\\repos\\hfawaz__InceptionTime\\classifiers\\inception.py",
+
+      "sha256": "f6aa09c31b21fa49ee7e9ae6e9ed156e84344993a52cf904a918e61e7f83a190",
+
+      "anchors": [
+
+        {
+
+          "line": 13,
+
+          "text": "def __init__(self, output_directory, input_shape, nb_classes, verbose=False, build=True, batch_size=64,"
+
+        },
+
+        {
+
+          "line": 29,
+
+          "text": "self.model = self.build_model(input_shape, nb_classes)"
+
+        },
+
+        {
+
+          "line": 74,
+
+          "text": "def build_model(self, input_shape, nb_classes):"
+
+        },
+
+        {
+
+          "line": 90,
+
+          "text": "output_layer = keras.layers.Dense(nb_classes, activation='softmax')(gap_layer)"
+
+        },
+
+        {
+
+          "line": 97,
+
+          "text": "reduce_lr = keras.callbacks.ReduceLROnPlateau(monitor='loss', factor=0.5, patience=50,"
+
+        },
+
+        {
+
+          "line": 102,
+
+          "text": "model_checkpoint = keras.callbacks.ModelCheckpoint(filepath=file_path, monitor='loss',"
+
+        },
+
+        {
+
+          "line": 125,
+
+          "text": "verbose=self.verbose, validation_data=(x_val, y_val), callbacks=self.callbacks)"
+
+        }
+
+      ]
+
+    },
+
+    {
+
+      "method": "HYDRA two datasets",
+
+      "path": "C:\\Users\\anonymous\\Desktop\\ican\\work\\four_dataset_methods_20261026\\repos\\angus924__hydra\\code\\hydra.py",
+
+      "sha256": "56de99eb1723567ee0a2b3763513ecb4a645d8b1732116c50a07af2b2e3a2d4f",
+
+      "anchors": [
+
+        {
+
+          "line": 11,
+
+          "text": "def __init__(self, input_length, k = 8, g = 64, seed = None):"
+
+        },
+
+        {
+
+          "line": 31,
+
+          "text": "self.W = torch.randn(self.num_dilations, self.divisor, self.k * self.h, 1, 9)"
+
+        },
+
+        {
+
+          "line": 32,
+
+          "text": "self.W = self.W - self.W.mean(-1, keepdims = True)"
+
+        },
+
+        {
+
+          "line": 33,
+
+          "text": "self.W = self.W / self.W.abs().sum(-1, keepdims = True)"
+
+        },
+
+        {
+
+          "line": 63,
+
+          "text": "_Z = F.conv1d(X if diff_index == 0 else diff_X, self.W[dilation_index, diff_index], dilation = d, padding = p) \\"
+
+        },
+
+        {
+
+          "line": 82,
+
+          "text": "class SparseScaler():"
+
+        },
+
+        {
+
+          "line": 84,
+
+          "text": "def __init__(self, mask = True, exponent = 4):"
+
+        }
+
+      ]
+
+    },
+
+    {
+
+      "method": "MR two datasets",
+
+      "path": "C:\\Users\\anonymous\\Desktop\\ican\\work\\four_dataset_methods_20261026\\repos\\ChangWeiTan__MultiRocket\\multirocket\\multirocket.py",
+
+      "sha256": "71d1e61bf59a6a7ff21c76b36d73e88dbf4e6307f1cea547cb342373687a7786",
+
+      "anchors": [
+
+        {
+
+          "line": 10,
+
+          "text": "from sklearn.linear_model import RidgeClassifierCV"
+
+        },
+
+        {
+
+          "line": 12,
+
+          "text": "from sklearn.preprocessing import StandardScaler"
+
+        },
+
+        {
+
+          "line": 126,
+
+          "text": "def fit(X, num_features=10_000, max_dilations_per_kernel=32):"
+
+        },
+
+        {
+
+          "line": 459,
+
+          "text": "def fit(self, x_train, y_train, predict_on_train=True):"
+
+        },
+
+        {
+
+          "line": 504,
+
+          "text": "StandardScaler(),"
+
+        },
+
+        {
+
+          "line": 505,
+
+          "text": "RidgeClassifierCV("
+
+        },
+
+        {
+
+          "line": 507,
+
+          "text": "normalize=False"
+
+        }
+
+      ]
+
+    },
+
+    {
+
+      "method": "ZeMA GCAEC",
+
+      "path": "C:\\Users\\anonymous\\Desktop\\ican\\work\\method_reuse_settings_20261026\\notebook_sources\\GCAEC_zema_pump_class.py.txt",
+
+      "sha256": "d1a90e992fa1f915fab628fb845b000985380d65b7bd27dc90068f481273e3f1",
+
+      "anchors": [
+
+        {
+
+          "line": 143,
+
+          "text": "def get_shape():"
+
+        },
+
+        {
+
+          "line": 153,
+
+          "text": "get_shape())"
+
+        },
+
+        {
+
+          "line": 162,
+
+          "text": "get_shape())"
+
+        },
+
+        {
+
+          "line": 165,
+
+          "text": "embedding_size = 2"
+
+        },
+
+        {
+
+          "line": 177,
+
+          "text": "input_timesteps, input_channels = preceding_layer.get_shape().as_list()[1:]"
+
+        },
+
+        {
+
+          "line": 183,
+
+          "text": "gated_act = kl.Multiply()([tfa.layers.InstanceNormalization()(kl.PReLU()(act)), gate])"
+
+        },
+
+        {
+
+          "line": 204,
+
+          "text": "d, g8 = conv_block(output_timesteps=X_train_records.shape[1], output_channels=X_train_records.shape[2], name='decoder_output')(d)"
+
+        },
+
+        {
+
+          "line": 206,
+
+          "text": "decoder_output = d"
+
+        },
+
+        {
+
+          "line": 210,
+
+          "text": "softmax_output = kl.Dense(5, activation='softmax', name='softmax_layer')(embedding_output)"
+
+        },
+
+        {
+
+          "line": 213,
+
+          "text": "autoencoder_model = k.Model(inputs=inputs, outputs=[decoder_output, softmax_output, label_output], name='autoencoder')"
+
+        },
+
+        {
+
+          "line": 264,
+
+          "text": "train_loss, train_ae_loss, train_classifier_loss, train_classifier_acc = train_results['loss'], train_results['decoder_output_loss'], train_results['softmax_layer_loss'], train_results['softmax_layer_sparse_categorical_accuracy']"
+
+        },
+
+        {
+
+          "line": 267,
+
+          "text": "test_loss, test_ae_loss, test_classifier_loss, test_classifier_acc = test_results['loss'], test_results['decoder_output_loss'], test_results['softmax_layer_loss'], test_results['softmax_layer_sparse_categorical_accuracy']"
+
+        },
+
+        {
+
+          "line": 387,
+
+          "text": "loss={'decoder_output':losses.MSE,"
+
+        },
+
+        {
+
+          "line": 389,
+
+          "text": "loss_weights={'decoder_output':1.0, 'softmax_layer':1.0, 'label_layer':0.0},"
+
+        }
+
+      ]
+
+    },
+
+    {
+
+      "method": "ZeMA CNN",
+
+      "path": "C:\\Users\\anonymous\\Desktop\\ican\\work\\method_reuse_settings_20261026\\notebook_sources\\CNN_zema_pump_class.py.txt",
+
+      "sha256": "4cde1c875961035587c3a9990d9535cd563b4c198c18ab86585fa9f976395573",
+
+      "anchors": [
+
+        {
+
+          "line": 140,
+
+          "text": "def get_shape():"
+
+        },
+
+        {
+
+          "line": 150,
+
+          "text": "get_shape())"
+
+        },
+
+        {
+
+          "line": 159,
+
+          "text": "get_shape())"
+
+        },
+
+        {
+
+          "line": 161,
+
+          "text": "input_shape = X_train_records.shape[1:]"
+
+        },
+
+        {
+
+          "line": 165,
+
+          "text": "input_shape = preceding_layer.get_shape().as_list()[1:]"
+
+        },
+
+        {
+
+          "line": 167,
+
+          "text": "inputs = k.Input(shape=input_shape)"
+
+        },
+
+        {
+
+          "line": 169,
+
+          "text": "conv = kl.Conv2D(filters=filters, kernel_size=(1, window_size), strides=(1, stride), activation='linear', padding='same')(inputs)"
+
+        },
+
+        {
+
+          "line": 178,
+
+          "text": "inputs = k.Input(shape=input_shape)"
+
+        },
+
+        {
+
+          "line": 186,
+
+          "text": "fc = kl.Dense(512, activation='relu')(fc)"
+
+        },
+
+        {
+
+          "line": 187,
+
+          "text": "fc = kl.Dense(3, activation='relu')(fc)"
+
+        },
+
+        {
+
+          "line": 188,
+
+          "text": "softmax_output = kl.Dense(3, activation='softmax', name='softmax_layer')(fc)"
+
+        }
+
+      ]
+
+    },
+
+    {
+
+      "method": "Cranfield baselines",
+
+      "path": "C:\\Users\\anonymous\\Desktop\\ican\\work\\four_dataset_methods_20261026\\repos\\BlueAsuka__RAVEN\\baseline.py",
+
+      "sha256": "dbf593fcd9fdc34389818365cf7f37e3db3270bf9d9e0f41599f34d1ef2012b1",
+
+      "anchors": [
+
+        {
+
+          "line": 29,
+
+          "text": "STATES = ['normal',"
+
+        },
+
+        {
+
+          "line": 52,
+
+          "text": "learner = ts_learner(dls, model_type, metrics=accuracy, verbose=False)"
+
+        },
+
+        {
+
+          "line": 53,
+
+          "text": "learner.fit_one_cycle(cfg[\"EPOCHS\"])"
+
+        },
+
+        {
+
+          "line": 107,
+
+          "text": "filenames = [os.listdir(os.path.join(INSTANCES_DIR, load, state)) for state in STATES]"
+
+        },
+
+        {
+
+          "line": 111,
+
+          "text": "test_filenames = [os.listdir(os.path.join(INFERENCE_DIR, load, state)) for state in STATES]"
+
+        },
+
+        {
+
+          "line": 119,
+
+          "text": "X, y, splits = combine_split_data([X], [y])"
+
+        },
+
+        {
+
+          "line": 120,
+
+          "text": "X_t, y_t, splits_t = combine_split_data([X_t], [y_t])"
+
+        }
+
+      ]
+
+    },
+
+    {
+
+      "method": "Cranfield RAVEN",
+
+      "path": "C:\\Users\\anonymous\\Desktop\\ican\\work\\four_dataset_methods_20261026\\repos\\BlueAsuka__RAVEN\\raven.py",
+
+      "sha256": "be23e219c6491a0b8b35505f949a4ff8d4663a8c57deb747db78b93269b85254",
+
+      "anchors": [
+
+        {
+
+          "line": 12,
+
+          "text": "from sklearn.discriminant_analysis import LinearDiscriminantAnalysis as LDA"
+
+        },
+
+        {
+
+          "line": 24,
+
+          "text": "random_scales = np.random.uniform(lower_bound, upper_bound, n_kernels)"
+
+        },
+
+        {
+
+          "line": 26,
+
+          "text": "def minmax_scale(X):"
+
+        },
+
+        {
+
+          "line": 30,
+
+          "text": "def raven(sample, random_scales, wavelet):"
+
+        },
+
+        {
+
+          "line": 31,
+
+          "text": "coefficients, _ = pywt.cwt(sample, random_scales, wavelet, method='conv')"
+
+        },
+
+        {
+
+          "line": 35,
+
+          "text": "def raven_parallel(X, random_scales, wavelet, max_workers=8):"
+
+        },
+
+        {
+
+          "line": 38,
+
+          "text": "futures = [executor.submit(raven, X[i], random_scales, wavelet) for i in range(len(X))]"
+
+        },
+
+        {
+
+          "line": 46,
+
+          "text": "STATES = ['normal',"
+
+        },
+
+        {
+
+          "line": 53,
+
+          "text": "filenames = [os.listdir(os.path.join(INSTANCES_DIR, load, state)) for state in STATES]"
+
+        },
+
+        {
+
+          "line": 55,
+
+          "text": "filenames_t = [os.listdir(os.path.join(INFERENCE_DIR, load, state)) for state in STATES]"
+
+        },
+
+        {
+
+          "line": 64,
+
+          "text": "minmax_X = minmax_scale(X)"
+
+        },
+
+        {
+
+          "line": 66,
+
+          "text": "minmax_X_t = minmax_scale(X_t)"
+
+        },
+
+        {
+
+          "line": 69,
+
+          "text": "raven_results = np.array(raven_parallel(minmax_X, random_scales, wavelet))"
+
+        },
+
+        {
+
+          "line": 71,
+
+          "text": "raven_results_t = np.array(raven_parallel(minmax_X_t, random_scales, wavelet))"
+
+        },
+
+        {
+
+          "line": 74,
+
+          "text": "lda = LDA()"
+
+        },
+
+        {
+
+          "line": 80,
+
+          "text": "print(f'Raven + LDA: {lda.score(raven_results_t, y_t)}')"
+
+        }
+
+      ]
+
+    },
+
+    {
+
+      "method": "SKAB MOMENT",
+
+      "path": "C:\\Users\\anonymous\\Desktop\\ican\\work\\four_dataset_methods_20261026\\repos\\moment-timeseries-foundation-model__moment\\momentfm\\models\\moment.py",
+
+      "sha256": "70510f443376c9e15bc41326cf7ed3374b1f9e43d9cda2ac448e6004c0943820",
+
+      "anchors": [
+
+        {
+
+          "line": 229,
+
+          "text": "def embed("
+
+        },
+
+        {
+
+          "line": 234,
+
+          "text": "reduction: str = \"mean\","
+
+        },
+
+        {
+
+          "line": 278,
+
+          "text": "enc_out = enc_out.mean(dim=1, keepdim=False)  # Mean across channels"
+
+        },
+
+        {
+
+          "line": 287,
+
+          "text": "elif reduction == \"none\":"
+
+        },
+
+        {
+
+          "line": 337,
+
+          "text": "dec_out = self.normalizer(x=dec_out, mode=\"denorm\")"
+
+        },
+
+        {
+
+          "line": 406,
+
+          "text": "dec_out = self.normalizer(x=dec_out, mode=\"denorm\")"
+
+        },
+
+        {
+
+          "line": 458,
+
+          "text": "dec_out = self.normalizer(x=dec_out, mode=\"denorm\")"
+
+        },
+
+        {
+
+          "line": 506,
+
+          "text": "dec_out = self.normalizer(x=dec_out, mode=\"denorm\")"
+
+        },
+
+        {
+
+          "line": 555,
+
+          "text": "enc_out = enc_out.mean(dim=1, keepdim=False)"
+
+        }
+
+      ]
+
+    },
+
+    {
+
+      "method": "SKAB TS2Vec",
+
+      "path": "C:\\Users\\anonymous\\Desktop\\ican\\work\\four_dataset_methods_20261026\\repos\\zhihanyue__ts2vec\\ts2vec.py",
+
+      "sha256": "2704502598dde115b55559bff8b56563a94eed5cdae4087ec8941a2a077f9972",
+
+      "anchors": [
+
+        {
+
+          "line": 162,
+
+          "text": "def _eval_with_pooling(self, x, mask=None, slicing=None, encoding_window=None):"
+
+        },
+
+        {
+
+          "line": 206,
+
+          "text": "def encode(self, data, mask=None, encoding_window=None, causal=False, sliding_length=None, sliding_padding=0, batch_size=None):"
+
+        },
+
+        {
+
+          "line": 227,
+
+          "text": "org_training = self.net.training"
+
+        },
+
+        {
+
+          "line": 228,
+
+          "text": "self.net.eval()"
+
+        },
+
+        {
+
+          "line": 300,
+
+          "text": "self.net.train(org_training)"
+
+        }
+
+      ]
+
+    },
+
+    {
+
+      "method": "SKAB TRep",
+
+      "path": "C:\\Users\\anonymous\\Desktop\\ican\\work\\four_dataset_methods_20261026\\repos\\let-it-care__t-rep\\trep.py",
+
+      "sha256": "017fc449151830004530d346874a46aa259b84d11d1e47601aedfbcf22f4bea4",
+
+      "anchors": [
+
+        {
+
+          "line": 21,
+
+          "text": "time_embedding=None,"
+
+        },
+
+        {
+
+          "line": 154,
+
+          "text": "time_vec = torch.arange("
+
+        },
+
+        {
+
+          "line": 303,
+
+          "text": "def encode("
+
+        },
+
+        {
+
+          "line": 313,
+
+          "text": "return_time_embeddings=False,"
+
+        },
+
+        {
+
+          "line": 355,
+
+          "text": "full_time_vec = torch.arange("
+
+        },
+
+        {
+
+          "line": 465,
+
+          "text": "return output.numpy(), output_time_embeddings"
+
+        },
+
+        {
+
+          "line": 467,
+
+          "text": "return output.numpy()"
+
+        }
+
+      ]
+
+    },
+
+    {
+
+      "method": "SKAB ConvAE",
+
+      "path": "C:\\Users\\anonymous\\Desktop\\ican\\work\\four_dataset_methods_20261026\\repos\\SKAB_official\\core\\Conv_AE.py",
+
+      "sha256": "cf453f7482c8c5169cfc2e0c77ddd44d7548817490261e1cd79fad8946f7a8b4",
+
+      "anchors": [
+
+        {
+
+          "line": 29,
+
+          "text": "self._Random(0)"
+
+        },
+
+        {
+
+          "line": 51,
+
+          "text": "Input(shape=(self.shape[1], self.shape[2])),"
+
+        },
+
+        {
+
+          "line": 82,
+
+          "text": "Conv1DTranspose(filters=1, kernel_size=7, padding=\"same\"),"
+
+        },
+
+        {
+
+          "line": 99,
+
+          "text": "self.shape = data.shape"
+
+        },
+
+        {
+
+          "line": 107,
+
+          "text": "validation_split=0.1,"
+
+        }
+
+      ]
+
+    },
+
+    {
+
+      "method": "ZeMA RF",
+
+      "path": "C:\\Users\\anonymous\\Desktop\\ican\\work\\four_dataset_methods_20261026\\repos\\PEECOM_zenodo_22094342\\extracted\\scripts\\scripts\\run_lobo_experiment.py",
+
+      "sha256": "0ccbe82ab08280403957d1e1e093077dbe15a77f26e1fd25c1579f04c90ea0bc",
+
+      "anchors": [
+
+        {
+
+          "line": 48,
+
+          "text": "from sklearn.ensemble import RandomForestClassifier"
+
+        },
+
+        {
+
+          "line": 49,
+
+          "text": "from sklearn.preprocessing import StandardScaler"
+
+        },
+
+        {
+
+          "line": 50,
+
+          "text": "from sklearn.feature_selection import SelectKBest, f_classif"
+
+        },
+
+        {
+
+          "line": 94,
+
+          "text": "RF_PARAMS = dict(n_estimators=200, max_depth=None, min_samples_split=2,"
+
+        },
+
+        {
+
+          "line": 96,
+
+          "text": "K_FEATURES = 50   # SelectKBest top-k; set to None to skip feature selection"
+
+        },
+
+        {
+
+          "line": 149,
+
+          "text": "scaler = StandardScaler()"
+
+        },
+
+        {
+
+          "line": 192,
+
+          "text": "scaler = StandardScaler()"
+
+        },
+
+        {
+
+          "line": 212,
+
+          "text": "selector = SelectKBest(f_classif, k=K_FEATURES)"
+
+        },
+
+        {
+
+          "line": 222,
+
+          "text": "clf = RandomForestClassifier(**RF_PARAMS)"
+
+        },
+
+        {
+
+          "line": 266,
+
+          "text": "scaler = StandardScaler()"
+
+        },
+
+        {
+
+          "line": 269,
+
+          "text": "clf = RandomForestClassifier(n_estimators=200, random_state=42, n_jobs=-1)"
+
+        },
+
+        {
+
+          "line": 577,
+
+          "text": "help=\"Random seed for RandomForest (default: 42)\")"
+
+        }
+
+      ]
+
+    },
+
+    {
+
+      "method": "ZeMA CatBoost",
+
+      "path": "C:\\Users\\anonymous\\Desktop\\ican\\work\\four_dataset_methods_20261026\\repos\\PEECOM_zenodo_22094342\\extracted\\Model_Configurations\\Model_Configurations\\catboost_manifest.json",
+
+      "sha256": "62fd7ec383a348fa5130a4f40eaf2528d662d4f57aad838eac8f159f72f5c88b",
+
+      "anchors": [
+
+        {
+
+          "line": 6,
+
+          "text": "\"iterations\": 300,"
+
+        },
+
+        {
+
+          "line": 7,
+
+          "text": "\"learning_rate\": 0.05,"
+
+        },
+
+        {
+
+          "line": 8,
+
+          "text": "\"depth\": 6,"
+
+        },
+
+        {
+
+          "line": 10,
+
+          "text": "\"random_seed\": 42,"
+
+        }
+
+      ]
+
+    }
+
+  ],
+
+  "protocol_files_checked": 86,
+
+  "protocol_lock_sha256": "2b9a9bb5e190902b08379b7b26c0b1265399d4de6782ae3cc947d43cddc7a7e4",
+
+  "cranfield_normal_class": 4,
+
+  "new_training_launched": false,
+
+  "previous_source_evidence": "C:\\Users\\anonymous\\Desktop\\ican\\work\\method_reuse_settings_20261026\\SOURCE_EVIDENCE.json"
+
+}
