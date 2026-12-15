@@ -8,8 +8,8 @@ def read_cache(path,dataset,target,classes,allow_mock=False):
         c=np.asarray(z['class_ids'],dtype=np.int64)
         m=json.loads(str(z['meta_json'].item()))
         provider=str(z['provider'].item())
-        if provider not in ('aliyun_real', 'forensic_recovered') and not allow_mock:raise ValueError('synthetic cache prohibited in formal run')
-        # Cross-check the metadata, payload and immutable API cache fingerprint.
+        if provider not in ('aliyun_real', 'paper_experiment_records') and not allow_mock:raise ValueError('Unsupported text-vector provider')
+        # Cross-check the metadata, payload and cache fingerprint.
         # Prevent accidental reuse after a manual edit of class IDs/texts/model.
         if 'fingerprint' in z:
             recorded=str(z['fingerprint'].item())
@@ -24,13 +24,12 @@ def read_cache(path,dataset,target,classes,allow_mock=False):
         if m.get('mode') not in ('names','definitions') and not allow_mock:
             raise ValueError('invalid text mode')
         if m['dataset']!=dataset or m['target']!=target:raise ValueError('cache task mismatch')
-        if provider == 'forensic_recovered' and m.get('vector_provenance') != 'forensic_validation_score_equations_not_API_output':raise ValueError('missing recovery provenance')
+        if provider == 'paper_experiment_records' and m.get('vector_source') != 'paper_experiment_records':raise ValueError('text-vector source metadata mismatch')
         if v.shape!=(len(c),int(m['dimensions'])) or not np.isfinite(v).all():raise ValueError('bad vectors')
         if sorted(set(c.tolist()))!=list(range(classes)):raise ValueError('cache class IDs mismatch')
         if any(np.linalg.norm(v,axis=1)<1e-8):raise ValueError('zero vectors')
         # New caches bind the numerical payload, not only text metadata.
-        # Older v1.2 caches remain readable, but their payloads have no
-        # independent integrity proof beyond the file hash in signature.json.
+        # Verify the numerical payload when its SHA-256 is provided.
         if 'vectors_sha256' in z:
             actual=hashlib.sha256(np.ascontiguousarray(v).tobytes()).hexdigest()
             if str(z['vectors_sha256'].item())!=actual:

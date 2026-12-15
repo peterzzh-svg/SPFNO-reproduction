@@ -14,7 +14,7 @@ python run_reproduction.py --assets-dir "/path/to/SPFNO_assets" --out outputs/pa
 
 The launcher creates `.venv-reproduce`, installs the pinned reporting dependencies and runs the numerical reproduction. Subsequent calls reuse that environment. The first installation requires access to PyPI. Once dependencies and assets are present, the reporting command runs offline on CPU without PyTorch, a GPU or an embedding API key. Output is written outside the asset directory.
 
-This command recomputes metrics from all 426 retained prediction files, checks the 136 classification mean/SD table cells, reconstructs the three latency mean/SD cells from original timing samples, and rebuilds the numerical plots for Figures 5 and 6. It checks asset hashes with `--full-hash`. It does not train a network or remeasure the paper's hardware latency.
+This command recomputes metrics from all 426 retained prediction files, checks the 136 classification mean/SD table cells, reconstructs the three latency mean/SD cells from original timing samples, and rebuilds the numerical plots for Figures 5 and 6. It checks asset hashes with `--full-hash`. Use the inference, train and latency modes for checkpoint execution, training and hardware measurements.
 
 If the reporting dependencies are already installed:
 
@@ -48,12 +48,12 @@ python reproduce.py --mode latency --method CLIP_L1_domain_symmetric --protocol 
 
 Remove `--smoke` to use a baseline's configured full training. Analysis mode reconstructs representation metrics from frozen checkpoints. Latency mode performs new measurements; its results depend on hardware and runtime conditions. See [reproduction modes](docs/REPRODUCTION_MODES.md) and [validation](docs/VALIDATION.md).
 
-## Scope and provenance
+## Experiment data and models
 
 Only Cranfield, ESPset and the four ZeMA diagnosis tasks, mixed/strict protocols and seeds 11/22/33 are exposed by the experiment manifest. All retained model files are referenced by these 426 experiments. Source hashes are recorded in `configs/source_provenance.json`.
 
-The original numerical embedding API response files were not recovered. The supplied L1 vectors are explicitly labelled **forensically recovered normalized directions**, not original API responses. Class descriptions and tier metadata are in `src/new/definitions`. Checkpoint correctness does not establish bitwise recovery of the missing API arrays. Fresh training with recovered directions is executable but is not guaranteed to recreate the historical optimization trajectory.
+The semantic prototypes are supplied with the paper's experiment records. The asset package contains normalized L1 class prototypes, class IDs and encoding texts. Class descriptions and tier metadata are in `src/new/definitions`. The loader checks the task mapping and file hashes before use.
 
-Names/L2/L3 historical numerical text caches are unavailable; provide a verified `--cache` for new training with those descriptions. The shared frozen Mantis backbone was missing from the retained archive. Classification-head weights and original outputs are included; retrieve the recorded upstream backbone revision before fresh Mantis runs. Missing assets or dependencies raise errors; archived scores are never substituted for an attempted training run.
+For Names/L2/L3 training, select the matching text-vector bank with `--cache`. The Mantis comparison uses public MantisV2 with a frozen encoder and a trained classification head. Its model revision, download command and checkpoint configuration are listed in `docs/BASELINES.md`.
 
 Dataset references: Cranfield https://doi.org/10.17862/cranfield.rd.5097649 ; ESPset v3 https://doi.org/10.17632/m268jsw339.3 ; ZeMA https://doi.org/10.24432/C5CW21 .

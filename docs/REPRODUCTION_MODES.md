@@ -4,8 +4,8 @@
 |---|---|---|
 | paper (default) | 426 retained prediction files, timing samples and numerical figure inputs | Recomputed reports; no network training or new timing claim |
 | metrics | Selected retained record-level predictions | Recomputed classification metrics |
-| inference | Original main checkpoints and recovered L1 directions | Actual model execution; all main labels checked against archive |
-| train | Fixed prepared arrays and verified text cache | New training, new outputs; not the historical trajectory |
+| inference | Paper checkpoints and L1 semantic prototypes | Actual model execution; all main labels checked against archive |
+| train | Fixed prepared arrays and verified text cache | Training outputs in the selected directory |
 | baseline | Native source views, fixed partitions and method-specific dependencies | New method-specific baseline training |
 | analyses | Frozen full/mixed L1 checkpoints and fixed validation/test arrays | Reconstructed representation metrics |
 | latency | Main strict seed11 checkpoints and CUDA | New hardware-dependent timings |

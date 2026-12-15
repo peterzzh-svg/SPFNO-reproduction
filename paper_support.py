@@ -9,7 +9,7 @@ def write(p,d):
     p=Path(p);p.parent.mkdir(parents=True,exist_ok=True);p.write_text(json.dumps(d,ensure_ascii=False,indent=2),encoding='utf-8')
 
 def deployment_archive(assets,out):
-    report=read(assets/'deployment/results_recovered_full.json');rows=[]
+    report=read(assets/'deployment/recorded_timings.json');rows=[]
     for case in report['cases']:
         one=next(m for m in case['measurements'] if m['batch_records']==1)
         batch=next(m for m in case['measurements'] if m['batch_records']==32)

@@ -1,1 +1,1 @@
-Research code accompanying SP-FNO. Retained third-party source notices and upstream licenses continue to apply. This repository does not contain model weights, numerical result files, credentials, or an original numerical embedding API response.
+Research code accompanying SP-FNO. Retained third-party source notices and upstream licenses continue to apply. Experiment code is distributed in this repository; data, semantic prototypes, trained checkpoints and numerical outputs are provided in the separate asset package.

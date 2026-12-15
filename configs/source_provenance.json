@@ -12,7 +12,7 @@
   {
     "file": "src/new/ce_code/fno_semantic/cache_io.py",
     "archived_sha256": "f6a6c56fbeaf3fd1f370cdb37674b7de46c8e5de33642721b670b4a211a30e7f",
-    "portable_sha256": "acd1cdcb313f65ca5921573ec78344b9f73b72c8c7ac44f84d2b5002df371c75"
+    "portable_sha256": "b609e8f81f720158598a9e6641dda64c0c0c413d3cd9661663e776c841c46633"
   },
   {
     "file": "src/new/ce_code/fno_semantic/original_fno.py",
@@ -62,7 +62,7 @@
   {
     "file": "src/new/clip_code/fno_semantic/cache_io.py",
     "archived_sha256": "46b3b932fec81ecc478b6c91b00e63582eaab61d5355fe2462a13d93cd2995f2",
-    "portable_sha256": "27592b35055f68855a52adf63ecfcb43f5951f896bbe8dc3ac82617c562330d8"
+    "portable_sha256": "acbb1acb9412038dfd22a88a2940572b2f6cd40b93c556bfb353d2534f840039"
   },
   {
     "file": "src/new/clip_code/fno_semantic/original_fno.py",

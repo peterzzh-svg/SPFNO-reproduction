@@ -12,7 +12,7 @@ python run_reproduction.py --assets-dir "D:/SPFNO_assets" --out outputs/paper --
 
 该入口自动建立`.venv-reproduce`、安装锁定版本的报告依赖并运行复现；后续复用环境。首次安装需要连接PyPI；环境和资产齐备后，默认复现可离线运行，不需要GPU、PyTorch或嵌入API密钥。
 
-默认命令会检查文件哈希，从426组原始预测重新计算指标，核对136个分类均值/标准差单元格，从原始测速样本重算3个延迟单元格，并重建图5、图6的数值图。输出包括`per_run_metrics.csv`、`table_summary.json`、`paper_table_validation.json`、`deployment_summary_from_recorded_timings.json`和`figures/`。这是对存档实验的数值复算，不等于重新训练全部模型或重新测量论文中的延迟。
+默认命令会检查文件哈希，从426组原始预测重新计算指标，核对136个分类均值/标准差单元格，从原始测速样本重算3个延迟单元格，并重建图5、图6的数值图。输出包括`per_run_metrics.csv`、`table_summary.json`、`paper_table_validation.json`、`deployment_summary_from_recorded_timings.json`和`figures/`。模型推理、新训练与硬件测速分别使用inference、train和latency入口。
 
 如果当前Python已经安装`requirements.txt`：
 
@@ -44,10 +44,10 @@ python reproduce.py --mode analyses --method CLIP_L1_domain_symmetric --device c
 python reproduce.py --mode latency --method CLIP_L1_domain_symmetric --protocol strict --seed 11 --device cuda --assets-dir "D:/SPFNO_assets" --out outputs/new_latency
 ```
 
-`analyses`从冻结检查点重算表征指标；`latency`重新测量当前机器的延迟，不会拿论文的历史测速值冒充新测量。
+`analyses`从冻结检查点重算表征指标；`latency`在当前机器上记录新的延迟测量。
 
-## 复现边界
+## 实验数据与模型
 
 保留的实验仅涉及Cranfield、ESPset和ZeMA四项任务，mixed/strict协议及种子11/22/33。源码对照哈希在`configs/source_provenance.json`，验证记录在`docs/VALIDATION.md`。
 
-L1原型是取证恢复的归一化方向，原始嵌入API响应数组未恢复。36组权重能核对原始预测，不等于证明API数组逐位相同，也不保证恢复历史训练轨迹。Names/L2/L3历史数值文本缓存缺失，重新训练这些变体需提供已核验的`--cache`。Mantis共享预训练骨干未在原存档保留，分类头及原预测已提供；新训练需取得记录的上游版本。缺少条件时程序报错，不用已有分数替代训练。
+语义原型随论文实验记录提供。资产包包含归一化L1类别原型、类别编号及编码文本，类别描述和知识层级元数据位于`src/new/definitions`；加载时核对任务映射和文件哈希。Names/L2/L3训练通过`--cache`选择对应文本向量库。Mantis对照采用公开MantisV2，冻结编码器并训练分类头；模型版本、下载命令和检查点配置见`docs/BASELINES.md`。

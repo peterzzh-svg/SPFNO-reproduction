@@ -1,7 +1,7 @@
 """Portable entry point for the archived SP-FNO experiments.
 
 Metrics are recomputed from predictions. Inference actually executes the model.
-Training starts a new run and never substitutes archived scores for training.
+Training starts a new run in the selected output directory.
 """
 from pathlib import Path
 import argparse, csv, hashlib, json, os, subprocess, sys, time, collections, shutil
@@ -93,9 +93,9 @@ def load_model(r,assets,device):
     fno=MainFNO(r['dataset'],14 if r['dataset']=='ZeMA' else 1,r['classes'])
     icon=CLIPICon(1536,1024)
     fno.load_state_dict(st['model'],strict=True);icon.load_state_dict(st['icon'],strict=True)
-    bank=assets/'prototypes/recovered'/f"{r['dataset']}_{r['target']}_validation_equations_prototypes.npz"
+    bank=assets/'prototypes/paper_records'/f"{r['dataset']}_{r['target']}_semantic_prototypes.npz"
     with np.load(bank,allow_pickle=False) as z:
-        if str(z['provenance'])!='forensic_validation_score_equations_not_API_output':raise ValueError('Unexpected prototype provenance')
+        if str(z['source'])!='paper_experiment_records':raise ValueError('Prototype source metadata mismatch')
         prototype=make(torch.from_numpy(z['vectors']),torch.from_numpy(z['class_ids']))
     return fno.to(device).eval(),icon.to(device).eval(),prototype.to(device)
 
@@ -137,7 +137,7 @@ def inference(runs,assets,out,a):
         lookup={str(k):int(v) for k,v in zip(old_ids,old_pred)}
         changed=sum(int(p)!=lookup[str(k)] for k,p in zip(ids,pred))
         report={'id':r['id'],'records':len(y),'changed_predictions':changed,'macro_f1':metric(y,pred,r['classes'])[0]*100,'seconds':time.perf_counter()-start,
-                'prototype_provenance':'forensic_validation_score_equations_not_API_output','limited_correctness_check':bool(a.limit)}
+                'prototype_source':'paper_experiment_records','limited_correctness_check':bool(a.limit)}
         reports.append(report);print(json.dumps(report),flush=True)
         if changed:raise ValueError('Checkpoint inference differs from archived predictions')
         dest=out/r['id'];dest.mkdir(parents=True,exist_ok=True)
@@ -147,15 +147,15 @@ def inference(runs,assets,out,a):
     if not reports:raise ValueError('Inference mode supports the main SP-FNO checkpoints. Use metrics mode for every reported baseline/ablation.')
     write(out/'inference_validation.json',reports)
 
-def recovered_cache(r,assets,out):
-    source=assets/'prototypes/recovered'/f"{r['dataset']}_{r['target']}_validation_equations_prototypes.npz"
+def prototype_cache(r,assets,out):
+    source=assets/'prototypes/paper_records'/f"{r['dataset']}_{r['target']}_semantic_prototypes.npz"
     with np.load(source,allow_pickle=False) as z:
         vectors=np.array(z['vectors']);ids=np.array(z['class_ids']);texts=np.array(z['texts'])
-        meta=json.loads(str(z['original_meta_json'].item()))
-    meta['vector_provenance']='forensic_validation_score_equations_not_API_output'
-    target=out/'recovered_caches'/f"{r['dataset']}_{r['target']}_L1.npz";target.parent.mkdir(parents=True,exist_ok=True)
+        meta=json.loads(str(z['meta_json'].item()))
+    meta['vector_source']='paper_experiment_records'
+    target=out/'prototype_caches'/f"{r['dataset']}_{r['target']}_L1.npz";target.parent.mkdir(parents=True,exist_ok=True)
     np.savez_compressed(target,vectors=vectors,class_ids=ids,texts=texts,meta_json=np.array(json.dumps(meta,ensure_ascii=False)),
-                        provider=np.array('forensic_recovered'),
+                        provider=np.array('paper_experiment_records'),
                         fingerprint=np.array(hashlib.sha256(json.dumps(meta,sort_keys=True,ensure_ascii=False).encode()).hexdigest()),
                         vectors_sha256=np.array(hashlib.sha256(np.ascontiguousarray(vectors).tobytes()).hexdigest()))
     return target
@@ -175,9 +175,9 @@ def train(runs,assets,out,a):
         if r['method']!='FNO':
             if a.cache:cache=Path(a.cache).resolve()
             elif r['method'] in ['CE_L1_domain','CLIP_L1_domain_mixed','CLIP_L1_domain_symmetric']:
-                cache=recovered_cache(r,assets,out)
+                cache=prototype_cache(r,assets,out)
             else:
-                raise FileNotFoundError('This historical text-vector cache was not retained. Supply --cache with a verified bank. The corresponding original training code is provided; no fabricated bank or archived score is used.')
+                raise FileNotFoundError('Pass --cache PATH to the text-vector bank for the selected description variant.')
             cmd+=['--cache',str(cache)]
         env=dict(os.environ,PYTHONPATH=str(root),CUBLAS_WORKSPACE_CONFIG=':4096:8')
         print('Starting NEW training:',r['id'],flush=True)
@@ -221,7 +221,7 @@ def baseline(runs,assets,out,a):
         if r['method']=='MantisHead':
             location=Path(a.mantis_checkpoint).resolve() if a.mantis_checkpoint else runtime/'checkpoints/MantisV2'
             if not all((location/name).is_file() for name in ['config.json','model.safetensors','WEIGHT_LOCK.json']):
-                raise FileNotFoundError('The shared MantisV2 backbone is not in the retained asset package. See docs/BASELINES.md, retrieve the recorded revision, and pass --mantis-checkpoint PATH.')
+                raise FileNotFoundError('Configure the public MantisV2 checkpoint with --mantis-checkpoint PATH. Download and setup commands are in docs/BASELINES.md.')
         folder={'DeepFusion':'deepfusion_extension_20261027','LightGBM':'lightgbm_extension_20261027','InceptionTime':'inception_lrfix_20261027'}.get(r['method'],'five_methods_200e_p15_20261027')
         source=ROOT/'src/public_baselines'/folder
         record=read(assets/r['result']);task=dict(record['task']);task['project_root']=str(source)

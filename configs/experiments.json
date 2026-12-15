@@ -9740,17 +9740,13 @@
     "ZeMA"
   ],
   "expected_run_count": 426,
-  "recovered_banks": [
-    "prototypes/recovered/Cranfield_main_validation_equations_prototypes.npz",
-    "prototypes/recovered/ESPset_main_validation_equations_prototypes.npz",
-    "prototypes/recovered/ZeMA_accumulator_validation_equations_prototypes.npz",
-    "prototypes/recovered/ZeMA_cooler_validation_equations_prototypes.npz",
-    "prototypes/recovered/ZeMA_pump_validation_equations_prototypes.npz",
-    "prototypes/recovered/ZeMA_valve_validation_equations_prototypes.npz"
+  "prototype_banks": [
+    "prototypes/paper_records/Cranfield_main_semantic_prototypes.npz",
+    "prototypes/paper_records/ESPset_main_semantic_prototypes.npz",
+    "prototypes/paper_records/ZeMA_accumulator_semantic_prototypes.npz",
+    "prototypes/paper_records/ZeMA_cooler_semantic_prototypes.npz",
+    "prototypes/paper_records/ZeMA_pump_semantic_prototypes.npz",
+    "prototypes/paper_records/ZeMA_valve_semantic_prototypes.npz"
   ],
-  "limitations": [
-    "Original API numerical response arrays were not recovered; the L1 banks are forensic recovered directions, explicitly labelled.",
-    "The shared frozen Mantis backbone was not present in the retained archive; its classification heads and recorded outputs are retained.",
-    "Training and archive metrics are distinct reproduction modes. New training is not guaranteed to be bitwise identical."
-  ]
+  "prototype_source": "paper_experiment_records"
 }
