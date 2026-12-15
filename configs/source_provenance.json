@@ -127,92 +127,92 @@
   {
     "file": "src/new/definitions/ZeMA_pump__L2_equipment.json",
     "archived_sha256": "805a71632fed2d64dc8fc654c0bd4d27418521e132e9c57cb1439a388b48fe49",
-    "portable_sha256": "ac74de5143be917fe58b82812e7ca1cccb5dbb48b04fb9fe57ef25fd019bbdff"
+    "portable_sha256": "805a71632fed2d64dc8fc654c0bd4d27418521e132e9c57cb1439a388b48fe49"
   },
   {
     "file": "src/new/definitions/Cranfield_main__L3_experiment.json",
     "archived_sha256": "4e2f0d7f7c15fbb903b61e15f7b475a356e4a5b637f24c44f9f941ff1c29a191",
-    "portable_sha256": "7f68da6a43bc3deb87b3045be8f1fdc85ad00bb54385c94fea3ae8d20280cb7f"
+    "portable_sha256": "4e2f0d7f7c15fbb903b61e15f7b475a356e4a5b637f24c44f9f941ff1c29a191"
   },
   {
     "file": "src/new/definitions/ESPset_main__L2_equipment.json",
     "archived_sha256": "654fe7f403c27360f7d9a0584ebde4508d5da4ee26bfcbc734a333772dd496ae",
-    "portable_sha256": "23ed884f988459ee564da17218b0ea54f2046418bc6b37fed35974a0131fd6c1"
+    "portable_sha256": "654fe7f403c27360f7d9a0584ebde4508d5da4ee26bfcbc734a333772dd496ae"
   },
   {
     "file": "src/new/definitions/ZeMA_accumulator__L1_domain.json",
     "archived_sha256": "1cce688176d01650193f71d1efb5509010e751e390b10011f83e39002987daa7",
-    "portable_sha256": "bcdc8ddf42720eeafdb5cc44314252b0985db8ac85f2213b28022e146c364010"
+    "portable_sha256": "1cce688176d01650193f71d1efb5509010e751e390b10011f83e39002987daa7"
   },
   {
     "file": "src/new/definitions/ZeMA_valve__L1_domain.json",
     "archived_sha256": "40d2e8f6a9d528d9305650cc03087b5ec78f446f7f578c07804d2be6889891fc",
-    "portable_sha256": "35d900ed75f47b33ed60f297c9adcb7937289df6c3b659c5849866f0e31cd782"
+    "portable_sha256": "40d2e8f6a9d528d9305650cc03087b5ec78f446f7f578c07804d2be6889891fc"
   },
   {
     "file": "src/new/definitions/ZeMA_accumulator__L2_equipment.json",
     "archived_sha256": "c9dad8c70ff7f3a772609ea7054fb73c02cff2d38a1c43517652d1bd1ca0cd4a",
-    "portable_sha256": "1c5f8d46b71efcd2b94f93b24dd79f08377a9e7530dd2863cc4a6f94baa74638"
+    "portable_sha256": "c9dad8c70ff7f3a772609ea7054fb73c02cff2d38a1c43517652d1bd1ca0cd4a"
   },
   {
     "file": "src/new/definitions/ESPset_main__L1_domain.json",
     "archived_sha256": "460078f68e1711f6c1f70dd6213d91b17c187f8d6af2827aeb7d2e8395aff26d",
-    "portable_sha256": "d6be1d2d4284913b8c977bdd8d72f2fa59fc6747e4090cf993ce0aa743f3f0fd"
+    "portable_sha256": "460078f68e1711f6c1f70dd6213d91b17c187f8d6af2827aeb7d2e8395aff26d"
   },
   {
     "file": "src/new/definitions/ESPset_main__L3_experiment.json",
     "archived_sha256": "b15a918a625f5b51b7a66fe356c8ec99d9384f3c85c991ea4d5ceebb1fd72ca3",
-    "portable_sha256": "5b31e95d84268a89d36996ab7713a5812f1da8c3c310c9d49568f581be598397"
+    "portable_sha256": "b15a918a625f5b51b7a66fe356c8ec99d9384f3c85c991ea4d5ceebb1fd72ca3"
   },
   {
     "file": "src/new/definitions/ZeMA_valve__L3_experiment.json",
     "archived_sha256": "5f1ab081608755c90ac3ba063975b44bb49631862565e989bd918108f4d162f1",
-    "portable_sha256": "7cbd7c68f45e49e93f5d60f2802e13d6630d374fbabf47a4247a130dd7795cf1"
+    "portable_sha256": "5f1ab081608755c90ac3ba063975b44bb49631862565e989bd918108f4d162f1"
   },
   {
     "file": "src/new/definitions/ZeMA_pump__L3_experiment.json",
     "archived_sha256": "ef3baf281bf7e93243fb03bacdd767330473310185a5ccf5ec7ed71cb5020711",
-    "portable_sha256": "c9d572baa81b7cac64d241d1997d27ab10c08f6cb49eb8b03362d1a792e37fcb"
+    "portable_sha256": "ef3baf281bf7e93243fb03bacdd767330473310185a5ccf5ec7ed71cb5020711"
   },
   {
     "file": "src/new/definitions/Cranfield_main__L1_domain.json",
     "archived_sha256": "874bdb1dfc5bd913bfd8bd0a173696212a6f9f130cdceba88d1921d9c4fe72de",
-    "portable_sha256": "751755f2ed2f892b2d72905ee8b83d22d9499e1f0cfc660d01a1f3a8e6c796db"
+    "portable_sha256": "874bdb1dfc5bd913bfd8bd0a173696212a6f9f130cdceba88d1921d9c4fe72de"
   },
   {
     "file": "src/new/definitions/ZeMA_cooler__L1_domain.json",
     "archived_sha256": "8cce6e55fc548201b7002206a8fcac2d0d9529afe86b47af1b342ea3c34aa9c5",
-    "portable_sha256": "a8736c683981ba8e369ec699433e1cba5894cf9219acc62101a275f86652d8df"
+    "portable_sha256": "8cce6e55fc548201b7002206a8fcac2d0d9529afe86b47af1b342ea3c34aa9c5"
   },
   {
     "file": "src/new/definitions/ZeMA_valve__L2_equipment.json",
     "archived_sha256": "82bf1f1082971d2de01fe991876380eabc9f92ab776efe4f805c7d6041346376",
-    "portable_sha256": "0ab86a94c9a791501c1264a31b2f11597fd22e147c4058c4d659fdc8b5bf6e55"
+    "portable_sha256": "82bf1f1082971d2de01fe991876380eabc9f92ab776efe4f805c7d6041346376"
   },
   {
     "file": "src/new/definitions/ZeMA_accumulator__L3_experiment.json",
     "archived_sha256": "e3d72aaee4beff41452c89736e0aec3327b55864cda49eb52ac54bdea4a86362",
-    "portable_sha256": "eb0eb6ce97a69bca703c59c1b4beaa6f128e72fa38519f75ac36be0f9f315804"
+    "portable_sha256": "e3d72aaee4beff41452c89736e0aec3327b55864cda49eb52ac54bdea4a86362"
   },
   {
     "file": "src/new/definitions/ZeMA_pump__L1_domain.json",
     "archived_sha256": "c40f674929d48735e267a936b54cf2121d9d47ca93e22698917da06258e1b255",
-    "portable_sha256": "1dbf373b238e3340c05a4b6afdbc2305410f8f0dba5733fa724536a08dcad277"
+    "portable_sha256": "c40f674929d48735e267a936b54cf2121d9d47ca93e22698917da06258e1b255"
   },
   {
     "file": "src/new/definitions/ZeMA_cooler__L2_equipment.json",
     "archived_sha256": "6c4e05081a4a11346abb65e99aaf4aa3af0564e122c9bf9bc8fd3b832b7df694",
-    "portable_sha256": "206f871f45d1eaa3f6b9788d36837e03156bf1d2096435c357ddfcfbb5638ab8"
+    "portable_sha256": "6c4e05081a4a11346abb65e99aaf4aa3af0564e122c9bf9bc8fd3b832b7df694"
   },
   {
     "file": "src/new/definitions/Cranfield_main__L2_equipment.json",
     "archived_sha256": "5fe596e0cea6840cd70ace0fa9a2fbe3675c54ad8031da5247b6d2393cfac24a",
-    "portable_sha256": "21428b50cb7badc0c545e6c0eae5b6197624dbd9862d96abaca4dac4230c4d87"
+    "portable_sha256": "5fe596e0cea6840cd70ace0fa9a2fbe3675c54ad8031da5247b6d2393cfac24a"
   },
   {
     "file": "src/new/definitions/ZeMA_cooler__L3_experiment.json",
     "archived_sha256": "4b5504379b882cd58f77a004423019cae78295c2c81f30faeaa1c11243d32d5d",
-    "portable_sha256": "fef952e254172646d82c4a06c7872de779cee197388b7d8c45d6424b56ba9aab"
+    "portable_sha256": "4b5504379b882cd58f77a004423019cae78295c2c81f30faeaa1c11243d32d5d"
   },
   {
     "file": "src/ce_controls/scripts/train_fno_semantic.py",
@@ -272,32 +272,32 @@
   {
     "file": "src/ce_controls/definitions/ZeMA_valve__names.json",
     "archived_sha256": "9aec01ee75b387f9752020df1d638ec0aa0d9fe696da14f95624b3dec738ff9a",
-    "portable_sha256": "3275a03c44469101aa6861bff6d87729b64aec502a16ae6c0e5ac20349cb244a"
+    "portable_sha256": "9aec01ee75b387f9752020df1d638ec0aa0d9fe696da14f95624b3dec738ff9a"
   },
   {
     "file": "src/ce_controls/definitions/ZeMA_cooler__names.json",
     "archived_sha256": "b7b06d32f0f0fac6d5c1a992859bdd96c93f5568d6eecc66c83aa2bc38b74d49",
-    "portable_sha256": "6f9573dae62dc06d0830e6ece64b80cbbd2a967b28d034415c9fcbdf21127ba4"
+    "portable_sha256": "b7b06d32f0f0fac6d5c1a992859bdd96c93f5568d6eecc66c83aa2bc38b74d49"
   },
   {
     "file": "src/ce_controls/definitions/ZeMA_accumulator__names.json",
     "archived_sha256": "345aac46ab8b94bde6890fd8e82007d4a59384d20fe56eebc4cc4b49f38459f1",
-    "portable_sha256": "e8bfb26a943dcbe02aef6cdf27de95a79fa662973f25805a755202ee87abbe33"
+    "portable_sha256": "345aac46ab8b94bde6890fd8e82007d4a59384d20fe56eebc4cc4b49f38459f1"
   },
   {
     "file": "src/ce_controls/definitions/ESPset_main__names.json",
     "archived_sha256": "fc5179eae05c84df097b36f27cb00b34e6d77ac308b58146f96481b409bcc891",
-    "portable_sha256": "4f7b6018c1c2262e1b29b29c484d892146cb18a4e5a1721b0e580aa65ae5d8a3"
+    "portable_sha256": "fc5179eae05c84df097b36f27cb00b34e6d77ac308b58146f96481b409bcc891"
   },
   {
     "file": "src/ce_controls/definitions/Cranfield_main__names.json",
     "archived_sha256": "6e4d1b1710af8daa3ed90f3e83b3a978b5ef783e9e54f903aa9450e8663daf44",
-    "portable_sha256": "dd10cd650794ce093f9ea6ae5e5563467de4c702ca72be88ca2356d674fad562"
+    "portable_sha256": "6e4d1b1710af8daa3ed90f3e83b3a978b5ef783e9e54f903aa9450e8663daf44"
   },
   {
     "file": "src/ce_controls/definitions/ZeMA_pump__names.json",
     "archived_sha256": "a1941b92bcf19fa3c505b23a1938acaa42b6e0a20bd0daa7f68a71c4f22999b5",
-    "portable_sha256": "502a618188252ff23a790c4a102512b7c7d16df5527fc7c5919cc63359a04900"
+    "portable_sha256": "a1941b92bcf19fa3c505b23a1938acaa42b6e0a20bd0daa7f68a71c4f22999b5"
   },
   {
     "file": "src/clip_names_controls/scripts/train_fno_semantic.py",
@@ -372,32 +372,32 @@
   {
     "file": "src/clip_names_controls/definitions/ZeMA_pump__names.json",
     "archived_sha256": "a1941b92bcf19fa3c505b23a1938acaa42b6e0a20bd0daa7f68a71c4f22999b5",
-    "portable_sha256": "502a618188252ff23a790c4a102512b7c7d16df5527fc7c5919cc63359a04900"
+    "portable_sha256": "a1941b92bcf19fa3c505b23a1938acaa42b6e0a20bd0daa7f68a71c4f22999b5"
   },
   {
     "file": "src/clip_names_controls/definitions/ZeMA_valve__names.json",
     "archived_sha256": "9aec01ee75b387f9752020df1d638ec0aa0d9fe696da14f95624b3dec738ff9a",
-    "portable_sha256": "3275a03c44469101aa6861bff6d87729b64aec502a16ae6c0e5ac20349cb244a"
+    "portable_sha256": "9aec01ee75b387f9752020df1d638ec0aa0d9fe696da14f95624b3dec738ff9a"
   },
   {
     "file": "src/clip_names_controls/definitions/ZeMA_cooler__names.json",
     "archived_sha256": "b7b06d32f0f0fac6d5c1a992859bdd96c93f5568d6eecc66c83aa2bc38b74d49",
-    "portable_sha256": "6f9573dae62dc06d0830e6ece64b80cbbd2a967b28d034415c9fcbdf21127ba4"
+    "portable_sha256": "b7b06d32f0f0fac6d5c1a992859bdd96c93f5568d6eecc66c83aa2bc38b74d49"
   },
   {
     "file": "src/clip_names_controls/definitions/ZeMA_accumulator__names.json",
     "archived_sha256": "345aac46ab8b94bde6890fd8e82007d4a59384d20fe56eebc4cc4b49f38459f1",
-    "portable_sha256": "e8bfb26a943dcbe02aef6cdf27de95a79fa662973f25805a755202ee87abbe33"
+    "portable_sha256": "345aac46ab8b94bde6890fd8e82007d4a59384d20fe56eebc4cc4b49f38459f1"
   },
   {
     "file": "src/clip_names_controls/definitions/Cranfield_main__names.json",
     "archived_sha256": "6e4d1b1710af8daa3ed90f3e83b3a978b5ef783e9e54f903aa9450e8663daf44",
-    "portable_sha256": "dd10cd650794ce093f9ea6ae5e5563467de4c702ca72be88ca2356d674fad562"
+    "portable_sha256": "6e4d1b1710af8daa3ed90f3e83b3a978b5ef783e9e54f903aa9450e8663daf44"
   },
   {
     "file": "src/clip_names_controls/definitions/ESPset_main__names.json",
     "archived_sha256": "fc5179eae05c84df097b36f27cb00b34e6d77ac308b58146f96481b409bcc891",
-    "portable_sha256": "4f7b6018c1c2262e1b29b29c484d892146cb18a4e5a1721b0e580aa65ae5d8a3"
+    "portable_sha256": "fc5179eae05c84df097b36f27cb00b34e6d77ac308b58146f96481b409bcc891"
   },
   {
     "file": "src/public_baselines/deepfusion_extension_20261027/model.py",
@@ -482,7 +482,7 @@
   {
     "file": "src/public_baselines/deepfusion_extension_20261027/recipes/DELIVERY.json",
     "archived_sha256": "1f033fe3a27b42d9dee221b7f4ae58fc2aa1da5ec6443bfa04507b401ddea2f1",
-    "portable_sha256": "9a7c1b56781962a8b079f4ccacf6be660b26642c363380f20eabdb7021a00ca9"
+    "portable_sha256": "a919a9162a29fc53b024e4ecce6a405b661ce17f8226fa4c3e08bcfe57738cc2"
   },
   {
     "file": "src/public_baselines/deepfusion_extension_20261027/recipes/SHA256SUMS.txt",
@@ -507,7 +507,7 @@
   {
     "file": "src/public_baselines/deepfusion_extension_20261027/recipes/PEECOM_FEATURE_PROVENANCE.json",
     "archived_sha256": "c0f230c8ef31e6eca177906dfde7932082d5c36fb90603786d9e9bf31a3267a2",
-    "portable_sha256": "d22ded2c6a11a355d9f6e0c1275954111a982c7464a0346962c83545c6ea50bb"
+    "portable_sha256": "7485ddab70be997a1be0440818d4c47f1a75d6fb2b6efee50a083558dcbad439"
   },
   {
     "file": "src/public_baselines/deepfusion_extension_20261027/recipes/preprocessing.py",
@@ -637,7 +637,7 @@
   {
     "file": "src/public_baselines/deepfusion_extension_20261027/review/SOURCE_CHECKS.json",
     "archived_sha256": "46e1914ea933f9d07006004679e451c005a408fcc2ad42aa6c7658867d92a445",
-    "portable_sha256": "e75bc19f5409d31aa9c8d18ab5602830ce4fdda9ac8080d3517bc146b1cb3e67"
+    "portable_sha256": "6743bf0fda307b57c6cf547a00f5a32bb2043bb4c9f5306f2f019d9453896a37"
   },
   {
     "file": "src/public_baselines/deepfusion_extension_20261027/review/RUNTIME_STATUS.json",
@@ -787,7 +787,7 @@
   {
     "file": "src/public_baselines/five_methods_200e_p15_20261027/recipes/DELIVERY.json",
     "archived_sha256": "1f033fe3a27b42d9dee221b7f4ae58fc2aa1da5ec6443bfa04507b401ddea2f1",
-    "portable_sha256": "9a7c1b56781962a8b079f4ccacf6be660b26642c363380f20eabdb7021a00ca9"
+    "portable_sha256": "a919a9162a29fc53b024e4ecce6a405b661ce17f8226fa4c3e08bcfe57738cc2"
   },
   {
     "file": "src/public_baselines/five_methods_200e_p15_20261027/recipes/SHA256SUMS.txt",
@@ -812,7 +812,7 @@
   {
     "file": "src/public_baselines/five_methods_200e_p15_20261027/recipes/PEECOM_FEATURE_PROVENANCE.json",
     "archived_sha256": "c0f230c8ef31e6eca177906dfde7932082d5c36fb90603786d9e9bf31a3267a2",
-    "portable_sha256": "d22ded2c6a11a355d9f6e0c1275954111a982c7464a0346962c83545c6ea50bb"
+    "portable_sha256": "7485ddab70be997a1be0440818d4c47f1a75d6fb2b6efee50a083558dcbad439"
   },
   {
     "file": "src/public_baselines/five_methods_200e_p15_20261027/recipes/preprocessing.py",
@@ -942,7 +942,7 @@
   {
     "file": "src/public_baselines/five_methods_200e_p15_20261027/review/SOURCE_CHECKS.json",
     "archived_sha256": "46e1914ea933f9d07006004679e451c005a408fcc2ad42aa6c7658867d92a445",
-    "portable_sha256": "e75bc19f5409d31aa9c8d18ab5602830ce4fdda9ac8080d3517bc146b1cb3e67"
+    "portable_sha256": "6743bf0fda307b57c6cf547a00f5a32bb2043bb4c9f5306f2f019d9453896a37"
   },
   {
     "file": "src/public_baselines/five_methods_200e_p15_20261027/review/RUNTIME_STATUS.json",
@@ -1047,7 +1047,7 @@
   {
     "file": "src/public_baselines/inception_lrfix_20261027/recipes/DELIVERY.json",
     "archived_sha256": "1f033fe3a27b42d9dee221b7f4ae58fc2aa1da5ec6443bfa04507b401ddea2f1",
-    "portable_sha256": "9a7c1b56781962a8b079f4ccacf6be660b26642c363380f20eabdb7021a00ca9"
+    "portable_sha256": "a919a9162a29fc53b024e4ecce6a405b661ce17f8226fa4c3e08bcfe57738cc2"
   },
   {
     "file": "src/public_baselines/inception_lrfix_20261027/recipes/SHA256SUMS.txt",
@@ -1072,7 +1072,7 @@
   {
     "file": "src/public_baselines/inception_lrfix_20261027/recipes/PEECOM_FEATURE_PROVENANCE.json",
     "archived_sha256": "c0f230c8ef31e6eca177906dfde7932082d5c36fb90603786d9e9bf31a3267a2",
-    "portable_sha256": "d22ded2c6a11a355d9f6e0c1275954111a982c7464a0346962c83545c6ea50bb"
+    "portable_sha256": "7485ddab70be997a1be0440818d4c47f1a75d6fb2b6efee50a083558dcbad439"
   },
   {
     "file": "src/public_baselines/inception_lrfix_20261027/recipes/preprocessing.py",
@@ -1202,7 +1202,7 @@
   {
     "file": "src/public_baselines/inception_lrfix_20261027/review/SOURCE_CHECKS.json",
     "archived_sha256": "46e1914ea933f9d07006004679e451c005a408fcc2ad42aa6c7658867d92a445",
-    "portable_sha256": "e75bc19f5409d31aa9c8d18ab5602830ce4fdda9ac8080d3517bc146b1cb3e67"
+    "portable_sha256": "6743bf0fda307b57c6cf547a00f5a32bb2043bb4c9f5306f2f019d9453896a37"
   },
   {
     "file": "src/public_baselines/inception_lrfix_20261027/review/RUNTIME_STATUS.json",
@@ -1312,7 +1312,7 @@
   {
     "file": "src/public_baselines/lightgbm_extension_20261027/recipes/DELIVERY.json",
     "archived_sha256": "1f033fe3a27b42d9dee221b7f4ae58fc2aa1da5ec6443bfa04507b401ddea2f1",
-    "portable_sha256": "9a7c1b56781962a8b079f4ccacf6be660b26642c363380f20eabdb7021a00ca9"
+    "portable_sha256": "a919a9162a29fc53b024e4ecce6a405b661ce17f8226fa4c3e08bcfe57738cc2"
   },
   {
     "file": "src/public_baselines/lightgbm_extension_20261027/recipes/SHA256SUMS.txt",
@@ -1337,7 +1337,7 @@
   {
     "file": "src/public_baselines/lightgbm_extension_20261027/recipes/PEECOM_FEATURE_PROVENANCE.json",
     "archived_sha256": "c0f230c8ef31e6eca177906dfde7932082d5c36fb90603786d9e9bf31a3267a2",
-    "portable_sha256": "d22ded2c6a11a355d9f6e0c1275954111a982c7464a0346962c83545c6ea50bb"
+    "portable_sha256": "7485ddab70be997a1be0440818d4c47f1a75d6fb2b6efee50a083558dcbad439"
   },
   {
     "file": "src/public_baselines/lightgbm_extension_20261027/recipes/preprocessing.py",
@@ -1467,7 +1467,7 @@
   {
     "file": "src/public_baselines/lightgbm_extension_20261027/review/SOURCE_CHECKS.json",
     "archived_sha256": "46e1914ea933f9d07006004679e451c005a408fcc2ad42aa6c7658867d92a445",
-    "portable_sha256": "e75bc19f5409d31aa9c8d18ab5602830ce4fdda9ac8080d3517bc146b1cb3e67"
+    "portable_sha256": "6743bf0fda307b57c6cf547a00f5a32bb2043bb4c9f5306f2f019d9453896a37"
   },
   {
     "file": "src/public_baselines/lightgbm_extension_20261027/review/RUNTIME_STATUS.json",
